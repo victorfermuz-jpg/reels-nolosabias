@@ -77,6 +77,10 @@ Cada ejecución hace **un** vídeo.
    `https://cdn.jsdelivr.net/gh/victorfermuz-jpg/reels-nolosabias@media/<fecha>/<archivo>`.
 4. Publica con Windsor.ai: `execute_action` connector `instagram`, cuenta `17841479918302235`,
    acción `create_video_post` con `video_url`, `caption` y `share_to_feed: true`.
+   **Ojo:** la llamada suele tardar más de 60 s y puede dar "timed out" aunque se haya publicado.
+   Antes de repetirla, mira `get_action_history` (connector `instagram`): si sale el mismo `video_url`
+   con `succeeded: true`, ya está publicado. **Nunca publiques dos veces el mismo vídeo.**
+   (Probado el 17-dic-2026: Instagram acepta las URL de raw.githubusercontent.)
 5. Guarda `media_id`, `estado:"publicado"`, commit + push. Si falla, `nota` con el error y avisa a Victor.
 6. En la ejecución de las 20:00, además: saca con Windsor `get_data` (connector `instagram`) las
    visualizaciones, likes, comentarios, guardados y compartidos de los reels de los últimos 7 días y
