@@ -1,20 +1,20 @@
 {
- "fecha_analisis": "2026-12-17T19:05+01:00",
+ "fecha_analisis": "2026-12-17T20:05+01:00",
  "instagram": [
   {
    "media_id": "17984018820129070",
    "slug": "miel",
    "publicado": "2026-12-17T15:42+01:00",
    "duracion_s": 63.8,
-   "views": 204,
-   "reach": 154,
-   "likes": 3,
+   "views": 213,
+   "reach": 161,
+   "likes": 4,
    "comentarios": 0,
    "guardados": 0,
    "compartidos": 0,
-   "avg_watch_s": 21.0,
-   "retencion_media_pct": 32.9,
-   "skip_rate": 0.345
+   "avg_watch_s": 20.1,
+   "retencion_media_pct": 31.5,
+   "skip_rate": 0.37
   }
  ],
  "youtube": [],
@@ -32,7 +32,14 @@
    "reach": 154,
    "avg_watch_s": 21.0,
    "skip_rate": 0.345
+  },
+  {
+   "hora": "20:05",
+   "views": 213,
+   "reach": 161,
+   "avg_watch_s": 20.1,
+   "skip_rate": 0.37
   }
  ],
- "notas": "Hoy (17-dic) no hay cola: nada que publicar. YouTube (cuenta 218713) sigue sin filas (caché ~2 h; la analítica tarda 24-72 h)."
+ "notas": "Hoy (17-dic) no hay cola: nada que publicar. YouTube (cuenta 218713) sigue sin filas (la analítica tarda 24-72 h). Con force_refresh Windsor devuelve una caché de ~3 h; sin él y con fechas explícitas da datos frescos."
 }
