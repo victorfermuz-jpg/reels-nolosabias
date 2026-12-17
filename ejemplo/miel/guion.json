@@ -1,0 +1,125 @@
+{
+ "titulo": "La miel que no caduca",
+ "escenas": [
+  {
+   "id": "tomb",
+   "texto": "Abres una tumba egipcia de hace tres mil años.",
+   "clave": [
+    "tumba",
+    "tres",
+    "mil"
+   ]
+  },
+  {
+   "id": "jar",
+   "texto": "Entre el polvo, encuentras un tarro.",
+   "clave": [
+    "tarro"
+   ]
+  },
+  {
+   "id": "open",
+   "texto": "Lo abres... y huele a miel. Miel de verdad.",
+   "clave": [
+    "miel",
+    "verdad"
+   ]
+  },
+  {
+   "id": "eat",
+   "texto": "Y lo más loco: te la podrías comer.",
+   "clave": [
+    "comer"
+   ]
+  },
+  {
+   "id": "how",
+   "texto": "¿Cómo es posible?",
+   "clave": [
+    "posible"
+   ]
+  },
+  {
+   "id": "water",
+   "texto": "Primero: casi no tiene agua. Solo un diecisiete por ciento.",
+   "clave": [
+    "agua",
+    "diecisiete"
+   ]
+  },
+  {
+   "id": "bact",
+   "texto": "Cualquier bacteria que cae dentro... se seca como una pasa.",
+   "clave": [
+    "bacteria",
+    "pasa"
+   ]
+  },
+  {
+   "id": "acid",
+   "texto": "Segundo: es ácida. Tanto como un zumo de naranja.",
+   "clave": [
+    "ácida",
+    "naranja"
+   ]
+  },
+  {
+   "id": "bee",
+   "texto": "Y tercero: las abejas le añaden una enzima que, al mezclarse con agua, fabrica agua oxigenada.",
+   "clave": [
+    "abejas",
+    "enzima",
+    "oxigenada"
+   ]
+  },
+  {
+   "id": "kit",
+   "texto": "Sí, como la del botiquín. Por eso en el antiguo Egipto la ponían en las heridas.",
+   "clave": [
+    "botiquín",
+    "Egipto",
+    "heridas"
+   ],
+   "cortes": {
+    "Por": "split"
+   }
+  },
+  {
+   "id": "comb",
+   "texto": "Además, las abejas baten las alas sobre el panal para secarla... hasta dejarla perfecta.",
+   "clave": [
+    "alas",
+    "perfecta"
+   ]
+  },
+  {
+   "id": "years",
+   "texto": "El resultado es uno de los pocos alimentos que, bien cerrado, puede durar miles de años.",
+   "clave": [
+    "miles",
+    "años"
+   ]
+  },
+  {
+   "id": "pantry",
+   "texto": "Así que la próxima vez que veas un tarro de miel olvidado en la despensa... piénsalo dos veces.",
+   "clave": [
+    "miel",
+    "despensa",
+    "dos",
+    "veces"
+   ]
+  },
+  {
+   "id": "loop",
+   "texto": "Porque puede que, dentro de tres mil años, alguien abra una tumba... y encuentre tu tarro.",
+   "clave": [
+    "tres",
+    "mil",
+    "tumba",
+    "tu",
+    "tarro"
+   ]
+  }
+ ]
+}

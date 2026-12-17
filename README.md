@@ -1,2 +1,2 @@
 # reels-nolosabias
-Vídeos de la fábrica de reels.
+Fábrica automática de reels de datos curiosos para @nolosabias240. Instrucciones en [FABRICA.md](FABRICA.md).
