@@ -90,7 +90,13 @@ Cada ejecución hace **un** vídeo.
    Antes de repetirla, mira `get_action_history` (connector `instagram`): si sale el mismo `video_url`
    con `succeeded: true`, ya está publicado. **Nunca publiques dos veces el mismo vídeo.**
    (Probado el 17-dic-2026: Instagram acepta las URL de raw.githubusercontent.)
-5. Guarda `media_id`, `estado:"publicado"`, commit + push. Si falla, `nota` con el error y avisa a Victor.
-6. En la ejecución de las 20:00, además: saca con Windsor `get_data` (connector `instagram`) las
+5. **YouTube Shorts** (el mismo vídeo, en la misma ejecución): `execute_action` connector `youtube`,
+   cuenta `218713`, acción `upload_video` con `video_url` (el mismo), `title` = el título + " #Shorts"
+   (máx. 100 caracteres), `description` = el caption, `tags` = los hashtags sin #, `category_id: "27"`,
+   `made_for_kids: false`, `privacy_status: "public"`. Igual que en Instagram: si da timeout, mira
+   `get_action_history` (connector `youtube`) antes de repetir. Guarda el id en `youtube_id`.
+   Si YouTube falla, apúntalo en `nota` pero no repitas Instagram.
+6. Guarda `media_id`, `estado:"publicado"`, commit + push. Si falla, `nota` con el error y avisa a Victor.
+7. En la ejecución de las 20:00, además: saca con Windsor `get_data` (connector `instagram`) las
    visualizaciones, likes, comentarios, guardados y compartidos de los reels de los últimos 7 días y
    guárdalos en `estadisticas/<fecha>.json`.
