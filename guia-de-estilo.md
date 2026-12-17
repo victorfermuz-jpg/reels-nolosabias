@@ -2,7 +2,7 @@
 Basada en los 2 vídeos de referencia ("Dos puertas: la prehistoria o el año un millón" y "Truco para el verano"). Análisis hecho con fotogramas cada 2 s (no escucho el audio).
 
 ## Formato
-- Vertical 9:16 (1080x1920 al exportar), 30 fps, 60-75 s.
+- Vertical 9:16 (1080x1920 al exportar), 30 fps, **30-45 s** (desde el 17-dic-2026).
 - Sin cortes negros: cada 2-3 s cambia el plano o hay un movimiento de cámara (zoom lento, paneo, acercamiento a la cara).
 - Final en bucle: la última frase enlaza con la primera ("...cuando" → vuelve a la escena inicial) para que se vea dos veces.
 

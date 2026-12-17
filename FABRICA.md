@@ -48,9 +48,10 @@ Cada ejecución hace **un** vídeo.
    con horas 11 a 20. Haz commit y push de la cola enseguida.
 3. Coge la primera entrada con `estado:"idea"`. Si no queda ninguna, termina.
 4. Escribe `trabajo/<slug>/guion.json` (formato en `ejemplo/miel/guion.json`):
-   - 55-70 s: con la voz de Álvaro son unas 180-200 palabras. Gancho en la primera frase, frases cortas, giro final y
+   - **30-45 s** (Victor, 17-dic): con la voz de Álvaro son unas 95-135 palabras. Si `final.mp4` sale de
+     menos de 30 s o más de 45 s, ajusta el guion y vuelve a montarlo. Gancho en la primera frase, frases cortas, giro final y
      **final en bucle** que enlaza con la primera frase.
-   - Números escritos con letras ("tres mil"). 8-16 escenas; `clave` = palabras en amarillo.
+   - Números escritos con letras ("tres mil"). 7-12 escenas; `clave` = palabras en amarillo.
 5. Escribe `trabajo/<slug>/build.py` copiando la estructura de `ejemplo/miel/build.py` y haciendo
    escenas nuevas para este guion (una función `s_<id>` por cada `id` del guion). Reutiliza `motor/art.py`
    y añade dibujos nuevos en tu build.py si hacen falta. Cambia el `sys.path.insert` para que apunte a `motor/`.
