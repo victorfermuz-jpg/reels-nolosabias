@@ -1,102 +1,128 @@
-# Fábrica de reels · @nolosabias240
+# Fábrica de reels de Victor
 
-Canal de **datos curiosos** en Instagram. 10 reels al día, publicados a las 11, 12, … 20 h (hora de Madrid).
-Dueño: Victor. Escribe todo en español de España.
+Escribe todo en español de España. Repositorio: `victorfermuz-jpg/reels-nolosabias` (público).
+Rama `main`: código, cola, archivo y aprendizajes. Rama `media`: solo los MP4.
 
-Repositorio: `victorfermuz-jpg/reels-nolosabias` (público).
-- Rama `main`: código, cola de vídeos y estadísticas.
-- Rama `media`: solo los MP4 (Instagram los descarga desde aquí).
+## Dos formatos, 20 vídeos al día
+
+| formato | red | motor | duración | publicación |
+|---|---|---|---|---|
+| `datos` (datos curiosos) | Instagram @nolosabias240 | `motor/` (HyperFrames, dibujos SVG) | **30-45 s** | automática, 11:00-20:00, uno por hora |
+| `pueblo` ("En este pueblo...", 3D de bloques) | YouTube, canal "En este pueblo" | `motor-pueblo/` (Three.js) | **55-70 s** | **manual**: Victor los sube desde el panel (Windsor gratis solo deja 1 subida/día a YouTube) |
+
+Reglas de Victor para TODOS los vídeos (17-dic-2026):
+- **Ritmo rápido**: frases cortas, sin pausas largas, plano nuevo cada 1,5-2 s. Voz de Álvaro más rápida
+  (datos: `VELOCIDAD=1.2`; pueblo: narrador +20 %, ya está en `motor-pueblo/voz.py`).
+- **Efectos de sonido suaves**: nunca por encima de la voz. Datos: volumen de efectos ≤ 0,3 y música 0,12.
+  Pueblo: la mezcla de `motor-pueblo/fabricar.sh` ya los deja bajos; no los subas.
+- Descripción de cada vídeo = 1-2 frases de qué va + **exactamente 5 hashtags virales** del día (ver abajo).
+- Antes de escribir un guion, lee `aprendizajes.md` y aplica lo que diga.
 
 ```
-motor/fabricar.sh    monta un vídeo completo a partir de guion.json + build.py
-motor/voz.py         voz gratis de Microsoft (edge-tts) con Kokoro de reserva
-motor/tiempos.py     tiempos de escenas y subtítulos
-motor/art.py         librería de dibujos SVG (personaje, fondos, objetos)
-motor/musica_sfx.py  música y efectos generados por código
-motor/voz_elegida.txt  voz elegida por Victor: es-ES-AlvaroNeural a +10 % (no cambiarla)
-ejemplo/miel/        vídeo de referencia completo (guion.json + build.py)
-guia-de-estilo.md    estilo visual y aprendizajes (LEER antes de cada vídeo)
-cola/AAAA-MM-DD.json los 10 vídeos de cada día
-cola/historial.txt   títulos ya hechos (no repetir)
+motor/               datos: fabricar.sh, voz.py, tiempos.py, art.py, musica_sfx.py
+ejemplo/miel/        datos: vídeo de referencia (guion.json + build.py)
+guia-de-estilo.md    datos: estilo visual
+motor-pueblo/        pueblo: fabricar.sh, world.js (pueblo y personajes), voz.py, musica.py, render.mjs
+motor-pueblo/ejemplo-casas/   pueblo: vídeo de referencia (guion.json + main.js)
+motor-pueblo/formato-y-10-ideas.md   pueblo: estructura del formato
+motor-pueblo/protagonista-3d.jpg     pueblo: PROTAGONISTA FIJO (ver abajo)
+cola/AAAA-MM-DD.json los 20 vídeos de cada día
+cola/hashtags-AAAA-MM-DD.json  hashtags del día por formato
+cola/historial*.txt  temas ya hechos (no repetir)
+archivo/AAAA-MM-DD/<slug>/     guion y tiempos de cada vídeo hecho (para el análisis)
+aprendizajes.md      lo que funciona y lo que no, según los datos (se actualiza tras cada publicación)
 ```
 
 ## Cola del día: `cola/AAAA-MM-DD.json` (fecha de Madrid)
 
 ```json
-[{"n":1,"hora":11,"slug":"miel-que-no-caduca","titulo":"La miel que no caduca",
-  "idea":"resumen de 1-2 frases con el dato y por qué sorprende",
-  "estado":"idea",            // idea → listo → publicado  (o: fallo, sin_voz)
-  "video_url":"", "caption":"", "media_id":"", "nota":""}]
+[{"n":1,"formato":"datos","red":"instagram","hora":11,"slug":"...","titulo":"...","idea":"...","fuente":"url",
+  "estado":"idea",   // idea → listo → publicado  (o: fallo). En pueblo: listo = esperando a que Victor lo suba
+  "video_url":"","caption":"","titulo_yt":"","media_id":"","youtube_id":"","nota":""}]
 ```
+Si Victor ha dejado los temas (como el 18-dic), **úsalos tal cual**. Si no hay cola para hoy, la primera
+ejecución de la noche (de cualquier formato) crea las 20 entradas (10 datos 11-20 h, 10 pueblo 11-20 h), sin
+repetir nada de los historiales, y hace push enseguida.
 
 ## Panel de Victor (siempre que cambies la cola)
 
-Victor ve la fábrica en el artifact **Fábrica de reels** (slug `48b169cc-d9e5-4cce-bf9c-0b1959a54c96`).
-Cada vez que hagas push de un cambio en `cola/<fecha>.json`, copia la cola al panel con la herramienta
-`db_write` de claude-artifacts: op `set`, path `cola/<fecha>`, data `{"videos": [la lista entera de la cola]}`
-(lee antes el documento con `db_get` para sacar su `version` y pásala como `ifVersion` si ya existe).
-Si no tienes esa herramienta, sigue sin ella: el panel no es imprescindible.
+Artifact **Fábrica de reels** (slug `48b169cc-d9e5-4cce-bf9c-0b1959a54c96`). Tras cada push de la cola, cópiala
+con `db_write` de claude-artifacts: op `set`, path `cola/<fecha>`, data `{"videos": [la lista entera]}` (si existe,
+`db_get` antes y pasa su `version` como `ifVersion`). Para los vídeos de YouTube el panel muestra `video_url`,
+`titulo_yt` y `caption` para que Victor los copie. Si no tienes la herramienta, sigue sin ella.
 
-## Tarea A · Fabricar (cada hora de 01:00 a 10:00)
+## Hashtags del día
 
-Cada ejecución hace **un** vídeo.
+La primera ejecución de cada formato del día (si no existe `cola/hashtags-<fecha>.json` o le falta tu formato):
+busca en la web (2-3 búsquedas) qué hashtags se usan más este mes en vídeos de ese tipo en español
+(datos: Reels de curiosidades / "sabías que"; pueblo: Shorts de historias animadas tipo Roblox) y guarda 5 por formato:
+`{"datos":[5 hashtags],"pueblo":[5 hashtags],"fuentes":[urls]}`. Cada día se vuelven a buscar.
 
-1. `git clone https://github.com/victorfermuz-jpg/reels-nolosabias` y lee este archivo y `guia-de-estilo.md`.
-2. Fecha de hoy en Madrid (`TZ=Europe/Madrid date +%F`). Si no existe `cola/<fecha>.json`, créala:
-   **10 ideas** de datos curiosos reales y comprobables (busca en la web si dudas de un dato), variadas
-   (animales, cuerpo humano, historia, espacio, comida, tecnología…), que no estén en `cola/historial.txt`,
-   con horas 11 a 20. Haz commit y push de la cola enseguida.
-3. Coge la primera entrada con `estado:"idea"`. Si no queda ninguna, termina.
-4. Escribe `trabajo/<slug>/guion.json` (formato en `ejemplo/miel/guion.json`):
-   - **30-45 s** (Victor, 17-dic): con la voz de Álvaro son unas 95-135 palabras. Si `final.mp4` sale de
-     menos de 30 s o más de 45 s, ajusta el guion y vuelve a montarlo. Gancho en la primera frase, frases cortas, giro final y
-     **final en bucle** que enlaza con la primera frase.
-   - Números escritos con letras ("tres mil"). 7-12 escenas; `clave` = palabras en amarillo.
-5. Escribe `trabajo/<slug>/build.py` copiando la estructura de `ejemplo/miel/build.py` y haciendo
-   escenas nuevas para este guion (una función `s_<id>` por cada `id` del guion). Reutiliza `motor/art.py`
-   y añade dibujos nuevos en tu build.py si hacen falta. Cambia el `sys.path.insert` para que apunte a `motor/`.
-   Respeta la guía: subtítulos a 1080 px, objeto clave por encima de 1000 px, nada por debajo de 1248 px,
-   plano nuevo cada 2-3 s, personajes grandes y con cambios de cara.
-6. `motor/fabricar.sh trabajo/<slug>` (tarda ~5 min). La voz es gratis y sin límite. Si sale `AVISO_VOZ`
-   (Microsoft no respondió y se usó la voz de reserva Kokoro), apúntalo en `nota` y avisa a Victor.
-7. **Revisión**: mira los fotogramas de `trabajo/<slug>/stills/` (haz una hoja con
-   `ffmpeg -pattern_type glob -i 'stills/*.jpg' -vf tile=8x4 -frames:v 1 hoja.jpg`). Comprueba: textos
-   tapados, elementos fuera de cuadro, escenas vacías, subtítulos cortados, datos mal escritos.
-   Si hay fallos, corrige build.py y vuelve a renderizar (máximo 2 vueltas). Apunta lo aprendido
-   (1-3 líneas) en `guia-de-estilo.md` → "Aprendizajes".
-8. Sube el vídeo a la rama `media` en `<fecha>/<NN>-<slug>.mp4`:
-   ```bash
-   git fetch --depth 1 origin media && git worktree add /tmp/media origin/media || \
-     (git worktree add --detach /tmp/media && cd /tmp/media && git checkout --orphan media && git rm -rf . -q)
-   ```
-   copia el MP4, commit y `git push origin HEAD:media`.
+## Tarea A1 · Fabricar datos (cada hora de 01:00 a 10:00)
+
+1. Clona el repo, lee este archivo, `guia-de-estilo.md` y `aprendizajes.md`. Cola y hashtags como arriba.
+2. Coge la primera entrada `formato:"datos"` con `estado:"idea"`. Si no hay, termina.
+3. `trabajo/<slug>/guion.json` (formato `ejemplo/miel/guion.json`): 30-45 s = unas 100-140 palabras a velocidad 1.2.
+   Si la idea empieza con "¿Y si...?", úsala como gancho literal. Usa solo datos de `idea`/`fuente` (compruébalos
+   si dudas). Números con letras. 7-12 escenas; `clave` = palabras en amarillo. Final que enlace con el inicio.
+4. `trabajo/<slug>/build.py` copiando la estructura de `ejemplo/miel/build.py`, escenas nuevas para este guion,
+   reutilizando `motor/art.py` (cambia el `sys.path.insert` para que apunte a `motor/`). Respeta la guía
+   (subtítulos a 1080 px, nada por debajo de 1248 px, personajes grandes). Efectos (`sfx`) con volumen ≤ 0,3.
+5. `VELOCIDAD=1.2 motor/fabricar.sh trabajo/<slug>` (~4 min). Si `final.mp4` dura <30 o >45 s, ajusta y repite.
+   Si sale `AVISO_VOZ`, apúntalo en `nota`.
+6. **Revisión** con una hoja de fotogramas (`ffmpeg -pattern_type glob -i 'stills/*.jpg' -vf tile=8x4 -frames:v 1 hoja.jpg`):
+   textos tapados, cosas fuera de cuadro, escenas vacías, datos mal escritos. Corrige y vuelve a montar (máx. 2 vueltas).
+7. Sube el MP4 a la rama `media` en `<fecha>/<NN>-<slug>.mp4`
+   (`git fetch --depth 1 origin media && git worktree add /tmp/media FETCH_HEAD`, copia, commit, `git push origin HEAD:media`).
    `video_url` = `https://raw.githubusercontent.com/victorfermuz-jpg/reels-nolosabias/media/<fecha>/<NN>-<slug>.mp4`
-9. Escribe el `caption`: 1 frase gancho + 1-2 frases + pregunta para comentarios + 5-8 hashtags en español
-   (#datoscuriosos #sabiasque #curiosidades + 3-5 del tema). Pon `estado:"listo"`, añade el título a
-   `cola/historial.txt`, borra `trabajo/` (no se sube) y haz commit + push a `main`.
-   Si el push falla porque alguien cambió `main`, `git pull --rebase` y repite.
-10. Si algo falla sin arreglo: `estado:"fallo"` + `nota` con el motivo, push, y sigue con la siguiente hora.
+8. `caption`: frase gancho + 1-2 frases de qué va + pregunta para comentarios + los 5 hashtags `datos` del día.
+   `estado:"listo"`. Copia `guion.json` y `hf/assets/words.json` a `archivo/<fecha>/<slug>/`. Añade el título a
+   `cola/historial.txt`. Commit + push a main (si falla, `git pull --rebase` y repite) y actualiza el panel.
+
+## Tarea A2 · Fabricar pueblo (cada hora de 01:00 a 10:00)
+
+1. Igual que A1.1, y además lee `motor-pueblo/formato-y-10-ideas.md` y mira `motor-pueblo/protagonista-3d.jpg`.
+2. Primera entrada `formato:"pueblo"` con `estado:"idea"`. Si no hay, termina.
+3. `trabajo/<slug>/guion.json`: lista de `["N","frase"]` (narrador, 1.ª persona) con 2-4 réplicas cortas de otros
+   (`"A"` adulto/villano grave, `"B"` mujer, `"C"` voz aguda). Empieza por "En este pueblo..." + la regla.
+   Estructura rápida: gancho → 3 reglas graciosas → lo que me pasa a mí → misterio → giro → CTA
+   ("Dale like y suscríbete" con un remate). 55-70 s (unas 170-210 palabras).
+4. `trabajo/<slug>/main.js` copiando `motor-pueblo/ejemplo-casas/main.js`: cambia personajes, decorado y planos
+   (`shot(t, fn)`, un plano cada 1,5-2 s, la cámara siempre se mueve). **El protagonista es siempre**
+   `makeChar({hero:true, pants:'#a0521f', skin:'#f6d2a8'})` (pelo negro, sudadera arcoíris, mochila gris,
+   zapatillas verdes). Sin logos ni nada de Roblox real. Puedes añadir objetos nuevos en tu main.js.
+   Para probar planos sueltos antes del render completo: tras un primer `fabricar.sh` (o montando `build/` a mano),
+   arranca `python3 -m http.server 8123` dentro de `trabajo/<slug>/build` y usa
+   `node render.mjs still 1,5,10 stills_prueba`.
+5. `motor-pueblo/fabricar.sh trabajo/<slug>` (~6-8 min). Revisión como en A1.6 (máx. 2 vueltas).
+6. Sube a `media` como `<fecha>/yt-<NN>-<slug>.mp4`. Rellena `video_url`, `titulo_yt` (título en MAYÚSCULAS acabado en
+   "..." + " #Shorts", máx. 100 caracteres) y `caption` (1-2 frases de qué va + los 5 hashtags `pueblo` del día).
+   `estado:"listo"`. Archivo (guion.json + build/out/timing.json), historial (`cola/historial-pueblo.txt`), push y panel.
 
 ## Tarea B · Publicar (cada hora de 11:00 a 20:00)
 
-1. Clona el repo y abre `cola/<fecha de Madrid>.json`.
-2. Busca la entrada `listo` con la `hora` más baja que sea ≤ la hora actual de Madrid. Si no hay, termina.
-   Publica **solo una** por ejecución.
-3. Comprueba que `video_url` responde (`curl -sI` → 200). Si no, prueba
-   `https://cdn.jsdelivr.net/gh/victorfermuz-jpg/reels-nolosabias@media/<fecha>/<archivo>`.
-4. Publica con Windsor.ai: `execute_action` connector `instagram`, cuenta `17841479918302235`,
-   acción `create_video_post` con `video_url`, `caption` y `share_to_feed: true`.
-   **Ojo:** la llamada suele tardar más de 60 s y puede dar "timed out" aunque se haya publicado.
-   Antes de repetirla, mira `get_action_history` (connector `instagram`): si sale el mismo `video_url`
-   con `succeeded: true`, ya está publicado. **Nunca publiques dos veces el mismo vídeo.**
-   (Probado el 17-dic-2026: Instagram acepta las URL de raw.githubusercontent.)
-5. **YouTube Shorts** (el mismo vídeo, en la misma ejecución): `execute_action` connector `youtube`,
-   cuenta `218713`, acción `upload_video` con `video_url` (el mismo), `title` = el título + " #Shorts"
-   (máx. 100 caracteres), `description` = el caption, `tags` = los hashtags sin #, `category_id: "27"`,
-   `made_for_kids: false`, `privacy_status: "public"`. Igual que en Instagram: si da timeout, mira
-   `get_action_history` (connector `youtube`) antes de repetir. Guarda el id en `youtube_id`.
-   Si YouTube falla, apúntalo en `nota` pero no repitas Instagram.
-6. Guarda `media_id`, `estado:"publicado"`, commit + push. Si falla, `nota` con el error y avisa a Victor.
-7. En la ejecución de las 20:00, además: saca con Windsor `get_data` (connector `instagram`) las
-   visualizaciones, likes, comentarios, guardados y compartidos de los reels de los últimos 7 días y
-   guárdalos en `estadisticas/<fecha>.json`.
+1. Clona el repo y abre la cola de hoy (fecha de Madrid).
+2. Entrada `formato:"datos"`, `estado:"listo"` con la `hora` más baja ≤ hora actual de Madrid. Solo **una** por ejecución.
+3. Comprueba que `video_url` da 200 (`curl -sI`).
+4. Instagram con Windsor.ai: `execute_action` connector `instagram`, cuenta `17841479918302235`, acción
+   `create_video_post` con `video_url`, `caption`, `share_to_feed: true`. Suele tardar >60 s y dar "timed out" aunque
+   publique: **antes de repetir mira `get_action_history`**. Nunca publiques dos veces el mismo vídeo.
+5. Los vídeos `pueblo` NO se suben: Victor lo hace a mano. No uses `upload_video` de YouTube salvo que Victor lo pida.
+6. Guarda `media_id`, `estado:"publicado"`, push y panel.
+7. Haz la Tarea C.
+
+## Tarea C · Analizar y aprender (después de cada publicación)
+
+1. Instagram (`get_data` connector `instagram`, últimos 14 días): por reel `media_id`, `timestamp`, `media_caption`,
+   `media_views`, `media_reach`, `media_like_count`, `media_comments_count`, `media_saved`, `media_shares`,
+   `media_reel_avg_watch_time`, `media_reel_skip_rate`.
+2. YouTube (`get_data` connector `youtube`, cuenta `218713`, últimos 14 días): por vídeo `video`, `video_title`,
+   `views`, `likes`, `comments`, `shares`, `average_view_duration`, `average_view_percentage`, `subscribers_gained`;
+   y para los 3 más recientes la curva de retención (`elapsed_video_time_ratio`, `audience_watch_ratio`,
+   `relative_retention_performance`, filtro `["video","eq","<id>"]`).
+3. Cruza con `archivo/` para saber **qué frase/escena** había en el segundo donde más gente se va (caída más fuerte
+   de la curva). En Instagram, `skip_rate` alto = se van en los 3 primeros segundos → el gancho falla.
+4. Reescribe `aprendizajes.md` (máx. ~60 líneas, conserva las peticiones de Victor del principio): ranking por
+   visualizaciones y retención, qué temas, ganchos y duraciones funcionan, dónde se va la gente y qué cambiar.
+   Reglas concretas, con fecha y con la cifra que las respalda. Commit + push.
+5. Guarda las cifras en `estadisticas/<fecha>.json`.

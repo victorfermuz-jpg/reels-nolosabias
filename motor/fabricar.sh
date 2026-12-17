@@ -15,7 +15,7 @@ rm -f "$P/index.html"
 mkdir -p "$P/assets" "$P/compositions"
 cp "$R"/motor/assets/* "$P/assets/"
 python3 "$R/motor/voz.py" "$V/guion.json" "$P/assets" --voz "$VOZ" --velocidad "${VELOCIDAD:-1.1}" ${PRUEBA:+--motor prueba}
-echo '{"music":"assets/music.wav","music_vol":0.16}' > "$V/extra.json"
+echo '{"music":"assets/music.wav","music_vol":0.12}' > "$V/extra.json"
 python3 "$R/motor/tiempos.py" "$V/guion.json" "$P/assets/words.json" "$V/timing.json" "$V/extra.json"
 TOTAL=$(python3 -c "import json;print(json.load(open('$V/timing.json'))['total'])")
 python3 -c "import json;T=json.load(open('$V/timing.json'));import wave;w=wave.open('$P/assets/voice.wav');T['voice_dur']=round(w.getnframes()/w.getframerate(),2);json.dump(T,open('$V/timing.json','w'),ensure_ascii=False,indent=1)"

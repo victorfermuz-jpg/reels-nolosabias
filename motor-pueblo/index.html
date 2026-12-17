@@ -1,0 +1,11 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>@font-face{font-family:Montserrat;font-weight:900;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2)}
+body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+const p=new URLSearchParams(location.search); window.VW=+(p.get('w')||1080); window.VH=+(p.get('h')||1920);
+await document.fonts.load('900 60px Montserrat');
+window.TIMING=await (await fetch('out/timing.json')).json();
+try{ await import('./main.js'); }catch(e){ window.ERR=String(e.stack||e); }
+</script></body></html>
