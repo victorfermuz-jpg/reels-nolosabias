@@ -5,6 +5,11 @@
 - Algunos efectos de sonido estaban altos: efectos siempre bajos, por debajo de la voz.
 - Duración: datos 30-45 s.
 
+## Fútbol (@minuto90.datos)
+
+Sin datos todavía: los primeros 10 reels salen el 18-dic (11:30-20:30). Mientras no haya cifras, aplica las
+reglas de Datos de abajo (dato fuerte en <2 s, 30-40 s, sin anunciar la explicación, pregunta fácil A/B).
+
 ## Datos (actualizado 17-dic-2026, 20:05)
 
 ### Ranking Instagram (@nolosabias240)

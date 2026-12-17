@@ -3,23 +3,27 @@
 Escribe todo en español de España. Repositorio: `victorfermuz-jpg/reels-nolosabias` (público).
 Rama `main`: código, cola, archivo y aprendizajes. Rama `media`: solo los MP4.
 
-## Dos formatos, 20 vídeos al día
+## Tres formatos, 30 vídeos al día
 
 | formato | red | motor | duración | publicación |
 |---|---|---|---|---|
 | `datos` (datos curiosos) | Instagram @nolosabias240 | `motor/` (HyperFrames, dibujos SVG) | **30-45 s** | automática, 11:00-20:00, uno por hora |
+| `futbol` (curiosidades de fútbol) | Instagram **@minuto90.datos** (cuenta Windsor `17841478007310943`) | `motor/` + `motor/futbol.py` (dibujos de fútbol) | **30-40 s** | automática, 11:30-20:30, uno por hora |
 | `pueblo` ("En este pueblo...", 3D de bloques) | YouTube, canal "En este pueblo" | `motor-pueblo/` (Three.js) | **55-70 s** | **manual**: Victor los sube desde el panel (Windsor gratis solo deja 1 subida/día a YouTube) |
 
 Reglas de Victor para TODOS los vídeos (17-dic-2026):
 - **Ritmo rápido**: frases cortas, sin pausas largas, plano nuevo cada 1,5-2 s. Voz de Álvaro más rápida
-  (datos: `VELOCIDAD=1.2`; pueblo: narrador +20 %, ya está en `motor-pueblo/voz.py`).
+  (datos y fútbol: `VELOCIDAD=1.2`; pueblo: narrador +20 %, ya está en `motor-pueblo/voz.py`).
 - **Efectos de sonido suaves**: nunca por encima de la voz. Datos: volumen de efectos ≤ 0,3 y música 0,12.
   Pueblo: la mezcla de `motor-pueblo/fabricar.sh` ya los deja bajos; no los subas.
 - Descripción de cada vídeo = 1-2 frases de qué va + **exactamente 5 hashtags virales** del día (ver abajo).
 - Antes de escribir un guion, lee `aprendizajes.md` y aplica lo que diga.
+- **Nunca mezcles cuentas**: los vídeos `futbol` van SOLO a @minuto90.datos (`17841478007310943`) y los `datos` SOLO a
+  @nolosabias240 (`17841479918302235`). Cada entrada de la cola de fútbol lleva su `cuenta`; publica en esa.
 
 ```
-motor/               datos: fabricar.sh, voz.py, tiempos.py, art.py, musica_sfx.py
+motor/               datos y fútbol: fabricar.sh, voz.py, tiempos.py, art.py, musica_sfx.py
+motor/futbol.py      fútbol: balón, portería, árbitro, portero, futbolistas, marcador, césped, estadio, Luna, niebla...
 ejemplo/miel/        datos: vídeo de referencia (guion.json + build.py)
 guia-de-estilo.md    datos: estilo visual
 motor-pueblo/        pueblo: fabricar.sh, world.js (pueblo y personajes), voz.py, musica.py, render.mjs
@@ -28,7 +32,7 @@ motor-pueblo/formato-y-10-ideas.md   pueblo: estructura del formato
 motor-pueblo/protagonista-3d.jpg     pueblo: PROTAGONISTA FIJO (ver abajo)
 cola/AAAA-MM-DD.json los 20 vídeos de cada día
 cola/hashtags-AAAA-MM-DD.json  hashtags del día por formato
-cola/historial*.txt  temas ya hechos (no repetir)
+cola/historial*.txt  temas ya hechos (no repetir): historial.txt (datos), historial-futbol.txt, historial-pueblo.txt
 archivo/AAAA-MM-DD/<slug>/     guion y tiempos de cada vídeo hecho (para el análisis)
 aprendizajes.md      lo que funciona y lo que no, según los datos (se actualiza tras cada publicación)
 ```
@@ -40,9 +44,11 @@ aprendizajes.md      lo que funciona y lo que no, según los datos (se actualiza
   "estado":"idea",   // idea → listo → publicado  (o: fallo). En pueblo: listo = esperando a que Victor lo suba
   "video_url":"","caption":"","titulo_yt":"","media_id":"","youtube_id":"","nota":""}]
 ```
-Si Victor ha dejado los temas (como el 18-dic), **úsalos tal cual**. Si no hay cola para hoy, la primera
-ejecución de la noche (de cualquier formato) crea las 20 entradas (10 datos 11-20 h, 10 pueblo 11-20 h), sin
-repetir nada de los historiales, y hace push enseguida.
+Si Victor ha dejado los temas (como el 18-dic, también los 10 de fútbol), **úsalos tal cual**. Si no hay cola para hoy, la primera
+ejecución de la noche (de cualquier formato) crea las 30 entradas (10 datos 11-20 h, 10 futbol 11-20 h con
+`"cuenta":"17841478007310943"`, 10 pueblo 11-20 h), sin repetir nada de los historiales, y hace push enseguida.
+Si la cola ya existe pero no tiene entradas de tu formato, añádelas tú (fútbol: curiosidades reales con fuente,
+formato "¿Y si...?": récords, anécdotas, partidos absurdos, física del balón).
 
 ## Panel de Victor (siempre que cambies la cola)
 
@@ -56,7 +62,7 @@ con `db_write` de claude-artifacts: op `set`, path `cola/<fecha>`, data `{"video
 La primera ejecución de cada formato del día (si no existe `cola/hashtags-<fecha>.json` o le falta tu formato):
 busca en la web (2-3 búsquedas) qué hashtags se usan más este mes en vídeos de ese tipo en español
 (datos: Reels de curiosidades / "sabías que"; pueblo: Shorts de historias animadas tipo Roblox) y guarda 5 por formato:
-`{"datos":[5 hashtags],"pueblo":[5 hashtags],"fuentes":[urls]}`. Cada día se vuelven a buscar.
+(futbol: Reels de curiosidades de fútbol en español) `{"datos":[5],"futbol":[5],"pueblo":[5],"fuentes":[urls]}`. Cada día se vuelven a buscar.
 
 ## Tarea A1 · Fabricar datos (cada hora de 01:00 a 10:00)
 
@@ -80,6 +86,20 @@ busca en la web (2-3 búsquedas) qué hashtags se usan más este mes en vídeos 
 8. `caption`: frase gancho + 1-2 frases de qué va + pregunta para comentarios + los 5 hashtags `datos` del día.
    `estado:"listo"`. Copia `guion.json` y `hf/assets/words.json` a `archivo/<fecha>/<slug>/`. Añade el título a
    `cola/historial.txt`. Commit + push a main (si falla, `git pull --rebase` y repite) y actualiza el panel.
+
+## Tarea A3 · Fabricar fútbol (cada hora de 01:30 a 10:30)
+
+Igual que A1, con estos cambios:
+- Entrada: la primera `formato:"futbol"` con `estado:"idea"`. Si no hay, termina.
+- Duración **30-40 s** (unas 95-120 palabras a velocidad 1.2). Si `final.mp4` dura <30 o >40 s, ajusta y repite.
+- Si la `idea` pide algo concreto ("cuéntalo día a día", "dilo", "avisa de que..."), el guion tiene que cumplirlo.
+- Dibujos: en `build.py` importa `art as A` **y** `futbol as F` (los dos en `motor/`). Usa `F.player`, `F.referee`,
+  `F.keeper`, `F.ball`, `F.goal`, `F.red_card`, `F.scoreboard`, `F.bg_pitch`, `F.bg_stadium`... Si necesitas un
+  dibujo nuevo que pueda servir para otros vídeos, añádelo a `motor/futbol.py` (y haz push), no lo escondas en build.py.
+  Nada de escudos, camisetas ni caras reales de clubes o jugadores: colores genéricos.
+- Revisión como A1.6 y, además, mira que los números y nombres (marcadores, años, minutos) están bien escritos.
+- MP4 en `media` como `<fecha>/fut-<NN>-<slug>.mp4`. `caption` igual que A1.8 pero con los 5 hashtags `futbol`.
+- Archivo en `archivo/<fecha>/<slug>/` e historial en `cola/historial-futbol.txt`.
 
 ## Tarea A2 · Fabricar pueblo (cada hora de 01:00 a 10:00)
 
@@ -113,6 +133,13 @@ busca en la web (2-3 búsquedas) qué hashtags se usan más este mes en vídeos 
 6. Guarda `media_id`, `estado:"publicado"`, push y panel.
 7. Haz la Tarea C.
 
+## Tarea B2 · Publicar fútbol (cada hora de 11:30 a 20:30)
+
+Igual que la Tarea B pero con entradas `formato:"futbol"` y en la cuenta **`17841478007310943`** (@minuto90.datos),
+nunca en la de datos. Una por ejecución, `hora` ≤ hora actual de Madrid. Después haz la Tarea C solo para esa
+cuenta (paso C.1 con la cuenta `17841478007310943`, sin YouTube) y escribe en la sección **Fútbol** de
+`aprendizajes.md`; las cifras van en `estadisticas/<fecha>-futbol.json`.
+
 ## Tarea C · Analizar y aprender (después de cada publicación)
 
 1. Instagram (`get_data` connector `instagram`, últimos 14 días): por reel `media_id`, `timestamp`, `media_caption`,
@@ -124,7 +151,8 @@ busca en la web (2-3 búsquedas) qué hashtags se usan más este mes en vídeos 
    `relative_retention_performance`, filtro `["video","eq","<id>"]`).
 3. Cruza con `archivo/` para saber **qué frase/escena** había en el segundo donde más gente se va (caída más fuerte
    de la curva). En Instagram, `skip_rate` alto = se van en los 3 primeros segundos → el gancho falla.
-4. Reescribe `aprendizajes.md` (máx. ~60 líneas, conserva las peticiones de Victor del principio): ranking por
+4. Reescribe `aprendizajes.md` (máx. ~60 líneas por sección, conserva las peticiones de Victor del principio y
+   **no toques la sección de la otra cuenta**: B toca Datos/YouTube, B2 toca Fútbol): ranking por
    visualizaciones y retención, qué temas, ganchos y duraciones funcionan, dónde se va la gente y qué cambiar.
    Reglas concretas, con fecha y con la cifra que las respalda. Commit + push.
 5. Guarda las cifras en `estadisticas/<fecha>.json`.

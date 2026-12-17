@@ -61,6 +61,8 @@ def face(expr, cid, i):
 
 # ---------- hats ----------
 def hat(kind):
+    if kind.startswith("<"):  # SVG propio (pelo, gorro del portero...) que se mueve con la cabeza
+        return kind
     if kind == "safari":
         return (f'<path d="M78 128 q122 -150 244 0 z" fill="#D9B77A" stroke="{INK}" stroke-width="{SW}" stroke-linejoin="round"/>'
                 f'<path d="M84 118 q116 -26 232 0" fill="none" stroke="#7a4a22" stroke-width="16"/>'

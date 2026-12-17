@@ -1,0 +1,194 @@
+"""Dibujos de fútbol para los reels de @minuto90.datos (mismo estilo que art.py: trazo grueso, colores planos).
+Uso en build.py:  import art as A, futbol as F   (los dos están en motor/).
+Personajes (mismas ids que A.character: #<cid>-head, #<cid>-f<i>, .eyes): F.player(cid, shirt, n=dorsal, pelo="corto"|"rizos"|""),
+F.referee(cid), F.keeper(cid). Objetos: ball, goal, red_card, whistle, scoreboard, trophy, shrimp, scale_weigh, bandage.
+Fondos: bg_pitch (día/noche), bg_stadium, bg_moon, bg_xray, fog (capa encima). Si te falta algo, añádelo aquí (no en build.py).
+"""
+import math
+from art import svg, INK, SW, character
+
+GRASS1, GRASS2 = "#4CAF50", "#43A047"
+
+
+# ---------- objetos ----------
+def ball(cid="ball", w=160):
+    """Balón clásico. Gira con: tl.to("#<cid>-rot",{rotation:360,...})"""
+    pents = ""
+    for k in range(5):
+        a = math.radians(-90 + 72 * k)
+        cx, cy = 100 + 62 * math.cos(a), 100 + 62 * math.sin(a)
+        pts = " ".join(f"{cx+22*math.cos(math.radians(-90+72*j)+a+math.pi/2):.0f},{cy+22*math.sin(math.radians(-90+72*j)+a+math.pi/2):.0f}" for j in range(5))
+        pents += f'<polygon points="{pts}" fill="{INK}"/>'
+    centre = " ".join(f"{100+26*math.cos(math.radians(-90+72*j)):.0f},{100+26*math.sin(math.radians(-90+72*j)):.0f}" for j in range(5))
+    inner = (f'<g id="{cid}-rot" style="transform-origin:100px 100px">'
+             f'<clipPath id="{cid}-c"><circle cx="100" cy="100" r="86"/></clipPath>'
+             f'<circle cx="100" cy="100" r="86" fill="#fff"/><g clip-path="url(#{cid}-c)">{pents}<polygon points="{centre}" fill="{INK}"/></g>'
+             f'<circle cx="100" cy="100" r="86" fill="none" stroke="{INK}" stroke-width="{SW}"/></g>')
+    return svg(inner, "0 0 200 200", w, w)
+
+
+def goal(cid="goal", w=900, net=True):
+    """Portería vista de frente (postes blancos + red)."""
+    mesh = ""
+    if net:
+        mesh = "".join(f'<path d="M{x} 70 l{(x-450)*0.06:.0f} 330" stroke="#cfd8dc" stroke-width="4"/>' for x in range(80, 830, 50))
+        mesh += "".join(f'<path d="M70 {y} H830" stroke="#cfd8dc" stroke-width="4"/>' for y in range(110, 400, 45))
+    inner = (f'<rect x="70" y="70" width="760" height="330" fill="#fff" opacity=".18"/>{mesh}'
+             f'<path d="M50 420 V50 H850 V420" fill="none" stroke="{INK}" stroke-width="44" stroke-linejoin="round"/>'
+             f'<path d="M50 420 V50 H850 V420" fill="none" stroke="#fff" stroke-width="26" stroke-linejoin="round"/>')
+    return svg(inner, "0 0 900 440", w, int(w * 440 / 900))
+
+
+def red_card(cid="rc", w=200, color="#E53935"):
+    inner = (f'<g id="{cid}-c" style="transform-origin:80px 120px"><rect x="20" y="10" width="120" height="170" rx="14" fill="{color}" stroke="{INK}" stroke-width="{SW}"/>'
+             '<rect x="36" y="26" width="30" height="80" rx="10" fill="#fff" opacity=".3"/></g>')
+    return svg(inner, "0 0 160 190", w, int(w * 190 / 160))
+
+
+def whistle(w=160):
+    inner = (f'<path d="M30 60 h90 a40 40 0 1 1 -10 50 h-80z" fill="#CFD8DC" stroke="{INK}" stroke-width="8" stroke-linejoin="round"/>'
+             f'<circle cx="140" cy="85" r="14" fill="#90A4AE" stroke="{INK}" stroke-width="6"/>'
+             f'<path d="M30 60 q-16 -30 -10 -50" fill="none" stroke="#E53935" stroke-width="8"/>')
+    return svg(inner, "0 0 200 150", w, int(w * 150 / 200))
+
+
+def scoreboard(cid="sb", left="0", right="0", t1="LOCAL", t2="VISITA", w=860, clock=""):
+    """Marcador. Cambia la cifra con tl.set("#<cid>-l",{textContent:"5"},t) o reemplaza el bloque."""
+    ck = (f'<rect x="330" y="200" width="200" height="66" rx="12" fill="#263238" stroke="{INK}" stroke-width="6"/>'
+          f'<text id="{cid}-t" x="430" y="248" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="44" fill="#FFD23F">{clock}</text>') if clock else ""
+    inner = (f'<rect x="10" y="10" width="840" height="200" rx="26" fill="#37474F" stroke="{INK}" stroke-width="{SW}"/>'
+             f'<rect x="40" y="70" width="320" height="120" rx="16" fill="#111"/><rect x="500" y="70" width="320" height="120" rx="16" fill="#111"/>'
+             f'<text x="200" y="56" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="40" fill="#fff">{t1}</text>'
+             f'<text x="660" y="56" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="40" fill="#fff">{t2}</text>'
+             f'<text id="{cid}-l" x="200" y="168" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="104" fill="#FFD23F">{left}</text>'
+             f'<text id="{cid}-r" x="660" y="168" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="104" fill="#FFD23F">{right}</text>'
+             f'<text x="430" y="160" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="90" fill="#fff">-</text>{ck}')
+    return svg(inner, "0 0 860 280", w, int(w * 280 / 860))
+
+
+def trophy(w=300):
+    inner = (f'<path d="M80 30 h140 v70 a70 70 0 0 1 -140 0z" fill="#FFC83D" stroke="{INK}" stroke-width="{SW}" stroke-linejoin="round"/>'
+             f'<path d="M80 50 h-40 q0 60 50 70 M220 50 h40 q0 60 -50 70" fill="none" stroke="{INK}" stroke-width="{SW}"/>'
+             f'<rect x="135" y="168" width="30" height="50" fill="#FFC83D" stroke="{INK}" stroke-width="8"/>'
+             f'<rect x="90" y="218" width="120" height="40" rx="8" fill="#8D6E63" stroke="{INK}" stroke-width="8"/>'
+             '<rect x="100" y="44" width="22" height="70" rx="10" fill="#fff" opacity=".45"/>')
+    return svg(inner, "0 0 300 270", w, int(w * 270 / 300))
+
+
+def shrimp(w=200, cid="sh"):
+    segs = "".join(f'<path d="M{60+k*22} {70+k*6} q10 -30 20 -36" fill="none" stroke="#C0522E" stroke-width="5"/>' for k in range(5))
+    inner = (f'<path d="M40 90 q30 -70 120 -50 q50 14 40 60 q-10 30 -40 30 q20 -30 -10 -40 q-60 -20 -90 40 q-26 -10 -20 -40z" fill="#FF8A65" stroke="{INK}" stroke-width="8" stroke-linejoin="round"/>'
+             f'{segs}<circle cx="70" cy="70" r="7" fill="{INK}"/>'
+             f'<path d="M48 76 q-40 -30 -40 -60 M54 70 q-20 -40 0 -64" fill="none" stroke="{INK}" stroke-width="4"/>')
+    return svg(inner, "0 0 220 150", w, int(w * 150 / 220))
+
+
+def scale_weigh(w=520, cid="bs"):
+    """Báscula grande (para pesajes)."""
+    inner = (f'<rect x="60" y="300" width="400" height="60" rx="14" fill="#90A4AE" stroke="{INK}" stroke-width="{SW}"/>'
+             f'<rect x="230" y="120" width="60" height="180" fill="#B0BEC5" stroke="{INK}" stroke-width="{SW}"/>'
+             f'<circle cx="260" cy="110" r="96" fill="#fff" stroke="{INK}" stroke-width="{SW}"/>'
+             + "".join(f'<path d="M{260+80*math.cos(math.radians(a)):.0f} {110+80*math.sin(math.radians(a)):.0f} L{260+66*math.cos(math.radians(a)):.0f} {110+66*math.sin(math.radians(a)):.0f}" stroke="{INK}" stroke-width="6"/>' for a in range(-210, 31, 30))
+             + f'<g id="{cid}-n" style="transform-origin:260px 110px"><path d="M260 110 L260 40" stroke="#E53935" stroke-width="10" stroke-linecap="round"/></g>'
+             f'<circle cx="260" cy="110" r="12" fill="{INK}"/>')
+    return svg(inner, "0 0 520 370", w, int(w * 370 / 520))
+
+
+def bandage(w=120):
+    inner = (f'<rect x="10" y="30" width="140" height="56" rx="26" fill="#F5C99B" stroke="{INK}" stroke-width="7" transform="rotate(-20 80 58)"/>'
+             '<rect x="58" y="38" width="44" height="40" rx="6" fill="#fff" opacity=".7" transform="rotate(-20 80 58)"/>')
+    return svg(inner, "0 0 160 120", w, int(w * 120 / 160))
+
+
+def number(n, x=200, y=492, color="#fff"):
+    """Dorsal para pasar como extra_front de A.character (coordenadas del personaje)."""
+    return (f'<text x="{x}" y="{y}" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="70" '
+            f'fill="{color}" stroke="{INK}" stroke-width="6" paint-order="stroke">{n}</text>')
+
+
+# ---------- personajes ----------
+HAIR = {"corto": "M66 190 q-16 -170 134 -172 q150 2 134 172 q-30 -96 -134 -96 q-104 0 -134 96z",
+        "rizos": "M62 200 q-30 -60 0 -110 q10 -70 80 -80 q60 -40 120 0 q70 10 80 80 q30 50 0 110 q-40 -100 -140 -100 q-100 0 -140 100z"}
+
+
+def hair(kind="corto", color="#3E2723"):
+    """Pelo (para extra_front de A.character). kind: corto | rizos | "" (calvo)."""
+    return f'<path d="{HAIR[kind]}" fill="{color}" stroke="{INK}" stroke-width="8" stroke-linejoin="round"/>' if kind else ""
+
+
+def player(cid, shirt="#E53935", n=None, exprs=("neutral",), arms="down", stripes=False, w=400, extra_front="",
+           pelo="corto", pelo_color="#3E2723"):
+    return character(cid, hat_kind=hair(pelo, pelo_color), shirt=shirt, stripes=stripes, exprs=exprs, arms=arms,
+                     extra_front=(number(n) if n is not None else "") + extra_front, w=w)
+
+
+def referee(cid, exprs=("neutral",), arms="down", w=400, extra_front=""):
+    return character(cid, hat_kind=hair("corto", "#9E9E9E"), shirt="#212121", exprs=exprs, arms=arms, w=w,
+                     extra_front='<path d="M170 330 l30 30 l30 -30" fill="none" stroke="#fff" stroke-width="8"/>' + extra_front)
+
+
+def keeper(cid, exprs=("neutral",), arms="down", shirt="#7CB342", w=400, gloves=True, extra_front=""):
+    from art import ARMS
+    g = ""
+    if gloves:
+        (_, _, h1, h2) = ARMS[arms]
+        g = "".join(f'<circle cx="{x}" cy="{y}" r="24" fill="#FFEB3B" stroke="{INK}" stroke-width="7"/>' for x, y in (h1, h2))
+    cap = f'<path d="M72 150 q128 -190 256 0 z" fill="#263238" stroke="{INK}" stroke-width="{SW}" stroke-linejoin="round"/>'
+    return character(cid, hat_kind=cap, shirt=shirt, exprs=exprs, arms=arms, w=w,
+                     extra_front=g + number(1) + extra_front)
+
+
+# ---------- fondos (1080x1920) ----------
+def bg_pitch(cid="pitch", night=False):
+    """Césped a rayas con líneas, en perspectiva suave. Grada arriba."""
+    stripes = "".join(f'<rect x="0" y="{700+k*140}" width="1080" height="140" fill="{GRASS1 if k % 2 else GRASS2}"/>' for k in range(9))
+    sky = "#0D1B3E" if night else "#8FD3FF"
+    crowd = "".join(f'<circle cx="{x}" cy="{y}" r="22" fill="{c}"/>'
+                    for i, (x, y, c) in enumerate((x, y, ["#E53935", "#FFD23F", "#1E88E5", "#fff", "#8E24AA"][(x // 44 + y) % 5])
+                                                  for y in range(420, 640, 50) for x in range(20 + (y // 50 % 2) * 22, 1080, 44)))
+    lights = "".join(f'<circle cx="{x}" cy="150" r="40" fill="#FFF59D" opacity=".9"/>' for x in (140, 940)) if night else ""
+    inner = (f'<rect width="1080" height="1920" fill="{sky}"/>{lights}'
+             f'<rect y="380" width="1080" height="320" fill="#455A64"/>{crowd}'
+             f'<rect y="660" width="1080" height="40" fill="#1E88E5"/>'
+             f'{stripes}<path d="M0 1310 H1080" stroke="#fff" stroke-width="10" opacity=".8"/>'
+             '<ellipse cx="540" cy="1310" rx="300" ry="110" fill="none" stroke="#fff" stroke-width="10" opacity=".8"/>'
+             '<circle cx="540" cy="1310" r="12" fill="#fff"/>')
+    return svg(inner, "0 0 1080 1920", 1080, 1920)
+
+
+def bg_stadium(cid="stad", c1="#1E3A8A", c2="#0B1437"):
+    """Fondo azul de estadio con focos (para datos/cifras grandes)."""
+    rays = "".join(f'<path d="M{x} -40 L{x-260} 1920 L{x+260} 1920z" fill="#fff" opacity=".06"/>' for x in (180, 540, 900))
+    inner = (f'<defs><radialGradient id="{cid}-g" cx=".5" cy=".35" r=".9"><stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></radialGradient></defs>'
+             f'<rect width="1080" height="1920" fill="url(#{cid}-g)"/>{rays}'
+             + "".join(f'<circle cx="{x}" cy="{y}" r="5" fill="#fff" opacity=".25"/>' for x in range(40, 1080, 120) for y in range(60, 1920, 160)))
+    return svg(inner, "0 0 1080 1920", 1080, 1920)
+
+
+def bg_moon(cid="moon"):
+    stars = "".join(f'<circle cx="{(k*197)%1080}" cy="{(k*331)%1100}" r="{2+k%4}" fill="#fff" opacity=".8"/>' for k in range(70))
+    craters = "".join(f'<ellipse cx="{x}" cy="{y}" rx="{r}" ry="{r*0.35:.0f}" fill="#9E9E9E" stroke="#757575" stroke-width="5"/>'
+                      for x, y, r in ((160, 1420, 70), (700, 1500, 110), (420, 1720, 90), (950, 1780, 60), (300, 1300, 40)))
+    earth = ('<circle cx="840" cy="300" r="110" fill="#1E88E5" stroke="#0D47A1" stroke-width="8"/>'
+             '<path d="M770 260 q40 -40 70 0 q20 40 -20 60 q-30 -10 -50 -60z M860 330 q30 -20 50 10 q-10 30 -40 20z" fill="#66BB6A"/>')
+    inner = (f'<rect width="1080" height="1920" fill="#050816"/>{stars}{earth}'
+             f'<path d="M0 1260 q540 -90 1080 0 V1920 H0z" fill="#BDBDBD" stroke="{INK}" stroke-width="{SW}"/>{craters}')
+    return svg(inner, "0 0 1080 1920", 1080, 1920)
+
+
+def fog(cid="fog", opacity=.85):
+    """Capa de niebla para poner encima de un fondo (z alto). Anímala con x lento."""
+    blobs = "".join(f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{rx*0.45:.0f}" fill="#ECEFF1"/>'
+                    for x, y, rx in ((100, 700, 380), (600, 820, 460), (1000, 660, 360), (300, 1100, 520), (900, 1200, 480), (500, 1500, 560)))
+    inner = f'<defs><filter id="{cid}-b"><feGaussianBlur stdDeviation="40"/></filter></defs><g filter="url(#{cid}-b)" opacity="{opacity}">{blobs}</g>'
+    return svg(inner, "0 0 1080 1920", 1080, 1920)
+
+
+def bg_xray(cid="xr"):
+    """Radiografía de cuello (negativo azul)."""
+    vert = "".join(f'<rect x="490" y="{y}" width="100" height="70" rx="20" fill="#E3F2FD" opacity=".85"/>' for y in range(560, 1300, 92))
+    crack = '<path d="M478 930 l40 14 l-12 18 l50 10 l-10 20 l60 8" fill="none" stroke="#FF5252" stroke-width="12" stroke-linecap="round"/>'
+    inner = (f'<rect width="1080" height="1920" fill="#0A1F33"/>'
+             '<path d="M380 300 q160 -140 320 0 q60 160 -20 280 q-20 40 -40 60 V1400 H440 V640 q-20 -20 -40 -60 q-80 -120 -20 -280z" fill="#1E4A6E" opacity=".7"/>'
+             f'{vert}{crack}')
+    return svg(inner, "0 0 1080 1920", 1080, 1920)
