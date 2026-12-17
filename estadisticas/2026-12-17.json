@@ -1,10 +1,38 @@
 {
-  "fecha_analisis": "2026-12-17T18:05+01:00",
-  "instagram": [
-    {"media_id": "17984018820129070", "slug": "miel", "publicado": "2026-12-17T15:42+01:00", "duracion_s": 63.8,
-     "views": 79, "reach": 54, "likes": 1, "comentarios": 0, "guardados": 0, "compartidos": 0,
-     "avg_watch_s": 16.9, "retencion_media_pct": 26.5, "skip_rate": 0.397}
-  ],
-  "youtube": [],
-  "notas": "18:05: mismas cifras que a las 17:10 (caché Windsor ~56 min, sin refresco a demanda). Datos de Instagram ~1,5 h después de publicar. YouTube (cuenta 218713) aún no devuelve filas: la analítica suele tardar 24-72 h."
+ "fecha_analisis": "2026-12-17T19:05+01:00",
+ "instagram": [
+  {
+   "media_id": "17984018820129070",
+   "slug": "miel",
+   "publicado": "2026-12-17T15:42+01:00",
+   "duracion_s": 63.8,
+   "views": 204,
+   "reach": 154,
+   "likes": 3,
+   "comentarios": 0,
+   "guardados": 0,
+   "compartidos": 0,
+   "avg_watch_s": 21.0,
+   "retencion_media_pct": 32.9,
+   "skip_rate": 0.345
+  }
+ ],
+ "youtube": [],
+ "historico": [
+  {
+   "hora": "17:10",
+   "views": 79,
+   "reach": 54,
+   "avg_watch_s": 16.9,
+   "skip_rate": 0.397
+  },
+  {
+   "hora": "19:05",
+   "views": 204,
+   "reach": 154,
+   "avg_watch_s": 21.0,
+   "skip_rate": 0.345
+  }
+ ],
+ "notas": "Hoy (17-dic) no hay cola: nada que publicar. YouTube (cuenta 218713) sigue sin filas (caché ~2 h; la analítica tarda 24-72 h)."
 }
