@@ -1,0 +1,122 @@
+[
+ {
+  "n": 1,
+  "hora": 11,
+  "slug": "pulpo-tres-corazones",
+  "titulo": "El pulpo tiene tres corazones",
+  "idea": "Tiene tres corazones y sangre azul (por la hemocianina, con cobre); el corazón principal se para cuando nada, por eso prefiere arrastrarse.",
+  "estado": "idea",
+  "video_url": "",
+  "caption": "",
+  "media_id": "",
+  "nota": ""
+ },
+ {
+  "n": 2,
+  "hora": 12,
+  "slug": "venus-dia-mas-largo",
+  "titulo": "En Venus un día dura más que un año",
+  "idea": "Venus tarda 243 días terrestres en girar sobre sí mismo y 225 en dar la vuelta al Sol; además gira al revés y el Sol sale por el oeste.",
+  "estado": "idea",
+  "video_url": "",
+  "caption": "",
+  "media_id": "",
+  "nota": ""
+ },
+ {
+  "n": 3,
+  "hora": 13,
+  "slug": "platano-radiactivo",
+  "titulo": "El plátano es radiactivo",
+  "idea": "Los plátanos tienen potasio-40, que es radiactivo; hay hasta una medida en broma, la 'dosis equivalente a un plátano'. Haría falta comer millones para notarlo.",
+  "estado": "idea",
+  "video_url": "",
+  "caption": "",
+  "media_id": "",
+  "nota": ""
+ },
+ {
+  "n": 4,
+  "hora": 14,
+  "slug": "vacas-mejores-amigas",
+  "titulo": "Las vacas tienen mejores amigas",
+  "idea": "Un estudio de 2013 vio que las vacas se estresan menos (pulso más bajo) cuando están con su vaca favorita que con una desconocida.",
+  "estado": "idea",
+  "video_url": "",
+  "caption": "",
+  "media_id": "",
+  "nota": ""
+ },
+ {
+  "n": 5,
+  "hora": 15,
+  "slug": "cleopatra-luna",
+  "titulo": "Cleopatra está más cerca de la Luna que de las pirámides",
+  "idea": "La Gran Pirámide se construyó hacia el 2560 a. C.; Cleopatra vivió hacia el 69-30 a. C. Hay más tiempo entre pirámide y Cleopatra que entre Cleopatra y la llegada a la Luna en 1969.",
+  "estado": "idea",
+  "video_url": "",
+  "caption": "",
+  "media_id": "",
+  "nota": ""
+ },
+ {
+  "n": 6,
+  "hora": 16,
+  "slug": "tiburones-mas-viejos-que-arboles",
+  "titulo": "Los tiburones son más antiguos que los árboles",
+  "idea": "Los primeros tiburones aparecieron hace unos 450 millones de años; los primeros árboles, hace unos 385 millones.",
+  "estado": "idea",
+  "video_url": "",
+  "caption": "",
+  "media_id": "",
+  "nota": ""
+ },
+ {
+  "n": 7,
+  "hora": 17,
+  "slug": "flamencos-rosas",
+  "titulo": "Los flamencos nacen grises",
+  "idea": "Nacen grises y se vuelven rosas por los carotenoides de las algas y gambitas que comen; si dejan de comerlas, pierden el color.",
+  "estado": "idea",
+  "video_url": "",
+  "caption": "",
+  "media_id": "",
+  "nota": ""
+ },
+ {
+  "n": 8,
+  "hora": 18,
+  "slug": "everest-crece",
+  "titulo": "El Everest sigue creciendo",
+  "idea": "La placa india sigue empujando contra Asia y el Himalaya sube unos milímetros al año.",
+  "estado": "idea",
+  "video_url": "",
+  "caption": "",
+  "media_id": "",
+  "nota": ""
+ },
+ {
+  "n": 9,
+  "hora": 19,
+  "slug": "koalas-huellas",
+  "titulo": "Los koalas tienen huellas dactilares como las nuestras",
+  "idea": "Sus huellas son tan parecidas a las humanas que al microscopio cuesta distinguirlas; aparecieron por evolución por separado.",
+  "estado": "idea",
+  "video_url": "",
+  "caption": "",
+  "media_id": "",
+  "nota": ""
+ },
+ {
+  "n": 10,
+  "hora": 20,
+  "slug": "torre-eiffel-crece",
+  "titulo": "La Torre Eiffel crece en verano",
+  "idea": "El hierro se dilata con el calor y la torre puede ganar hasta unos 15 cm de altura en los días más calurosos.",
+  "estado": "idea",
+  "video_url": "",
+  "caption": "",
+  "media_id": "",
+  "nota": ""
+ }
+]
