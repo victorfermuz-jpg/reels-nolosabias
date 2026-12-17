@@ -74,6 +74,8 @@ busca en la web (2-3 búsquedas) qué hashtags se usan más este mes en vídeos 
    textos tapados, cosas fuera de cuadro, escenas vacías, datos mal escritos. Corrige y vuelve a montar (máx. 2 vueltas).
 7. Sube el MP4 a la rama `media` en `<fecha>/<NN>-<slug>.mp4`
    (`git fetch --depth 1 origin media && git worktree add /tmp/media FETCH_HEAD`, copia, commit, `git push origin HEAD:media`).
+   Los dos formatos se montan a la vez y suben a la misma rama: si el push a `media` o a `main` es rechazado,
+   `git pull --rebase` (en `/tmp/media`: `git pull --rebase origin media`) y repite.
    `video_url` = `https://raw.githubusercontent.com/victorfermuz-jpg/reels-nolosabias/media/<fecha>/<NN>-<slug>.mp4`
 8. `caption`: frase gancho + 1-2 frases de qué va + pregunta para comentarios + los 5 hashtags `datos` del día.
    `estado:"listo"`. Copia `guion.json` y `hf/assets/words.json` a `archivo/<fecha>/<slug>/`. Añade el título a
