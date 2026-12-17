@@ -6,14 +6,15 @@ set -euo pipefail
 R=$(cd "$(dirname "$0")/.." && pwd)
 V=$(cd "$1" && pwd)
 PRUEBA=${2:-}
-VOZ=${VOZ:-$(cat "$R/motor/voz_elegida.txt" 2>/dev/null || echo es-ES-Chirp3-HD-Charon)}
+VOZ=${VOZ:-$(cat "$R/motor/voz_elegida.txt" 2>/dev/null || echo es-ES-AlvaroNeural)}
+python3 -c "import edge_tts" 2>/dev/null || python3 -m pip install -q edge-tts
 P="$V/hf"
 rm -rf "$P"
 (cd "$V" && HYPERFRAMES_SKIP_SKILLS=1 npx -y hyperframes init hf --example blank --resolution portrait --non-interactive --skip-skills --skip-transcribe >/dev/null)
 rm -f "$P/index.html"
 mkdir -p "$P/assets" "$P/compositions"
 cp "$R"/motor/assets/* "$P/assets/"
-python3 "$R/motor/voz.py" "$V/guion.json" "$P/assets" --voz "$VOZ" --velocidad "${VELOCIDAD:-1.1}" $PRUEBA
+python3 "$R/motor/voz.py" "$V/guion.json" "$P/assets" --voz "$VOZ" --velocidad "${VELOCIDAD:-1.1}" ${PRUEBA:+--motor prueba}
 echo '{"music":"assets/music.wav","music_vol":0.16}' > "$V/extra.json"
 python3 "$R/motor/tiempos.py" "$V/guion.json" "$P/assets/words.json" "$V/timing.json" "$V/extra.json"
 TOTAL=$(python3 -c "import json;print(json.load(open('$V/timing.json'))['total'])")
