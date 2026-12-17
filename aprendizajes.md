@@ -5,14 +5,15 @@
 - Algunos efectos de sonido estaban altos: efectos siempre bajos, por debajo de la voz.
 - Duración: datos 30-45 s.
 
-## Datos (actualizado 17-dic-2026, 17:10)
+## Datos (actualizado 17-dic-2026, 18:05; sin cambios respecto a las 17:10)
 
 ### Ranking Instagram (@nolosabias240)
 | # | reel | dur. | views | alcance | ver medio | retención | skip 3 s | likes/coment./guard./compart. |
 |---|---|---|---|---|---|---|---|---|
 | 1 | La miel que no caduca (17-dic, 15:42) | 63,8 s | 79 | 54 | 16,9 s | 26 % | 39,7 % | 1 / 0 / 0 / 0 |
 
-Solo hay 1 reel y lleva ~1,5 h publicado: las conclusiones son provisionales.
+Solo hay 1 reel: las conclusiones son provisionales. A las 18:05 Windsor devolvió las mismas cifras (caché de ~1 h;
+el plan de prueba no permite refrescar a demanda), así que cada análisis horario ve datos de la hora anterior.
 
 ### YouTube (canal "En este pueblo")
 Sin datos todavía (la analítica de YouTube tarda 24-72 h). Revisar la curva de retención del vídeo de las casas
