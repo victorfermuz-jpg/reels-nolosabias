@@ -29,6 +29,14 @@ cola/historial.txt   títulos ya hechos (no repetir)
   "video_url":"", "caption":"", "media_id":"", "nota":""}]
 ```
 
+## Panel de Victor (siempre que cambies la cola)
+
+Victor ve la fábrica en el artifact **Fábrica de reels** (slug `48b169cc-d9e5-4cce-bf9c-0b1959a54c96`).
+Cada vez que hagas push de un cambio en `cola/<fecha>.json`, copia la cola al panel con la herramienta
+`db_write` de claude-artifacts: op `set`, path `cola/<fecha>`, data `{"videos": [la lista entera de la cola]}`
+(lee antes el documento con `db_get` para sacar su `version` y pásala como `ifVersion` si ya existe).
+Si no tienes esa herramienta, sigue sin ella: el panel no es imprescindible.
+
 ## Tarea A · Fabricar (cada hora de 01:00 a 10:00)
 
 Cada ejecución hace **un** vídeo.
