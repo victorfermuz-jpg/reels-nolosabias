@@ -2,11 +2,7 @@
 Uso en build.py:  import art as A, futbol as F   (los dos están en motor/).
 Personajes (mismas ids que A.character: #<cid>-head, #<cid>-f<i>, .eyes): F.player(cid, shirt, n=dorsal, pelo="corto"|"rizos"|""),
 F.referee(cid), F.keeper(cid), F.police(cid) (policía de casco alto). Brazos de art.ARMS: down, hips, point, up, hold, torch, chin, ears (tapándose los oídos). Objetos: ball, goal, red_card, held_card (tarjeta en la mano del árbitro, extra_front con arms="up"), whistle, scoreboard, trophy, shrimp, scale_weigh, bandage, week_bar (días 1-7),
-<<<<<<< Updated upstream
-shrimp_pile (montón de gambas), money_bag, boat (barca de pesca), crutch (muleta), foot (pie con ampollas), zzz (sueño), brick_phone (móvil ladrillo, toy=True con etiqueta JUGUETE), microphone, sound_waves (ruido fuerte), stopwatch (cronómetro con cifra), speech_bubble (bocadillo de taco), astronaut (traje + casco burbuja), golf_club, building (edificio alto), angle_marker (ángulo de tiro), mini_pitch (campo desde arriba con número), bg_park (parque/calle con árboles), dog (perro tipo collie, party=True con gorro de fiesta; el SVG empieza 60 px más arriba: #<cid>-tail cola, #<cid>-head cabeza, nariz=sniff), hedge (seto), newspaper_parcel (paquete en papel de periódico), lead (correa).
-=======
-shrimp_pile (montón de gambas), money_bag, boat (barca de pesca), crutch (muleta), foot (pie con ampollas), zzz (sueño), brick_phone (móvil ladrillo, toy=True con etiqueta JUGUETE), microphone, sound_waves (ruido fuerte), stopwatch (cronómetro con cifra), speech_bubble (bocadillo de taco), astronaut (traje + casco burbuja), golf_club, building (edificio alto), angle_marker (ángulo de tiro), mini_pitch (campo desde arriba con número), boom (estallido de cómic), newspaper (periódico con titular).
->>>>>>> Stashed changes
+shrimp_pile (montón de gambas), money_bag, boat (barca de pesca), crutch (muleta), foot (pie con ampollas), zzz (sueño), brick_phone (móvil ladrillo, toy=True con etiqueta JUGUETE), microphone, sound_waves (ruido fuerte), stopwatch (cronómetro con cifra), speech_bubble (bocadillo de taco), astronaut (traje + casco burbuja), golf_club, building (edificio alto), angle_marker (ángulo de tiro), mini_pitch (campo desde arriba con número), bg_park (parque/calle con árboles), dog (perro tipo collie, party=True con gorro de fiesta; el SVG empieza 60 px más arriba: #<cid>-tail cola, #<cid>-head cabeza, nariz=sniff), hedge (seto), newspaper_parcel (paquete en papel de periódico), lead (correa), boom (estallido de cómic), newspaper (periódico con titular).
 Fondos: bg_pitch (día/noche), bg_stadium, bg_harbor (puerto de isla), bg_moon, bg_xray, fog (capa encima). Si te falta algo, añádelo aquí (no en build.py).
 """
 import math
@@ -418,7 +414,6 @@ def mini_pitch(n=1, w=760):
     return svg(inner, "0 0 760 180", w, int(w * 180 / 760))
 
 
-<<<<<<< Updated upstream
 def dog(cid="dog", w=420, coat="#8D5524", white="#FFF3E0", tongue=True, party=False):
     """Perro tipo collie mirando a la derecha. Ids: #<cid>-tail (cola, origen 70 150), #<cid>-head (cabeza, origen 300 120)."""
     legs = "".join(f'<path d="M{x} 190 v80" stroke="{INK}" stroke-width="16" stroke-linecap="round"/>'
@@ -489,7 +484,7 @@ def bg_park(cid="park"):
              f'<rect y="740" width="1080" height="14" fill="#fff" stroke="{INK}" stroke-width="4"/>{fence}'
              f'<path d="M0 1150 q540 -120 1080 0 v140 q-540 -120 -1080 0z" fill="#D7CCC8" stroke="{INK}" stroke-width="6"/>')
     return svg(inner, "0 0 1080 1920", 1080, 1920)
-=======
+
 # ---------- 19-dic (guerra del fútbol) ----------
 def boom(cid="boom", w=520, text="¡BUM!", color="#FF7043", txt_color="#FFD23F"):
     """Estallido de cómic (explosión, golpe, noticia bomba). Late con tl.fromTo("#<cid>-b",{scale:.9},{scale:1.08,...}) (svgOrigin 200 200)."""
@@ -511,4 +506,3 @@ def newspaper(w=560, headline="LA GUERRA<br>DEL FÚTBOL", name="EL DIARIO"):
              f'<text x="280" y="80" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="46" fill="#5D4037">{name}</text>'
              f'<path d="M40 102 H520" stroke="{INK}" stroke-width="6"/>{txt}{cols}')
     return svg(inner, "0 0 560 520", w, int(w * 520 / 560))
->>>>>>> Stashed changes
