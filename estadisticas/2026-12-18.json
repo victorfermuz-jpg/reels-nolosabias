@@ -5,58 +5,74 @@
    "slug": "miel",
    "publicado": "2026-12-17T15:42+01:00",
    "duracion_s": 63.8,
-   "views": 291,
-   "reach": 220,
+   "views": 319,
+   "reach": 239,
    "likes": 5,
    "comentarios": 0,
    "guardados": 0,
    "compartidos": 0,
-   "avg_watch_s": 21.4,
-   "retencion_media_pct": 33.5,
-   "skip_rate": 0.37
+   "avg_watch_s": 21.5,
+   "retencion_media_pct": 33.6,
+   "skip_rate": 0.372
   },
   {
    "media_id": "17975863050192813",
    "slug": "ascensor-41-horas",
    "publicado": "2026-12-18T11:05+01:00",
    "duracion_s": 34.5,
-   "views": 160,
-   "reach": 132,
+   "views": 183,
+   "reach": 152,
    "likes": 2,
    "comentarios": 0,
    "guardados": 0,
    "compartidos": 0,
-   "avg_watch_s": 14.1,
-   "skip_rate": 0.295,
-   "retencion_media_pct": 40.9
+   "avg_watch_s": 14.3,
+   "retencion_media_pct": 41.3,
+   "skip_rate": 0.305
   },
   {
    "media_id": "18146055757615583",
    "slug": "japon-cejas-dientes-negros",
    "publicado": "2026-12-18T12:05+01:00",
    "duracion_s": 33.6,
-   "views": 143,
-   "reach": 48,
-   "likes": 2,
+   "views": 527,
+   "reach": 398,
+   "likes": 8,
    "comentarios": 0,
    "guardados": 0,
-   "compartidos": 0,
-   "avg_watch_s": 14.4,
-   "skip_rate": 0.174,
-   "retencion_media_pct": 42.9
+   "compartidos": 1,
+   "avg_watch_s": 19.7,
+   "retencion_media_pct": 58.6,
+   "skip_rate": 0.341
   },
   {
    "media_id": "18171819883493029",
    "slug": "dos-meses-en-cama",
    "publicado": "2026-12-18T13:05+01:00",
    "duracion_s": 33.6,
+   "views": 170,
+   "reach": 138,
+   "likes": 3,
+   "comentarios": 0,
+   "guardados": 0,
+   "compartidos": 0,
+   "avg_watch_s": 16.3,
+   "retencion_media_pct": 48.4,
+   "skip_rate": 0.331
+  },
+  {
+   "media_id": "18107942477398549",
+   "slug": "bebe-en-pleno-vuelo",
+   "publicado": "2026-12-18T16:04+01:00",
+   "duracion_s": 34.1,
    "views": 0,
    "reach": 0,
    "likes": 0,
    "comentarios": 0,
    "guardados": 0,
    "compartidos": 0,
-   "avg_watch_s": 0,
+   "avg_watch_s": 0.0,
+   "retencion_media_pct": null,
    "skip_rate": null
   }
  ],
@@ -113,8 +129,38 @@
    "cama": {
     "views": 0
    }
+  },
+  {
+   "hora": "16:08",
+   "miel": {
+    "views": 319,
+    "reach": 239,
+    "avg_watch_s": 21.5,
+    "skip_rate": 0.372
+   },
+   "ascensor": {
+    "views": 183,
+    "reach": 152,
+    "avg_watch_s": 14.3,
+    "skip_rate": 0.305
+   },
+   "japon": {
+    "views": 527,
+    "reach": 398,
+    "avg_watch_s": 19.7,
+    "skip_rate": 0.341
+   },
+   "cama": {
+    "views": 170,
+    "reach": 138,
+    "avg_watch_s": 16.3,
+    "skip_rate": 0.331
+   },
+   "bebe": {
+    "views": 0
+   }
   }
  ],
- "fecha_analisis": "2026-12-18T13:10+01:00",
- "notas": "YouTube (218713) sin filas en 14 días. force_refresh=true ahora sí devuelve datos frescos de Instagram; sin él, caché ~1 h."
+ "fecha_analisis": "2026-12-18T16:08+01:00",
+ "notas": "YouTube (218713) sin filas en 14 días. 16:08: force_refresh ya no está en el plan (devuelve caché de 4 h); last_14dT sin force también daba caché vieja; date_from/date_to 17-18 dic SÍ dio datos frescos."
 }
