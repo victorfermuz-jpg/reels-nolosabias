@@ -46,21 +46,24 @@ explicación, pregunta fácil A/B). En el próximo análisis mira skip rate y ti
 - (18-dic) `confetti()` con `opacity:1` en el «from» se pinta desde el primer fotograma de la escena: añade `immediateRender:false` al fromTo.
 - (18-dic) El reloj de `F.scoreboard` a w 560 no se lee: marcador con reloj siempre a w 860.
 
-## Datos (actualizado 18-dic-2026, 11:08)
+## Datos (actualizado 18-dic-2026, 12:08)
 
 ### Ranking Instagram (@nolosabias240)
 | # | reel | dur. | views | alcance | ver medio | retención | skip 3 s | likes/coment./guard./compart. |
 |---|---|---|---|---|---|---|---|---|
-| 1 | La miel que no caduca (17-dic, 15:42) | 63,8 s | 283 | 211 | 21,4 s | 34 % | 37,3 % | 5 / 0 / 0 / 0 |
-| 2 | ¿Y si te quedas encerrado en el ascensor? (18-dic, 11:05) | 34,5 s | 0 | 0 | – | – | – | recién publicado |
+| 1 | La miel que no caduca (17-dic, 15:42) | 63,8 s | 287 | 216 | 21,6 s | 34 % | 36,5 % | 5 / 0 / 0 / 0 |
+| 2 | ¿Y si te quedas encerrado en el ascensor? (18-dic, 11:05) | 34,5 s | 2 | 1 | – | – | – | 0 / 0 / 0 / 0 (1 h) |
+| 3 | ¿Y si nacieras noble en el Japón antiguo? (18-dic, 12:05) | 33,6 s | 0 | 0 | – | – | – | recién publicado |
 
 Solo hay 1 reel con datos: conclusiones provisionales. Evolución miel: 17-dic 17:10 → 79 views, skip 39,7 %;
 19:05 → 204, skip 34,5 %; 20:05 → 213, skip 37,0 %; 18-dic 11:08 → 283 views, skip 37,3 %, ver medio 21,4 s.
-De noche sumó +70 views (≈ +4/h): el reel ya vive casi solo de la cola larga. El skip se ha asentado en ~37 %:
+De noche sumó +70 views (≈ +4/h); 12:08 → 287, skip 36,5 %. El reel ya vive de la cola larga. El skip se ha asentado en ~37 %:
 1 de cada 3 se va en 3 s. Es la referencia que deben batir los «¿Y si...?» de hoy. Windsor: con force_refresh devuelve caché vieja; pide con date_from/date_to sin force_refresh.
+Ojo (12:08): el ascensor lleva solo 2 views y 1 de alcance tras 1 h (la miel tenía 79 a las 1,5 h). Puede ser retraso de
+Instagram al contar; si a las 15:00 sigue <20 views, revisar si los reels se están repartiendo (cuenta nueva, 3 reels/día).
 
 ### YouTube (canal "En este pueblo")
-Sin datos todavía a 18-dic 11:08 (0 filas en 14 días; la analítica de YouTube tarda 24-72 h). Revisar la curva de retención del vídeo de las casas
+Sin datos todavía a 18-dic 12:08 (0 filas en 14 días; la analítica de YouTube tarda 24-72 h). Revisar la curva de retención del vídeo de las casas
 en cuanto aparezca.
 
 ### Dónde se va la gente
@@ -83,6 +86,6 @@ en cuanto aparezca.
 5. Mantener: final que enlaza con el inicio (bucle) y palabra clave en amarillo; aún sin datos que lo contradigan.
 
 ## Qué mirar en el próximo análisis
-- Comparar el skip rate de los reels del 18-dic (gancho "¿Y si...?", 30-45 s; el 1.º es el ascensor, 34,5 s) con el 37 % de la miel y el ver medio con sus 21 s (objetivo: skip <30 %, ver medio >60 % de la duración).
+- Comparar el skip rate de los reels del 18-dic (gancho "¿Y si...?", 30-45 s; ascensor 34,5 s, Japón 33,6 s) con el 37 % de la miel y el ver medio con sus 21 s (objetivo: skip <30 %, ver medio >60 % de la duración).
 - ¿La pregunta A/B (🅰️/🅱️) del ascensor saca algún comentario? La miel lleva 0 con pregunta abierta.
 - Primer dato de retención de YouTube y frase en el segundo de la caída más fuerte (cruzar con archivo/).

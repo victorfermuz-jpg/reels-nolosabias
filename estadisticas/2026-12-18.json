@@ -5,21 +5,35 @@
    "slug": "miel",
    "publicado": "2026-12-17T15:42+01:00",
    "duracion_s": 63.8,
-   "views": 283,
-   "reach": 211,
+   "views": 287,
+   "reach": 216,
    "likes": 5,
    "comentarios": 0,
    "guardados": 0,
    "compartidos": 0,
-   "avg_watch_s": 21.4,
-   "retencion_media_pct": 33.5,
-   "skip_rate": 0.373
+   "avg_watch_s": 21.6,
+   "retencion_media_pct": 33.8,
+   "skip_rate": 0.365
   },
   {
    "media_id": "17975863050192813",
    "slug": "ascensor-41-horas",
    "publicado": "2026-12-18T11:05+01:00",
    "duracion_s": 34.5,
+   "views": 2,
+   "reach": 1,
+   "likes": 0,
+   "comentarios": 0,
+   "guardados": 0,
+   "compartidos": 0,
+   "avg_watch_s": 0,
+   "skip_rate": null
+  },
+  {
+   "media_id": "18146055757615583",
+   "slug": "japon-cejas-dientes-negros",
+   "publicado": "2026-12-18T12:05+01:00",
+   "duracion_s": 33.6,
    "views": 0,
    "reach": 0,
    "likes": 0,
@@ -43,8 +57,24 @@
    "ascensor": {
     "views": 0
    }
+  },
+  {
+   "hora": "12:08",
+   "miel": {
+    "views": 287,
+    "reach": 216,
+    "avg_watch_s": 21.6,
+    "skip_rate": 0.365
+   },
+   "ascensor": {
+    "views": 2,
+    "reach": 1
+   },
+   "japon": {
+    "views": 0
+   }
   }
  ],
- "fecha_analisis": "2026-12-18T11:08+01:00",
- "notas": "YouTube (218713) sigue sin filas en 14 días. Ascensor recién publicado (sin métricas aún)."
+ "fecha_analisis": "2026-12-18T12:08+01:00",
+ "notas": "YouTube (218713) sigue sin filas en 14 días. Ascensor: 2 views/1 alcance a la hora de publicar. Japón recién publicado."
 }
