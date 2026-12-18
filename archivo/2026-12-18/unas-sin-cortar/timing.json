@@ -1,0 +1,537 @@
+{
+ "scenes": [
+  [
+   "s01",
+   "hook",
+   0,
+   3.27,
+   {
+    "split": 0.728
+   }
+  ],
+  [
+   "s02",
+   "start",
+   3.27,
+   3.49,
+   {
+    "split": 0.665
+   }
+  ],
+  [
+   "s03",
+   "years",
+   6.76,
+   2.79,
+   {
+    "q": 0.441,
+    "d": 0.663
+   }
+  ],
+  [
+   "s04",
+   "curls",
+   9.55,
+   3.95,
+   {
+    "split": 0.602
+   }
+  ],
+  [
+   "s05",
+   "hand",
+   13.5,
+   3.44,
+   {
+    "split": 0.567
+   }
+  ],
+  [
+   "s06",
+   "total",
+   16.94,
+   2.92,
+   {
+    "split": 0.564
+   }
+  ],
+  [
+   "s07",
+   "cut",
+   19.86,
+   3.84,
+   {
+    "split": 0.742
+   }
+  ],
+  [
+   "s08",
+   "museum",
+   23.7,
+   2.28,
+   {
+    "split": 0.537
+   }
+  ],
+  [
+   "s09",
+   "loop",
+   25.98,
+   4.42,
+   {}
+  ]
+ ],
+ "caps": [
+  [
+   "¿Y si no",
+   0.3,
+   0.585,
+   [
+    "uñas",
+    "nunca",
+    "Nueve",
+    "metros"
+   ]
+  ],
+  [
+   "te cortaras las",
+   0.585,
+   1.242,
+   [
+    "uñas",
+    "nunca",
+    "Nueve",
+    "metros"
+   ]
+  ],
+  [
+   "uñas nunca más?",
+   1.242,
+   2.38,
+   [
+    "uñas",
+    "nunca",
+    "Nueve",
+    "metros"
+   ]
+  ],
+  [
+   "Nueve metros.",
+   2.38,
+   3.39,
+   [
+    "uñas",
+    "nunca",
+    "Nueve",
+    "metros"
+   ]
+  ],
+  [
+   "Empiezas con",
+   3.39,
+   3.936,
+   [
+    "catorce",
+    "India",
+    "izquierda"
+   ]
+  ],
+  [
+   "catorce años,",
+   3.936,
+   4.79,
+   [
+    "catorce",
+    "India",
+    "izquierda"
+   ]
+  ],
+  [
+   "en la India.",
+   4.79,
+   5.59,
+   [
+    "catorce",
+    "India",
+    "izquierda"
+   ]
+  ],
+  [
+   "Solo la mano",
+   5.59,
+   6.09,
+   [
+    "catorce",
+    "India",
+    "izquierda"
+   ]
+  ],
+  [
+   "izquierda.",
+   6.09,
+   6.88,
+   [
+    "catorce",
+    "India",
+    "izquierda"
+   ]
+  ],
+  [
+   "Pasan diez años.",
+   6.88,
+   7.99,
+   [
+    "diez",
+    "Cuarenta",
+    "Sesenta",
+    "seis"
+   ]
+  ],
+  [
+   "Cuarenta.",
+   7.99,
+   8.61,
+   [
+    "diez",
+    "Cuarenta",
+    "Sesenta",
+    "seis"
+   ]
+  ],
+  [
+   "Sesenta y seis.",
+   8.61,
+   9.67,
+   [
+    "diez",
+    "Cuarenta",
+    "Sesenta",
+    "seis"
+   ]
+  ],
+  [
+   "Las uñas se",
+   9.67,
+   10.149,
+   [
+    "espirales",
+    "pulgar",
+    "dos",
+    "metros"
+   ]
+  ],
+  [
+   "enroscan como",
+   10.149,
+   10.753,
+   [
+    "espirales",
+    "pulgar",
+    "dos",
+    "metros"
+   ]
+  ],
+  [
+   "espirales.",
+   10.753,
+   11.61,
+   [
+    "espirales",
+    "pulgar",
+    "dos",
+    "metros"
+   ]
+  ],
+  [
+   "Solo el pulgar:",
+   11.61,
+   12.48,
+   [
+    "espirales",
+    "pulgar",
+    "dos",
+    "metros"
+   ]
+  ],
+  [
+   "casi dos metros.",
+   12.48,
+   13.62,
+   [
+    "espirales",
+    "pulgar",
+    "dos",
+    "metros"
+   ]
+  ],
+  [
+   "Pesan tanto que",
+   13.62,
+   14.27,
+   [
+    "deforma",
+    "abrirla"
+   ]
+  ],
+  [
+   "la mano se",
+   14.27,
+   14.697,
+   [
+    "deforma",
+    "abrirla"
+   ]
+  ],
+  [
+   "deforma.",
+   14.697,
+   15.45,
+   [
+    "deforma",
+    "abrirla"
+   ]
+  ],
+  [
+   "Ya no puedes",
+   15.45,
+   16.001,
+   [
+    "deforma",
+    "abrirla"
+   ]
+  ],
+  [
+   "abrirla del",
+   16.001,
+   16.439,
+   [
+    "deforma",
+    "abrirla"
+   ]
+  ],
+  [
+   "todo.",
+   16.439,
+   17.06,
+   [
+    "deforma",
+    "abrirla"
+   ]
+  ],
+  [
+   "Juntas suman más",
+   17.06,
+   17.743,
+   [
+    "nueve",
+    "metros",
+    "coches"
+   ]
+  ],
+  [
+   "de nueve metros:",
+   17.743,
+   18.587,
+   [
+    "nueve",
+    "metros",
+    "coches"
+   ]
+  ],
+  [
+   "como dos coches",
+   18.587,
+   19.243,
+   [
+    "nueve",
+    "metros",
+    "coches"
+   ]
+  ],
+  [
+   "en fila.",
+   19.243,
+   19.98,
+   [
+    "nueve",
+    "metros",
+    "coches"
+   ]
+  ],
+  [
+   "En dos mil",
+   19.98,
+   20.334,
+   [
+    "ochenta",
+    "dos",
+    "cortan",
+    "Nueva",
+    "York"
+   ]
+  ],
+  [
+   "dieciocho,",
+   20.334,
+   21.042,
+   [
+    "ochenta",
+    "dos",
+    "cortan",
+    "Nueva",
+    "York"
+   ]
+  ],
+  [
+   "con ochenta y",
+   21.042,
+   21.5,
+   [
+    "ochenta",
+    "dos",
+    "cortan",
+    "Nueva",
+    "York"
+   ]
+  ],
+  [
+   "dos años,",
+   21.5,
+   22.125,
+   [
+    "ochenta",
+    "dos",
+    "cortan",
+    "Nueva",
+    "York"
+   ]
+  ],
+  [
+   "por fin se",
+   22.125,
+   22.563,
+   [
+    "ochenta",
+    "dos",
+    "cortan",
+    "Nueva",
+    "York"
+   ]
+  ],
+  [
+   "las cortan en",
+   22.563,
+   23.094,
+   [
+    "ochenta",
+    "dos",
+    "cortan",
+    "Nueva",
+    "York"
+   ]
+  ],
+  [
+   "Nueva York.",
+   23.094,
+   23.82,
+   [
+    "ochenta",
+    "dos",
+    "cortan",
+    "Nueva",
+    "York"
+   ]
+  ],
+  [
+   "Hoy están en",
+   23.82,
+   24.299,
+   [
+    "museo",
+    "vitrina"
+   ]
+  ],
+  [
+   "un museo,",
+   24.299,
+   24.924,
+   [
+    "museo",
+    "vitrina"
+   ]
+  ],
+  [
+   "dentro de una",
+   24.924,
+   25.382,
+   [
+    "museo",
+    "vitrina"
+   ]
+  ],
+  [
+   "vitrina.",
+   25.382,
+   26.1,
+   [
+    "museo",
+    "vitrina"
+   ]
+  ],
+  [
+   "Y tú...",
+   26.1,
+   26.81,
+   [
+    "uñas",
+    "Sí",
+    "no"
+   ]
+  ],
+  [
+   "¿aguantarías sin",
+   26.81,
+   27.445,
+   [
+    "uñas",
+    "Sí",
+    "no"
+   ]
+  ],
+  [
+   "cortarte las",
+   27.445,
+   27.976,
+   [
+    "uñas",
+    "Sí",
+    "no"
+   ]
+  ],
+  [
+   "uñas?",
+   27.976,
+   28.71,
+   [
+    "uñas",
+    "Sí",
+    "no"
+   ]
+  ],
+  [
+   "¿Sí o no?",
+   28.71,
+   29.284999999999997,
+   [
+    "uñas",
+    "Sí",
+    "no"
+   ]
+  ]
+ ],
+ "total": 30.4,
+ "voice": "assets/voice.wav",
+ "music": "assets/music.wav",
+ "music_vol": 0.12,
+ "voice_dur": 29.6
+}

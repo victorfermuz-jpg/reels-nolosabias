@@ -1,0 +1,507 @@
+[
+{
+"text": "¿Y",
+"start": 0.3,
+"end": 0.356
+},
+{
+"text": "si",
+"start": 0.367,
+"end": 0.471
+},
+{
+"text": "no",
+"start": 0.481,
+"end": 0.575
+},
+{
+"text": "te",
+"start": 0.585,
+"end": 0.658
+},
+{
+"text": "cortaras",
+"start": 0.669,
+"end": 1.054
+},
+{
+"text": "las",
+"start": 1.065,
+"end": 1.231
+},
+{
+"text": "uñas",
+"start": 1.242,
+"end": 1.46
+},
+{
+"text": "nunca",
+"start": 1.471,
+"end": 1.669
+},
+{
+"text": "más?",
+"start": 1.679,
+"end": 2.054
+},
+{
+"text": "Nueve",
+"start": 2.38,
+"end": 2.634
+},
+{
+"text": "metros.",
+"start": 2.645,
+"end": 3.134
+},
+{
+"text": "Empiezas",
+"start": 3.39,
+"end": 3.78
+},
+{
+"text": "con",
+"start": 3.79,
+"end": 3.926
+},
+{
+"text": "catorce",
+"start": 3.936,
+"end": 4.301
+},
+{
+"text": "años,",
+"start": 4.311,
+"end": 4.613
+},
+{
+"text": "en",
+"start": 4.79,
+"end": 4.874
+},
+{
+"text": "la",
+"start": 4.884,
+"end": 4.957
+},
+{
+"text": "India.",
+"start": 4.967,
+"end": 5.353
+},
+{
+"text": "Solo",
+"start": 5.59,
+"end": 5.788
+},
+{
+"text": "la",
+"start": 5.798,
+"end": 5.882
+},
+{
+"text": "mano",
+"start": 5.892,
+"end": 6.08
+},
+{
+"text": "izquierda.",
+"start": 6.09,
+"end": 6.632
+},
+{
+"text": "Pasan",
+"start": 6.88,
+"end": 7.103
+},
+{
+"text": "diez",
+"start": 7.113,
+"end": 7.311
+},
+{
+"text": "años.",
+"start": 7.322,
+"end": 7.749
+},
+{
+"text": "Cuarenta.",
+"start": 7.99,
+"end": 8.338
+},
+{
+"text": "Sesenta",
+"start": 8.61,
+"end": 8.949
+},
+{
+"text": "y",
+"start": 8.959,
+"end": 9.011
+},
+{
+"text": "seis.",
+"start": 9.022,
+"end": 9.449
+},
+{
+"text": "Las",
+"start": 9.67,
+"end": 9.826
+},
+{
+"text": "uñas",
+"start": 9.837,
+"end": 10.045
+},
+{
+"text": "se",
+"start": 10.055,
+"end": 10.139
+},
+{
+"text": "enroscan",
+"start": 10.149,
+"end": 10.566
+},
+{
+"text": "como",
+"start": 10.576,
+"end": 10.743
+},
+{
+"text": "espirales.",
+"start": 10.753,
+"end": 11.389
+},
+{
+"text": "Solo",
+"start": 11.61,
+"end": 11.834
+},
+{
+"text": "el",
+"start": 11.844,
+"end": 11.917
+},
+{
+"text": "pulgar:",
+"start": 11.927,
+"end": 12.302
+},
+{
+"text": "casi",
+"start": 12.48,
+"end": 12.73
+},
+{
+"text": "dos",
+"start": 12.74,
+"end": 12.886
+},
+{
+"text": "metros.",
+"start": 12.896,
+"end": 13.375
+},
+{
+"text": "Pesan",
+"start": 13.62,
+"end": 13.874
+},
+{
+"text": "tanto",
+"start": 13.885,
+"end": 14.155
+},
+{
+"text": "que",
+"start": 14.166,
+"end": 14.26
+},
+{
+"text": "la",
+"start": 14.27,
+"end": 14.353
+},
+{
+"text": "mano",
+"start": 14.364,
+"end": 14.572
+},
+{
+"text": "se",
+"start": 14.582,
+"end": 14.687
+},
+{
+"text": "deforma.",
+"start": 14.697,
+"end": 15.228
+},
+{
+"text": "Ya",
+"start": 15.45,
+"end": 15.585
+},
+{
+"text": "no",
+"start": 15.595,
+"end": 15.699
+},
+{
+"text": "puedes",
+"start": 15.71,
+"end": 15.991
+},
+{
+"text": "abrirla",
+"start": 16.001,
+"end": 16.272
+},
+{
+"text": "del",
+"start": 16.282,
+"end": 16.428
+},
+{
+"text": "todo.",
+"start": 16.439,
+"end": 16.814
+},
+{
+"text": "Juntas",
+"start": 17.06,
+"end": 17.316
+},
+{
+"text": "suman",
+"start": 17.327,
+"end": 17.566
+},
+{
+"text": "más",
+"start": 17.577,
+"end": 17.733
+},
+{
+"text": "de",
+"start": 17.743,
+"end": 17.806
+},
+{
+"text": "nueve",
+"start": 17.816,
+"end": 18.025
+},
+{
+"text": "metros:",
+"start": 18.035,
+"end": 18.431
+},
+{
+"text": "como",
+"start": 18.587,
+"end": 18.775
+},
+{
+"text": "dos",
+"start": 18.785,
+"end": 18.941
+},
+{
+"text": "coches",
+"start": 18.952,
+"end": 19.233
+},
+{
+"text": "en",
+"start": 19.243,
+"end": 19.347
+},
+{
+"text": "fila.",
+"start": 19.358,
+"end": 19.743
+},
+{
+"text": "En",
+"start": 19.98,
+"end": 20.052
+},
+{
+"text": "dos",
+"start": 20.063,
+"end": 20.188
+},
+{
+"text": "mil",
+"start": 20.198,
+"end": 20.323
+},
+{
+"text": "dieciocho,",
+"start": 20.334,
+"end": 20.865
+},
+{
+"text": "con",
+"start": 21.042,
+"end": 21.177
+},
+{
+"text": "ochenta",
+"start": 21.188,
+"end": 21.448
+},
+{
+"text": "y",
+"start": 21.459,
+"end": 21.49
+},
+{
+"text": "dos",
+"start": 21.5,
+"end": 21.667
+},
+{
+"text": "años,",
+"start": 21.678,
+"end": 21.959
+},
+{
+"text": "por",
+"start": 22.125,
+"end": 22.271
+},
+{
+"text": "fin",
+"start": 22.282,
+"end": 22.459
+},
+{
+"text": "se",
+"start": 22.469,
+"end": 22.552
+},
+{
+"text": "las",
+"start": 22.563,
+"end": 22.698
+},
+{
+"text": "cortan",
+"start": 22.709,
+"end": 23.0
+},
+{
+"text": "en",
+"start": 23.011,
+"end": 23.084
+},
+{
+"text": "Nueva",
+"start": 23.094,
+"end": 23.271
+},
+{
+"text": "York.",
+"start": 23.282,
+"end": 23.594
+},
+{
+"text": "Hoy",
+"start": 23.82,
+"end": 23.945
+},
+{
+"text": "están",
+"start": 23.955,
+"end": 24.195
+},
+{
+"text": "en",
+"start": 24.205,
+"end": 24.288
+},
+{
+"text": "un",
+"start": 24.299,
+"end": 24.372
+},
+{
+"text": "museo,",
+"start": 24.382,
+"end": 24.726
+},
+{
+"text": "dentro",
+"start": 24.924,
+"end": 25.163
+},
+{
+"text": "de",
+"start": 25.174,
+"end": 25.257
+},
+{
+"text": "una",
+"start": 25.268,
+"end": 25.372
+},
+{
+"text": "vitrina.",
+"start": 25.382,
+"end": 25.872
+},
+{
+"text": "Y",
+"start": 26.1,
+"end": 26.146
+},
+{
+"text": "tú...",
+"start": 26.156,
+"end": 26.385
+},
+{
+"text": "¿aguantarías",
+"start": 26.81,
+"end": 27.289
+},
+{
+"text": "sin",
+"start": 27.299,
+"end": 27.435
+},
+{
+"text": "cortarte",
+"start": 27.445,
+"end": 27.81
+},
+{
+"text": "las",
+"start": 27.82,
+"end": 27.966
+},
+{
+"text": "uñas?",
+"start": 27.976,
+"end": 28.383
+},
+{
+"text": "¿Sí",
+"start": 28.71,
+"end": 28.84
+},
+{
+"text": "o",
+"start": 28.85,
+"end": 28.902
+},
+{
+"text": "no?",
+"start": 28.913,
+"end": 29.205
+}
+]

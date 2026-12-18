@@ -1,0 +1,14 @@
+{
+ "titulo": "¿Y si no te cortaras las uñas nunca más?",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si no te cortaras las uñas nunca más? Nueve metros.", "clave": ["uñas", "nunca", "Nueve", "metros"], "cortes": {"Nueve": "split"}},
+  {"id": "start", "texto": "Empiezas con catorce años, en la India. Solo la mano izquierda.", "clave": ["catorce", "India", "izquierda"], "cortes": {"Solo": "split"}},
+  {"id": "years", "texto": "Pasan diez años. Cuarenta. Sesenta y seis.", "clave": ["diez", "Cuarenta", "Sesenta", "seis"], "cortes": {"Cuarenta": "q", "Sesenta": "d"}},
+  {"id": "curls", "texto": "Las uñas se enroscan como espirales. Solo el pulgar: casi dos metros.", "clave": ["espirales", "pulgar", "dos", "metros"], "cortes": {"pulgar": "split"}},
+  {"id": "hand", "texto": "Pesan tanto que la mano se deforma. Ya no puedes abrirla del todo.", "clave": ["deforma", "abrirla"], "cortes": {"Ya": "split"}},
+  {"id": "total", "texto": "Juntas suman más de nueve metros: como dos coches en fila.", "clave": ["nueve", "metros", "coches"], "cortes": {"como": "split"}},
+  {"id": "cut", "texto": "En dos mil dieciocho, con ochenta y dos años, por fin se las cortan en Nueva York.", "clave": ["ochenta", "dos", "cortan", "Nueva", "York"], "cortes": {"cortan": "split"}},
+  {"id": "museum", "texto": "Hoy están en un museo, dentro de una vitrina.", "clave": ["museo", "vitrina"], "cortes": {"dentro": "split"}},
+  {"id": "loop", "texto": "Y tú... ¿aguantarías sin cortarte las uñas? ¿Sí o no?", "clave": ["uñas", "Sí", "no"]}
+ ]
+}
