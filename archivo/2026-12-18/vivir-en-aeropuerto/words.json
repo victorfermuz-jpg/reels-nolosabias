@@ -1,0 +1,552 @@
+[
+{
+"text": "¿Y",
+"start": 0.3,
+"end": 0.336
+},
+{
+"text": "si",
+"start": 0.346,
+"end": 0.45
+},
+{
+"text": "tuvieras",
+"start": 0.461,
+"end": 0.805
+},
+{
+"text": "que",
+"start": 0.815,
+"end": 0.898
+},
+{
+"text": "vivir",
+"start": 0.909,
+"end": 1.148
+},
+{
+"text": "en",
+"start": 1.159,
+"end": 1.232
+},
+{
+"text": "un",
+"start": 1.242,
+"end": 1.315
+},
+{
+"text": "aeropuerto?",
+"start": 1.325,
+"end": 1.94
+},
+{
+"text": "Dieciocho",
+"start": 2.32,
+"end": 2.793
+},
+{
+"text": "años.",
+"start": 2.803,
+"end": 3.23
+},
+{
+"text": "A",
+"start": 3.47,
+"end": 3.501
+},
+{
+"text": "Mehran",
+"start": 3.512,
+"end": 3.72
+},
+{
+"text": "Nasseri",
+"start": 3.73,
+"end": 4.085
+},
+{
+"text": "le",
+"start": 4.095,
+"end": 4.178
+},
+{
+"text": "pasó",
+"start": 4.189,
+"end": 4.418
+},
+{
+"text": "de",
+"start": 4.428,
+"end": 4.501
+},
+{
+"text": "verdad.",
+"start": 4.512,
+"end": 4.866
+},
+{
+"text": "París,",
+"start": 5.13,
+"end": 5.415
+},
+{
+"text": "mil",
+"start": 5.634,
+"end": 5.801
+},
+{
+"text": "novecientos",
+"start": 5.811,
+"end": 6.301
+},
+{
+"text": "ochenta",
+"start": 6.311,
+"end": 6.582
+},
+{
+"text": "y",
+"start": 6.593,
+"end": 6.645
+},
+{
+"text": "ocho.",
+"start": 6.655,
+"end": 7.04
+},
+{
+"text": "Pierde",
+"start": 7.26,
+"end": 7.457
+},
+{
+"text": "sus",
+"start": 7.468,
+"end": 7.624
+},
+{
+"text": "papeles",
+"start": 7.634,
+"end": 7.978
+},
+{
+"text": "de",
+"start": 7.988,
+"end": 8.051
+},
+{
+"text": "refugiado.",
+"start": 8.061,
+"end": 8.686
+},
+{
+"text": "No",
+"start": 8.93,
+"end": 9.059
+},
+{
+"text": "puede",
+"start": 9.07,
+"end": 9.236
+},
+{
+"text": "entrar",
+"start": 9.247,
+"end": 9.476
+},
+{
+"text": "en",
+"start": 9.486,
+"end": 9.58
+},
+{
+"text": "Francia...",
+"start": 9.59,
+"end": 10.038
+},
+{
+"text": "ni",
+"start": 10.45,
+"end": 10.595
+},
+{
+"text": "irse",
+"start": 10.606,
+"end": 10.856
+},
+{
+"text": "a",
+"start": 10.866,
+"end": 10.897
+},
+{
+"text": "otro",
+"start": 10.908,
+"end": 11.085
+},
+{
+"text": "país.",
+"start": 11.095,
+"end": 11.564
+},
+{
+"text": "Así",
+"start": 11.8,
+"end": 11.987
+},
+{
+"text": "que",
+"start": 11.997,
+"end": 12.081
+},
+{
+"text": "se",
+"start": 12.091,
+"end": 12.195
+},
+{
+"text": "queda",
+"start": 12.206,
+"end": 12.414
+},
+{
+"text": "en",
+"start": 12.425,
+"end": 12.477
+},
+{
+"text": "la",
+"start": 12.487,
+"end": 12.57
+},
+{
+"text": "terminal",
+"start": 12.581,
+"end": 12.935
+},
+{
+"text": "uno.",
+"start": 12.945,
+"end": 13.279
+},
+{
+"text": "Duerme",
+"start": 13.5,
+"end": 13.754
+},
+{
+"text": "en",
+"start": 13.765,
+"end": 13.848
+},
+{
+"text": "un",
+"start": 13.858,
+"end": 13.952
+},
+{
+"text": "banco",
+"start": 13.962,
+"end": 14.223
+},
+{
+"text": "rojo.",
+"start": 14.233,
+"end": 14.671
+},
+{
+"text": "Se",
+"start": 14.9,
+"end": 15.004
+},
+{
+"text": "lava",
+"start": 15.015,
+"end": 15.233
+},
+{
+"text": "en",
+"start": 15.244,
+"end": 15.296
+},
+{
+"text": "los",
+"start": 15.306,
+"end": 15.421
+},
+{
+"text": "baños.",
+"start": 15.431,
+"end": 15.931
+},
+{
+"text": "Come",
+"start": 16.17,
+"end": 16.336
+},
+{
+"text": "lo",
+"start": 16.347,
+"end": 16.44
+},
+{
+"text": "que",
+"start": 16.451,
+"end": 16.534
+},
+{
+"text": "le",
+"start": 16.545,
+"end": 16.628
+},
+{
+"text": "dan",
+"start": 16.638,
+"end": 16.774
+},
+{
+"text": "los",
+"start": 16.784,
+"end": 16.909
+},
+{
+"text": "trabajadores.",
+"start": 16.92,
+"end": 17.659
+},
+{
+"text": "Lee,",
+"start": 17.88,
+"end": 18.14
+},
+{
+"text": "escribe",
+"start": 18.338,
+"end": 18.661
+},
+{
+"text": "un",
+"start": 18.671,
+"end": 18.755
+},
+{
+"text": "diario...",
+"start": 18.765,
+"end": 19.223
+},
+{
+"text": "y",
+"start": 19.6,
+"end": 19.652
+},
+{
+"text": "todos",
+"start": 19.662,
+"end": 19.912
+},
+{
+"text": "le",
+"start": 19.923,
+"end": 20.006
+},
+{
+"text": "llaman",
+"start": 20.016,
+"end": 20.287
+},
+{
+"text": "Sir",
+"start": 20.298,
+"end": 20.443
+},
+{
+"text": "Alfred.",
+"start": 20.454,
+"end": 20.829
+},
+{
+"text": "Pasan",
+"start": 21.08,
+"end": 21.303
+},
+{
+"text": "diez",
+"start": 21.313,
+"end": 21.511
+},
+{
+"text": "años.",
+"start": 21.522,
+"end": 21.949
+},
+{
+"text": "Quince.",
+"start": 22.2,
+"end": 22.569
+},
+{
+"text": "Dieciocho.",
+"start": 22.87,
+"end": 23.415
+},
+{
+"text": "Su",
+"start": 23.71,
+"end": 23.819
+},
+{
+"text": "historia",
+"start": 23.83,
+"end": 24.132
+},
+{
+"text": "inspira",
+"start": 24.142,
+"end": 24.475
+},
+{
+"text": "una",
+"start": 24.486,
+"end": 24.621
+},
+{
+"text": "película:",
+"start": 24.632,
+"end": 25.027
+},
+{
+"text": "La",
+"start": 25.215,
+"end": 25.298
+},
+{
+"text": "terminal.",
+"start": 25.309,
+"end": 25.871
+},
+{
+"text": "En",
+"start": 26.08,
+"end": 26.163
+},
+{
+"text": "dos",
+"start": 26.173,
+"end": 26.309
+},
+{
+"text": "mil",
+"start": 26.319,
+"end": 26.465
+},
+{
+"text": "seis,",
+"start": 26.475,
+"end": 26.767
+},
+{
+"text": "por",
+"start": 26.934,
+"end": 27.08
+},
+{
+"text": "fin",
+"start": 27.09,
+"end": 27.267
+},
+{
+"text": "sale",
+"start": 27.278,
+"end": 27.455
+},
+{
+"text": "del",
+"start": 27.465,
+"end": 27.569
+},
+{
+"text": "aeropuerto...",
+"start": 27.58,
+"end": 28.194
+},
+{
+"text": "pero",
+"start": 28.56,
+"end": 28.689
+},
+{
+"text": "porque",
+"start": 28.7,
+"end": 28.908
+},
+{
+"text": "se",
+"start": 28.918,
+"end": 29.033
+},
+{
+"text": "pone",
+"start": 29.043,
+"end": 29.22
+},
+{
+"text": "enfermo.",
+"start": 29.231,
+"end": 29.762
+},
+{
+"text": "Y",
+"start": 29.98,
+"end": 30.026
+},
+{
+"text": "tú...",
+"start": 30.036,
+"end": 30.265
+},
+{
+"text": "¿aguantarías",
+"start": 30.69,
+"end": 31.158
+},
+{
+"text": "dieciocho",
+"start": 31.169,
+"end": 31.596
+},
+{
+"text": "años",
+"start": 31.606,
+"end": 31.825
+},
+{
+"text": "en",
+"start": 31.835,
+"end": 31.919
+},
+{
+"text": "un",
+"start": 31.929,
+"end": 32.002
+},
+{
+"text": "aeropuerto?",
+"start": 32.013,
+"end": 32.585
+},
+{
+"text": "¿Sí",
+"start": 32.97,
+"end": 33.1
+},
+{
+"text": "o",
+"start": 33.11,
+"end": 33.162
+},
+{
+"text": "no?",
+"start": 33.173,
+"end": 33.465
+}
+]

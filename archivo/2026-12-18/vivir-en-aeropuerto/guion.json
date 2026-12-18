@@ -1,0 +1,15 @@
+{
+ "titulo": "¿Y si tuvieras que vivir en un aeropuerto?",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si tuvieras que vivir en un aeropuerto? Dieciocho años.", "clave": ["vivir", "aeropuerto", "Dieciocho", "años"], "cortes": {"Dieciocho": "split"}},
+  {"id": "who", "texto": "A Mehran Nasseri le pasó de verdad. París, mil novecientos ochenta y ocho.", "clave": ["verdad", "París", "ochenta", "ocho"], "cortes": {"París": "split"}},
+  {"id": "papers", "texto": "Pierde sus papeles de refugiado. No puede entrar en Francia... ni irse a otro país.", "clave": ["papeles", "entrar", "irse"], "cortes": {"No": "split"}},
+  {"id": "bench", "texto": "Así que se queda en la terminal uno. Duerme en un banco rojo.", "clave": ["terminal", "uno", "banco", "rojo"], "cortes": {"Duerme": "split"}},
+  {"id": "routine", "texto": "Se lava en los baños. Come lo que le dan los trabajadores.", "clave": ["baños", "Come", "trabajadores"], "cortes": {"Come": "split"}},
+  {"id": "diary", "texto": "Lee, escribe un diario... y todos le llaman Sir Alfred.", "clave": ["diario", "Sir", "Alfred"], "cortes": {"todos": "split"}},
+  {"id": "years", "texto": "Pasan diez años. Quince. Dieciocho.", "clave": ["diez", "Quince", "Dieciocho"], "cortes": {"Quince": "q", "Dieciocho": "d"}},
+  {"id": "movie", "texto": "Su historia inspira una película: La terminal.", "clave": ["película", "terminal"], "cortes": {"La": "split"}},
+  {"id": "leave", "texto": "En dos mil seis, por fin sale del aeropuerto... pero porque se pone enfermo.", "clave": ["dos", "mil", "seis", "sale", "enfermo"], "cortes": {"pero": "split"}},
+  {"id": "loop", "texto": "Y tú... ¿aguantarías dieciocho años en un aeropuerto? ¿Sí o no?", "clave": ["dieciocho", "aeropuerto", "Sí", "no"]}
+ ]
+}
