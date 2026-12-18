@@ -10,6 +10,13 @@
 Sin datos todavía: los primeros 10 reels salen el 18-dic (11:30-20:30). Mientras no haya cifras, aplica las
 reglas de Datos de abajo (dato fuerte en <2 s, 30-40 s, sin anunciar la explicación, pregunta fácil A/B).
 
+### Fallos de montaje corregidos (no repetir)
+- (18-dic, partido de una semana) Los carteles fijos de arriba (z 20) tapaban el rótulo del 2.º plano: al cortar de plano, quita o funde los carteles del 1.º.
+- (18-dic) `fromTo` con `yoyo:true` vuelve al valor inicial: si algo debe quedarse grande, no uses yoyo (el «día actual» se quedaba diminuto).
+- (18-dic) Barras/textos finos sobre la grada (fondo muy cargado) no se leen: ponles una placa oscura detrás.
+- (18-dic) Variables JS de contadores sin guiones (`const cs02_num`, no `cs02-num`): si no, la escena entera no carga.
+- (18-dic) Historias «día a día»: cartel «DÍA N» + `F.week_bar` arriba y un plano nuevo en cada día funciona y da ritmo (≈3 s por día).
+
 ## Datos (actualizado 17-dic-2026, 20:05)
 
 ### Ranking Instagram (@nolosabias240)

@@ -1,0 +1,16 @@
+{
+ "titulo": "El partido que duró una semana",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si un partido de fútbol durara una semana entera?", "clave": ["semana", "entera"], "cortes": {"durara": "split"}},
+  {"id": "real", "texto": "Pasó en Alemania, en dos mil diecinueve. Ciento sesenta y ocho horas.", "clave": ["Alemania", "Ciento", "sesenta", "ocho", "horas"], "cortes": {"Ciento": "split"}},
+  {"id": "day1", "texto": "Día uno, veintinueve de mayo. Pitido inicial y todos a tope.", "clave": ["uno", "Pitido", "tope"], "cortes": {"Pitido": "split"}},
+  {"id": "day2", "texto": "Día dos: llega la madrugada... y aquí nadie se va a dormir.", "clave": ["dos", "madrugada", "dormir"], "cortes": {"y": "split"}},
+  {"id": "day3", "texto": "Día tres: el sueño pesa y los pies se llenan de ampollas.", "clave": ["tres", "sueño", "ampollas"], "cortes": {"los": "split"}},
+  {"id": "day4", "texto": "Día cuatro: el marcador ya suma más de mil goles.", "clave": ["cuatro", "mil", "goles"], "cortes": {"el": "split"}},
+  {"id": "day5", "texto": "Día cinco: lesiones. Hay hasta ligamentos rotos.", "clave": ["cinco", "ligamentos", "rotos"], "cortes": {"Hay": "split"}},
+  {"id": "day6", "texto": "Día seis: más de treinta árbitros se van turnando.", "clave": ["seis", "treinta", "árbitros"], "cortes": {"más": "split"}},
+  {"id": "day7", "texto": "Día siete, cinco de junio: pitido final.", "clave": ["siete", "final"], "cortes": {"pitido": "split"}},
+  {"id": "score", "texto": "Mil setecientos noventa y siete a mil ochocientos treinta. Récord Guinness.", "clave": ["Récord", "Guinness"], "cortes": {"Récord": "split"}},
+  {"id": "loop", "texto": "Y ahora dime: ¿tú aguantarías una semana entera?", "clave": ["aguantarías", "semana", "entera"]}
+ ]
+}

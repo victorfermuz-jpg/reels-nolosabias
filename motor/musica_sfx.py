@@ -20,6 +20,7 @@ b=0;t=0.0;rng=np.random.default_rng(1)
 while t<L:
     ch=prog[(b//4)%4]; i=int(t*SR)
     def add(sig,at):
+        if at>=n: return
         e=min(n,at+len(sig)); mus[at:e]+=sig[:e-at]
     if b%4==0: add(.35*pluck(bass[ch],beat*4,.8),i)
     for k,f in enumerate(notes[ch]): add(.12*pluck(f,beat,.25),i+int(k*0.02*SR))
@@ -45,3 +46,7 @@ save(D+'/bubble.wav',np.concatenate([sweep(400,1200,.08,.04) for _ in range(3)])
 buzz=np.sign(np.sin(2*np.pi*220*np.arange(int(1.2*SR))/SR))*.15*np.minimum(1,np.linspace(0,8,int(1.2*SR)))*np.linspace(1,0,int(1.2*SR))
 save(D+'/buzz.wav',buzz)
 save(D+'/boing.wav',sweep(200,600,.3,.15)*.8)
+# pito de árbitro (fútbol)
+_t=np.arange(int(.7*SR))/SR
+pito=np.sin(2*np.pi*2900*_t+3*np.sin(2*np.pi*32*_t))*(.6+.4*np.sign(np.sin(2*np.pi*16*_t)))*np.minimum(_t/.01,1)*np.minimum((.7-_t)/.05,1)*.5
+save(D+'/pito.wav',pito)

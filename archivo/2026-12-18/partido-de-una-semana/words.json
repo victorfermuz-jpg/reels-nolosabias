@@ -1,0 +1,547 @@
+[
+{
+"text": "¿Y",
+"start": 0.3,
+"end": 0.351
+},
+{
+"text": "si",
+"start": 0.362,
+"end": 0.487
+},
+{
+"text": "un",
+"start": 0.497,
+"end": 0.58
+},
+{
+"text": "partido",
+"start": 0.591,
+"end": 0.914
+},
+{
+"text": "de",
+"start": 0.924,
+"end": 1.028
+},
+{
+"text": "fútbol",
+"start": 1.039,
+"end": 1.33
+},
+{
+"text": "durara",
+"start": 1.341,
+"end": 1.58
+},
+{
+"text": "una",
+"start": 1.591,
+"end": 1.716
+},
+{
+"text": "semana",
+"start": 1.726,
+"end": 2.007
+},
+{
+"text": "entera?",
+"start": 2.018,
+"end": 2.476
+},
+{
+"text": "Pasó",
+"start": 2.83,
+"end": 3.032
+},
+{
+"text": "en",
+"start": 3.042,
+"end": 3.105
+},
+{
+"text": "Alemania,",
+"start": 3.115,
+"end": 3.532
+},
+{
+"text": "en",
+"start": 3.678,
+"end": 3.772
+},
+{
+"text": "dos",
+"start": 3.782,
+"end": 3.907
+},
+{
+"text": "mil",
+"start": 3.917,
+"end": 4.042
+},
+{
+"text": "diecinueve.",
+"start": 4.053,
+"end": 4.647
+},
+{
+"text": "Ciento",
+"start": 4.87,
+"end": 5.125
+},
+{
+"text": "sesenta",
+"start": 5.136,
+"end": 5.48
+},
+{
+"text": "y",
+"start": 5.49,
+"end": 5.552
+},
+{
+"text": "ocho",
+"start": 5.563,
+"end": 5.782
+},
+{
+"text": "horas.",
+"start": 5.792,
+"end": 6.24
+},
+{
+"text": "Día",
+"start": 6.46,
+"end": 6.657
+},
+{
+"text": "uno,",
+"start": 6.668,
+"end": 6.887
+},
+{
+"text": "veintinueve",
+"start": 7.126,
+"end": 7.574
+},
+{
+"text": "de",
+"start": 7.585,
+"end": 7.668
+},
+{
+"text": "mayo.",
+"start": 7.678,
+"end": 8.095
+},
+{
+"text": "Pitido",
+"start": 8.32,
+"end": 8.569
+},
+{
+"text": "inicial",
+"start": 8.58,
+"end": 8.902
+},
+{
+"text": "y",
+"start": 8.913,
+"end": 8.955
+},
+{
+"text": "todos",
+"start": 8.965,
+"end": 9.236
+},
+{
+"text": "a",
+"start": 9.246,
+"end": 9.277
+},
+{
+"text": "tope.",
+"start": 9.288,
+"end": 9.694
+},
+{
+"text": "Día",
+"start": 9.92,
+"end": 10.097
+},
+{
+"text": "dos:",
+"start": 10.107,
+"end": 10.347
+},
+{
+"text": "llega",
+"start": 10.545,
+"end": 10.753
+},
+{
+"text": "la",
+"start": 10.763,
+"end": 10.826
+},
+{
+"text": "madrugada...",
+"start": 10.836,
+"end": 11.399
+},
+{
+"text": "y",
+"start": 11.78,
+"end": 11.832
+},
+{
+"text": "aquí",
+"start": 11.842,
+"end": 12.03
+},
+{
+"text": "nadie",
+"start": 12.04,
+"end": 12.29
+},
+{
+"text": "se",
+"start": 12.3,
+"end": 12.415
+},
+{
+"text": "va",
+"start": 12.425,
+"end": 12.53
+},
+{
+"text": "a",
+"start": 12.54,
+"end": 12.571
+},
+{
+"text": "dormir.",
+"start": 12.582,
+"end": 13.03
+},
+{
+"text": "Día",
+"start": 13.27,
+"end": 13.472
+},
+{
+"text": "tres:",
+"start": 13.482,
+"end": 13.774
+},
+{
+"text": "el",
+"start": 13.972,
+"end": 14.076
+},
+{
+"text": "sueño",
+"start": 14.087,
+"end": 14.337
+},
+{
+"text": "pesa",
+"start": 14.347,
+"end": 14.607
+},
+{
+"text": "y",
+"start": 14.618,
+"end": 14.649
+},
+{
+"text": "los",
+"start": 14.66,
+"end": 14.816
+},
+{
+"text": "pies",
+"start": 14.826,
+"end": 15.003
+},
+{
+"text": "se",
+"start": 15.014,
+"end": 15.107
+},
+{
+"text": "llenan",
+"start": 15.118,
+"end": 15.357
+},
+{
+"text": "de",
+"start": 15.368,
+"end": 15.43
+},
+{
+"text": "ampollas.",
+"start": 15.441,
+"end": 16.076
+},
+{
+"text": "Día",
+"start": 16.3,
+"end": 16.508
+},
+{
+"text": "cuatro:",
+"start": 16.518,
+"end": 16.883
+},
+{
+"text": "el",
+"start": 17.07,
+"end": 17.154
+},
+{
+"text": "marcador",
+"start": 17.164,
+"end": 17.518
+},
+{
+"text": "ya",
+"start": 17.529,
+"end": 17.643
+},
+{
+"text": "suma",
+"start": 17.654,
+"end": 17.872
+},
+{
+"text": "más",
+"start": 17.883,
+"end": 18.039
+},
+{
+"text": "de",
+"start": 18.05,
+"end": 18.112
+},
+{
+"text": "mil",
+"start": 18.122,
+"end": 18.268
+},
+{
+"text": "goles.",
+"start": 18.279,
+"end": 18.758
+},
+{
+"text": "Día",
+"start": 19.0,
+"end": 19.239
+},
+{
+"text": "cinco:",
+"start": 19.249,
+"end": 19.582
+},
+{
+"text": "lesiones.",
+"start": 19.78,
+"end": 20.343
+},
+{
+"text": "Hay",
+"start": 20.58,
+"end": 20.705
+},
+{
+"text": "hasta",
+"start": 20.715,
+"end": 20.882
+},
+{
+"text": "ligamentos",
+"start": 20.892,
+"end": 21.34
+},
+{
+"text": "rotos.",
+"start": 21.35,
+"end": 21.809
+},
+{
+"text": "Día",
+"start": 22.05,
+"end": 22.237
+},
+{
+"text": "seis:",
+"start": 22.248,
+"end": 22.56
+},
+{
+"text": "más",
+"start": 22.758,
+"end": 22.925
+},
+{
+"text": "de",
+"start": 22.935,
+"end": 23.018
+},
+{
+"text": "treinta",
+"start": 23.029,
+"end": 23.331
+},
+{
+"text": "árbitros",
+"start": 23.341,
+"end": 23.716
+},
+{
+"text": "se",
+"start": 23.727,
+"end": 23.81
+},
+{
+"text": "van",
+"start": 23.82,
+"end": 23.966
+},
+{
+"text": "turnando.",
+"start": 23.977,
+"end": 24.539
+},
+{
+"text": "Día",
+"start": 24.76,
+"end": 24.967
+},
+{
+"text": "siete,",
+"start": 24.978,
+"end": 25.353
+},
+{
+"text": "cinco",
+"start": 25.561,
+"end": 25.822
+},
+{
+"text": "de",
+"start": 25.832,
+"end": 25.926
+},
+{
+"text": "junio:",
+"start": 25.936,
+"end": 26.29
+},
+{
+"text": "pitido",
+"start": 26.53,
+"end": 26.832
+},
+{
+"text": "final.",
+"start": 26.843,
+"end": 27.28
+},
+{
+"text": "Mil",
+"start": 27.51,
+"end": 27.687
+},
+{
+"text": "setecientos",
+"start": 27.697,
+"end": 28.176
+},
+{
+"text": "noventa",
+"start": 28.187,
+"end": 28.499
+},
+{
+"text": "y",
+"start": 28.51,
+"end": 28.572
+},
+{
+"text": "siete",
+"start": 28.583,
+"end": 28.833
+},
+{
+"text": "a",
+"start": 28.843,
+"end": 28.874
+},
+{
+"text": "mil",
+"start": 28.885,
+"end": 29.041
+},
+{
+"text": "ochocientos",
+"start": 29.051,
+"end": 29.541
+},
+{
+"text": "treinta.",
+"start": 29.551,
+"end": 30.01
+},
+{
+"text": "Récord",
+"start": 30.24,
+"end": 30.572
+},
+{
+"text": "Guinness.",
+"start": 30.583,
+"end": 31.041
+},
+{
+"text": "Y",
+"start": 31.3,
+"end": 31.357
+},
+{
+"text": "ahora",
+"start": 31.367,
+"end": 31.565
+},
+{
+"text": "dime:",
+"start": 31.575,
+"end": 31.857
+},
+{
+"text": "¿tú",
+"start": 32.034,
+"end": 32.138
+},
+{
+"text": "aguantarías",
+"start": 32.148,
+"end": 32.648
+},
+{
+"text": "una",
+"start": 32.659,
+"end": 32.794
+},
+{
+"text": "semana",
+"start": 32.805,
+"end": 33.065
+},
+{
+"text": "entera?",
+"start": 33.075,
+"end": 33.502
+}
+]

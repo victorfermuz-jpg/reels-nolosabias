@@ -1,7 +1,8 @@
 """Dibujos de fútbol para los reels de @minuto90.datos (mismo estilo que art.py: trazo grueso, colores planos).
 Uso en build.py:  import art as A, futbol as F   (los dos están en motor/).
 Personajes (mismas ids que A.character: #<cid>-head, #<cid>-f<i>, .eyes): F.player(cid, shirt, n=dorsal, pelo="corto"|"rizos"|""),
-F.referee(cid), F.keeper(cid). Objetos: ball, goal, red_card, whistle, scoreboard, trophy, shrimp, scale_weigh, bandage.
+F.referee(cid), F.keeper(cid). Objetos: ball, goal, red_card, whistle, scoreboard, trophy, shrimp, scale_weigh, bandage, week_bar (días 1-7),
+crutch (muleta), foot (pie con ampollas), zzz (sueño).
 Fondos: bg_pitch (día/noche), bg_stadium, bg_moon, bg_xray, fog (capa encima). Si te falta algo, añádelo aquí (no en build.py).
 """
 import math
@@ -104,6 +105,50 @@ def number(n, x=200, y=492, color="#fff"):
     """Dorsal para pasar como extra_front de A.character (coordenadas del personaje)."""
     return (f'<text x="{x}" y="{y}" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="70" '
             f'fill="{color}" stroke="{INK}" stroke-width="6" paint-order="stroke">{n}</text>')
+
+
+def week_bar(cid="wk", day=1, w=760, labels=True):
+    """Barra de 7 días (para historias "día a día"). Rellena hasta `day`; el día actual es #<cid>-d<day> (anímalo)."""
+    step = (w - 120) / 6
+    dots = f'<path d="M60 60 H{w-60}" stroke="{INK}" stroke-width="16" stroke-linecap="round"/>'
+    dots += f'<path d="M60 60 H{60+step*(day-1):.0f}" stroke="#FFD23F" stroke-width="8" stroke-linecap="round"/>'
+    for k in range(1, 8):
+        x = 60 + step * (k - 1)
+        fill = "#FFD23F" if k <= day else "#fff"
+        r = 34 if k == day else 24
+        dots += (f'<g id="{cid}-d{k}" style="transform-origin:{x:.0f}px 60px"><circle cx="{x:.0f}" cy="60" r="{r}" fill="{fill}" stroke="{INK}" stroke-width="8"/>'
+                 + (f'<text x="{x:.0f}" y="{60+(13 if k == day else 10)}" text-anchor="middle" font-family="Nunito" font-weight="900" '
+                    f'font-size="{36 if k == day else 26}" fill="{INK}">{k}</text>' if labels else "") + '</g>')
+    return svg(dots, f"0 0 {w} 120", w, int(w * 120 / w))
+
+
+def crutch(w=120):
+    """Muleta (ponla al lado de un personaje)."""
+    inner = (f'<path d="M40 20 L60 470 M100 20 L80 470" stroke="#90A4AE" stroke-width="14" stroke-linecap="round"/>'
+             f'<path d="M40 20 L60 470 M100 20 L80 470" fill="none" stroke="{INK}" stroke-width="4" opacity=".5"/>'
+             f'<rect x="20" y="6" width="100" height="30" rx="14" fill="#546E7A" stroke="{INK}" stroke-width="7"/>'
+             f'<rect x="44" y="200" width="54" height="22" rx="8" fill="#546E7A" stroke="{INK}" stroke-width="6"/>'
+             f'<rect x="56" y="460" width="32" height="30" rx="8" fill="#37474F" stroke="{INK}" stroke-width="6"/>')
+    return svg(inner, "0 0 140 500", w, int(w * 500 / 140))
+
+
+def foot(w=600, blisters=3):
+    """Pie descalzo visto de lado con ampollas (ids nada: anímalo entero)."""
+    toes = "".join(f'<ellipse cx="{430+k*34}" cy="{196-k*8}" rx="26" ry="22" fill="#FFE0C2" stroke="{INK}" stroke-width="8"/>' for k in range(4))
+    bl = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#FFF8F0" stroke="#E57373" stroke-width="7"/>'
+                 f'<circle cx="{x-r//3}" cy="{y-r//3}" r="{r//3}" fill="#fff"/>'
+                 for x, y, r in ((190, 250, 34), (330, 236, 28), (470, 150, 22))[:blisters])
+    inner = (f'<path d="M60 120 q-10 -100 60 -110 h70 q30 0 40 60 q10 60 60 80 q120 20 220 30 q70 20 60 70 '
+             f'q-10 50 -120 50 h-330 q-70 0 -60 -180z" fill="#FFE0C2" stroke="{INK}" stroke-width="{SW}" stroke-linejoin="round"/>'
+             f'{toes}{bl}')
+    return svg(inner, "0 0 620 330", w, int(w * 330 / 620))
+
+
+def zzz(cid="zz", w=220):
+    """Tres zetas de sueño (#<cid>-z0..z2, anímalas subiendo)."""
+    inner = "".join(f'<text id="{cid}-z{k}" x="{20+k*60}" y="{200-k*60}" font-family="Nunito" font-weight="900" font-size="{60+k*20}" '
+                    f'fill="#fff" stroke="{INK}" stroke-width="7" paint-order="stroke">Z</text>' for k in range(3))
+    return svg(inner, "0 0 240 220", w, int(w * 220 / 240))
 
 
 # ---------- personajes ----------
