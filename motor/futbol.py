@@ -1,7 +1,7 @@
 """Dibujos de fútbol para los reels de @minuto90.datos (mismo estilo que art.py: trazo grueso, colores planos).
 Uso en build.py:  import art as A, futbol as F   (los dos están en motor/).
 Personajes (mismas ids que A.character: #<cid>-head, #<cid>-f<i>, .eyes): F.player(cid, shirt, n=dorsal, pelo="corto"|"rizos"|""),
-F.referee(cid), F.keeper(cid), F.police(cid) (policía de casco alto). Objetos: ball, goal, red_card, whistle, scoreboard, trophy, shrimp, scale_weigh, bandage, week_bar (días 1-7),
+F.referee(cid), F.keeper(cid), F.police(cid) (policía de casco alto). Brazos de art.ARMS: down, hips, point, up, hold, torch, chin, ears (tapándose los oídos). Objetos: ball, goal, red_card, held_card (tarjeta en la mano del árbitro, extra_front con arms="up"), whistle, scoreboard, trophy, shrimp, scale_weigh, bandage, week_bar (días 1-7),
 shrimp_pile (montón de gambas), money_bag, boat (barca de pesca), crutch (muleta), foot (pie con ampollas), zzz (sueño), brick_phone (móvil ladrillo, toy=True con etiqueta JUGUETE), microphone, sound_waves (ruido fuerte), stopwatch (cronómetro con cifra), speech_bubble (bocadillo de taco).
 Fondos: bg_pitch (día/noche), bg_stadium, bg_harbor (puerto de isla), bg_moon, bg_xray, fog (capa encima). Si te falta algo, añádelo aquí (no en build.py).
 """
@@ -44,6 +44,13 @@ def red_card(cid="rc", w=200, color="#E53935"):
     inner = (f'<g id="{cid}-c" style="transform-origin:80px 120px"><rect x="20" y="10" width="120" height="170" rx="14" fill="{color}" stroke="{INK}" stroke-width="{SW}"/>'
              '<rect x="36" y="26" width="30" height="80" rx="10" fill="#fff" opacity=".3"/></g>')
     return svg(inner, "0 0 160 190", w, int(w * 190 / 160))
+
+
+def held_card(color="#E53935", cid="hc"):
+    """Tarjeta en la mano levantada: pásala como extra_front de F.referee(..., arms="up"). Anima #<cid>-c."""
+    return (f'<g id="{cid}-c" style="transform-origin:330px 200px"><rect x="318" y="20" width="100" height="140" rx="12" fill="{color}" stroke="{INK}" stroke-width="{SW}" transform="rotate(12 368 90)"/>'
+            '<rect x="334" y="34" width="24" height="64" rx="8" fill="#fff" opacity=".3" transform="rotate(12 368 90)"/></g>'
+            f'<circle cx="318" cy="218" r="15" fill="#FFF4E6" stroke="{INK}" stroke-width="7"/>')
 
 
 def whistle(w=160):
