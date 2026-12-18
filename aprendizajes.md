@@ -7,41 +7,44 @@
 
 ## Fútbol (@minuto90.datos)
 
-Actualizado 18-dic-2026, 17:38 (Windsor con date_from/date_to, sin caché: cifras de las 17:38).
+Actualizado 18-dic-2026, 18:36 (Windsor con date_from=date_to=hoy, sin caché: cifras de las 18:36).
 
 ### Ranking Instagram
 | # | reel | dur. | views | alcance | ver medio | retención | skip 3 s | likes/coment./guard./compart. |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Futbolista sin saber jugar (fut-22, 12:33) | 31,4 s | **1.784** | 1.282 | 17,9 s | 57 % | 29 % | 45 / 0 / 2 / 2 (5 h) |
-| 2 | Partido de una semana (fut-21, 11:33) | 34,7 s | 1.296 | 1.054 | 19,2 s | 55 % | 24 % | 46 / 0 / 3 / 0 (6 h) |
-| 3 | Gol en propia para clasificar (fut-24, 16:10) | 33,4 s | 372 | 290 | 16,8 s | 50 % | 17 % | 8 / 0 / 0 / 0 (1,5 h) |
-| 4 | Perder 149-0 (fut-25, 16:33) | 32,1 s | 233 | 69 | **19,1 s** | **60 %** | **12 %** | 5 / 0 / 0 / 0 (1 h) |
-| 5 | Portero en la niebla (fut-23, 16:05) | 35,5 s | 211 | 138 | 14,3 s | 40 % | 25 % | 7 / 0 / 0 / 0 (1,5 h) |
-| 6 | Fichado por gambas (fut-26, 17:33) | 35,1 s | 0 | – | – | – | – | recién publicado |
+| 1 | Futbolista sin saber jugar (fut-22, 12:33) | 31,4 s | **1.801** | 1.288 | 17,9 s | **57 %** | 29 % | 45 / 0 / 2 / 2 (6 h) |
+| 2 | Partido de una semana (fut-21, 11:33) | 34,7 s | 1.299 | 1.056 | **19,2 s** | 55 % | 24 % | 46 / 0 / 3 / 0 (7 h) |
+| 3 | Perder 149-0 (fut-25, 16:33) | 32,1 s | 870 | 682 | 17,0 s | 53 % | 29 % | 19 / 0 / 0 / 0 (2 h) |
+| 4 | Gol en propia para clasificar (fut-24, 16:10) | 33,4 s | 632 | 430 | 17,1 s | 51 % | 25 % | 13 / 0 / 0 / 0 (2,5 h) |
+| 5 | Portero en la niebla (fut-23, 16:05) | 35,5 s | 352 | 231 | 15,8 s | 45 % | 27 % | 13 / 0 / 1 / 0 (2,5 h) |
+| 6 | Fichado por gambas (fut-26, 17:33) | 35,1 s | 153 | 107 | 15,1 s | 43 % | 24 % | 3 / 0 / 0 / 0 (1 h) |
+| 7 | Roja a los 2 segundos (fut-27, 18:33) | 32,9 s | 0 | – | – | – | – | recién publicado |
 
-- **fut-21/22 ya están parados** (+6 y +19 views en 1 h): confirmado que el alcance llega en las 2-3 primeras horas.
-- **Los tres de la tarde (fut-23/24/25) van muy por detrás** (211-372 views a 1-1,5 h; fut-21/22 pasaron de 1.000).
-  Causa probable: salieron 3 reels en 28 min (16:05, 16:10, 16:33) y se repartieron el empujón. Instagram no
-  enseña a la vez tres reels nuevos de una cuenta pequeña a la misma gente. Mirar a las 18:30 si alguno despega.
-- **149-0 tiene el mejor gancho y la mejor retención** (skip 12 %, 60 %): cifra absurda + marcador que sube en
-  el gancho. Pero alcance 69 para 233 views: lo están viendo pocas personas varias veces (bucle), aún no se reparte.
-- **El portero en la niebla es el más flojo en retención (40 %)**: es el más largo (35,5 s) y la historia tarda en
-  llegar al giro. Más de 35 s sin cifra fuerte al principio → la gente se va antes de la mitad.
-- 0 comentarios en los 5: ni A/B, ni «¿Genio o caradura?», ni «Sí o no 👇». Hay que cambiar la llamada.
-- Guardados/compartidos casi nulos fuera de fut-21/22.
+- **Los de la tarde no estaban muertos, iban lentos**: de 17:38 a 18:36 el 149-0 pasó de 233 a 870 (+637), gol en
+  propia de 372 a 632 y la niebla de 211 a 352. El empujón llega entre la 1.ª y la 3.ª hora, no en la primera.
+- **Gambas, publicado solo, va igual de lento** (153 a 1 h; 149-0 tenía 233 a 1 h): publicar separado no basta
+  para pasar de 500 en la primera hora. La diferencia la marca el tema/gancho y la duración, no solo el hueco.
+- **La duración manda en la retención**: 31-32 s → 53-57 %; 33-34 s → 51-55 %; 35+ s → 43-45 % (niebla, gambas).
+  Los dos de 35 s son los dos últimos en retención. El tiempo visto se queda en 15-19 s casi siempre: cuanto más
+  corto el vídeo, más porcentaje.
+- Skip rate estable en 24-29 % en todos: el gancho «¿Y si...?» + cifra funciona por igual; el 12 % del 149-0 a la
+  1.ª hora era de pocos espectadores (bucle) y se ha normalizado a 29 %.
+- **0 comentarios en los 7** con cualquier llamada (A/B, «Sí o no 👇», «¿Genio o caradura?»). Guardados/compartidos
+  casi nulos salvo en fut-21/22 (los que más alcance tienen).
+- Personaje imposible / caradura (fut-22) sigue siendo el n.º 1 en views y retención.
 
 ### Reglas (18-dic)
-- Duración 31-34 s. Por encima de 35 s la retención baja (niebla 35,5 s → 40 %).
-- Gancho = **cifra absurda dicha en <2 s y visible en pantalla** (149-0: skip 12 %; 168 h: 24 %). Personaje imposible
-  también vale (29 %) y se comparte más. Evitar arrancar con contexto («Navidad de 1937...»).
-- **Un reel por hora, nunca dos en menos de 45 min**: los tres seguidos de las 16:05-16:33 se pisaron.
-  Desde las 17:33 se va al día (fut-26); quedan 4 «listo» (17-20 h) y solo 3 huecos (18:30, 19:30, 20:30): el de las 20 h pasará a mañana si no hay hueco.
-- Probar en el caption una pregunta con postura («Para mí, un genio. ¿Y tú?») o «Etiqueta a quien...» para sacar comentarios.
-- Windsor: para cifras frescas usa `date_from`/`date_to` con solo el día de hoy (a las 17:38 el rango 17-18 dic venía
-  con caché de 82 min y sin fut-25; solo hoy vino sin caché). `create_video_post` dio timeout a 60 s pero publicó:
-  mira `get_action_history` y saca el `media_id` con `get_data`.
-- Próximo análisis (18:30): primera hora de fut-26 (gambas, publicado solo) frente a fut-25; si fut-26 pasa de 500
-  en 1 h, confirmado que publicar separado es la clave.
+- **Duración 30-33 s, nunca 35**: por encima de 34 s la retención cae a ~44 % (2 de 2 casos).
+- Gancho = cifra absurda o personaje imposible en <2 s y visible en pantalla. Evitar arrancar con contexto
+  («Navidad de 1937...»: el más flojo de los publicados con >2 h).
+- Un reel por hora, nunca dos en <45 min. Juzgar un reel a las 3 h, no a la 1 h (crece 2-4x entre 1 h y 3 h).
+- Comentarios: dejar de usar «Sí o no 👇». Probar una pregunta con postura y respuesta de una palabra
+  («Para mí, roja clarísima. ¿Y tú?») o «Etiqueta al amigo que...». Medir comentarios en los próximos 3.
+- Temas que más tiran: personajes caraduras/imposibles y marcadores absurdos (149-0, 1.797-1.830). Más de eso.
+- Windsor: cifras frescas con `date_from`/`date_to` = solo hoy (18:36 sin caché). `create_video_post` respondió
+  esta vez en <60 s con media id; si da timeout, mira `get_action_history` antes de repetir.
+- Próximo análisis (19:30): fut-26 a 2 h (¿pasa de 400?), fut-27 (32,9 s) a 1 h frente a gambas (35,1 s).
+  Quedan 3 «listo» (18, 19, 20 h) y 2 huecos (19:30, 20:30): el de las 20 h pasará a mañana.
 
 ### Fallos de montaje corregidos (no repetir)
 - (18-dic, partido de una semana) Los carteles fijos de arriba (z 20) tapaban el rótulo del 2.º plano: al cortar de plano, quita o funde los carteles del 1.º.
