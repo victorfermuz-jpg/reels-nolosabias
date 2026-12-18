@@ -1,0 +1,15 @@
+{
+ "titulo": "¿Y si te aguantas un estornudo?",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si te aguantas un estornudo? A un chico le rompió la garganta.", "clave": ["aguantas", "estornudo", "garganta"], "cortes": {"A": "split"}},
+  {"id": "real", "texto": "No es broma. Pasó en Inglaterra, a un chico de treinta y cuatro años.", "clave": ["broma", "Inglaterra", "treinta", "cuatro"], "cortes": {"Pasó": "split"}},
+  {"id": "pinch", "texto": "Le vino el estornudo y se tapó la nariz y la boca a la vez.", "clave": ["nariz", "boca"], "cortes": {"se": "split"}},
+  {"id": "pop", "texto": "Todo ese aire no tenía salida. Y notó un chasquido en el cuello.", "clave": ["aire", "salida", "chasquido"], "cortes": {"Y": "split"}},
+  {"id": "swell", "texto": "Se le hinchó el cuello. Casi no podía tragar, ni hablar.", "clave": ["hinchó", "tragar", "hablar"], "cortes": {"Casi": "split"}},
+  {"id": "scan", "texto": "En el hospital, el escáner lo confirmó: tenía un agujero en la garganta.", "clave": ["escáner", "agujero", "garganta"], "cortes": {"tenía": "split"}},
+  {"id": "air", "texto": "Y el aire se le había colado hasta el pecho.", "clave": ["aire", "pecho"], "cortes": {"hasta": "split"}},
+  {"id": "tube", "texto": "Comió por un tubo y pasó una semana ingresado.", "clave": ["tubo", "semana"], "cortes": {"pasó": "split"}},
+  {"id": "rare", "texto": "Tranquilo, es rarísimo. Pero los médicos avisan: no te tapes nariz y boca.", "clave": ["rarísimo", "médicos", "nariz", "boca"], "cortes": {"Pero": "split"}},
+  {"id": "loop", "texto": "Así que la próxima vez que te pique la nariz, ¿te aguantarías un estornudo?", "clave": ["nariz", "aguantarías", "estornudo"], "cortes": {"te": "split"}}
+ ]
+}

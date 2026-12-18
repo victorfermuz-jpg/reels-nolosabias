@@ -1,0 +1,627 @@
+[
+{
+"text": "¿Y",
+"start": 0.3,
+"end": 0.336
+},
+{
+"text": "si",
+"start": 0.346,
+"end": 0.45
+},
+{
+"text": "te",
+"start": 0.461,
+"end": 0.534
+},
+{
+"text": "aguantas",
+"start": 0.544,
+"end": 0.909
+},
+{
+"text": "un",
+"start": 0.919,
+"end": 1.002
+},
+{
+"text": "estornudo?",
+"start": 1.013,
+"end": 1.586
+},
+{
+"text": "A",
+"start": 1.96,
+"end": 2.001
+},
+{
+"text": "un",
+"start": 2.012,
+"end": 2.147
+},
+{
+"text": "chico",
+"start": 2.157,
+"end": 2.397
+},
+{
+"text": "le",
+"start": 2.407,
+"end": 2.491
+},
+{
+"text": "rompió",
+"start": 2.501,
+"end": 2.793
+},
+{
+"text": "la",
+"start": 2.803,
+"end": 2.876
+},
+{
+"text": "garganta.",
+"start": 2.887,
+"end": 3.491
+},
+{
+"text": "No",
+"start": 3.7,
+"end": 3.845
+},
+{
+"text": "es",
+"start": 3.856,
+"end": 3.95
+},
+{
+"text": "broma.",
+"start": 3.96,
+"end": 4.345
+},
+{
+"text": "Pasó",
+"start": 4.59,
+"end": 4.797
+},
+{
+"text": "en",
+"start": 4.808,
+"end": 4.881
+},
+{
+"text": "Inglaterra,",
+"start": 4.891,
+"end": 5.402
+},
+{
+"text": "a",
+"start": 5.579,
+"end": 5.662
+},
+{
+"text": "un",
+"start": 5.673,
+"end": 5.787
+},
+{
+"text": "chico",
+"start": 5.798,
+"end": 6.027
+},
+{
+"text": "de",
+"start": 6.037,
+"end": 6.131
+},
+{
+"text": "treinta",
+"start": 6.141,
+"end": 6.381
+},
+{
+"text": "y",
+"start": 6.391,
+"end": 6.433
+},
+{
+"text": "cuatro",
+"start": 6.443,
+"end": 6.704
+},
+{
+"text": "años.",
+"start": 6.714,
+"end": 7.152
+},
+{
+"text": "Le",
+"start": 7.39,
+"end": 7.478
+},
+{
+"text": "vino",
+"start": 7.489,
+"end": 7.676
+},
+{
+"text": "el",
+"start": 7.687,
+"end": 7.739
+},
+{
+"text": "estornudo",
+"start": 7.749,
+"end": 8.228
+},
+{
+"text": "y",
+"start": 8.239,
+"end": 8.291
+},
+{
+"text": "se",
+"start": 8.301,
+"end": 8.405
+},
+{
+"text": "tapó",
+"start": 8.416,
+"end": 8.635
+},
+{
+"text": "la",
+"start": 8.645,
+"end": 8.718
+},
+{
+"text": "nariz",
+"start": 8.728,
+"end": 9.02
+},
+{
+"text": "y",
+"start": 9.03,
+"end": 9.062
+},
+{
+"text": "la",
+"start": 9.072,
+"end": 9.155
+},
+{
+"text": "boca",
+"start": 9.166,
+"end": 9.374
+},
+{
+"text": "a",
+"start": 9.385,
+"end": 9.405
+},
+{
+"text": "la",
+"start": 9.416,
+"end": 9.489
+},
+{
+"text": "vez.",
+"start": 9.499,
+"end": 9.832
+},
+{
+"text": "Todo",
+"start": 9.99,
+"end": 10.182
+},
+{
+"text": "ese",
+"start": 10.192,
+"end": 10.369
+},
+{
+"text": "aire",
+"start": 10.38,
+"end": 10.567
+},
+{
+"text": "no",
+"start": 10.578,
+"end": 10.682
+},
+{
+"text": "tenía",
+"start": 10.692,
+"end": 10.932
+},
+{
+"text": "salida.",
+"start": 10.942,
+"end": 11.421
+},
+{
+"text": "Y",
+"start": 11.66,
+"end": 11.701
+},
+{
+"text": "notó",
+"start": 11.712,
+"end": 11.941
+},
+{
+"text": "un",
+"start": 11.951,
+"end": 12.055
+},
+{
+"text": "chasquido",
+"start": 12.066,
+"end": 12.43
+},
+{
+"text": "en",
+"start": 12.441,
+"end": 12.503
+},
+{
+"text": "el",
+"start": 12.514,
+"end": 12.597
+},
+{
+"text": "cuello.",
+"start": 12.608,
+"end": 13.066
+},
+{
+"text": "Se",
+"start": 13.29,
+"end": 13.405
+},
+{
+"text": "le",
+"start": 13.415,
+"end": 13.478
+},
+{
+"text": "hinchó",
+"start": 13.488,
+"end": 13.707
+},
+{
+"text": "el",
+"start": 13.717,
+"end": 13.78
+},
+{
+"text": "cuello.",
+"start": 13.79,
+"end": 14.228
+},
+{
+"text": "Casi",
+"start": 14.46,
+"end": 14.657
+},
+{
+"text": "no",
+"start": 14.668,
+"end": 14.762
+},
+{
+"text": "podía",
+"start": 14.772,
+"end": 15.022
+},
+{
+"text": "tragar,",
+"start": 15.032,
+"end": 15.355
+},
+{
+"text": "ni",
+"start": 15.532,
+"end": 15.605
+},
+{
+"text": "hablar.",
+"start": 15.616,
+"end": 16.001
+},
+{
+"text": "En",
+"start": 16.22,
+"end": 16.297
+},
+{
+"text": "el",
+"start": 16.307,
+"end": 16.391
+},
+{
+"text": "hospital,",
+"start": 16.401,
+"end": 16.807
+},
+{
+"text": "el",
+"start": 16.985,
+"end": 17.047
+},
+{
+"text": "escáner",
+"start": 17.057,
+"end": 17.412
+},
+{
+"text": "lo",
+"start": 17.422,
+"end": 17.495
+},
+{
+"text": "confirmó:",
+"start": 17.505,
+"end": 18.037
+},
+{
+"text": "tenía",
+"start": 18.307,
+"end": 18.568
+},
+{
+"text": "un",
+"start": 18.578,
+"end": 18.662
+},
+{
+"text": "agujero",
+"start": 18.672,
+"end": 19.026
+},
+{
+"text": "en",
+"start": 19.037,
+"end": 19.089
+},
+{
+"text": "la",
+"start": 19.099,
+"end": 19.162
+},
+{
+"text": "garganta.",
+"start": 19.172,
+"end": 19.745
+},
+{
+"text": "Y",
+"start": 19.97,
+"end": 20.022
+},
+{
+"text": "el",
+"start": 20.032,
+"end": 20.126
+},
+{
+"text": "aire",
+"start": 20.136,
+"end": 20.345
+},
+{
+"text": "se",
+"start": 20.355,
+"end": 20.48
+},
+{
+"text": "le",
+"start": 20.49,
+"end": 20.563
+},
+{
+"text": "había",
+"start": 20.574,
+"end": 20.772
+},
+{
+"text": "colado",
+"start": 20.782,
+"end": 21.105
+},
+{
+"text": "hasta",
+"start": 21.115,
+"end": 21.272
+},
+{
+"text": "el",
+"start": 21.282,
+"end": 21.355
+},
+{
+"text": "pecho.",
+"start": 21.365,
+"end": 21.834
+},
+{
+"text": "Comió",
+"start": 22.05,
+"end": 22.262
+},
+{
+"text": "por",
+"start": 22.272,
+"end": 22.398
+},
+{
+"text": "un",
+"start": 22.408,
+"end": 22.502
+},
+{
+"text": "tubo",
+"start": 22.512,
+"end": 22.7
+},
+{
+"text": "y",
+"start": 22.71,
+"end": 22.752
+},
+{
+"text": "pasó",
+"start": 22.762,
+"end": 22.981
+},
+{
+"text": "una",
+"start": 22.991,
+"end": 23.127
+},
+{
+"text": "semana",
+"start": 23.137,
+"end": 23.418
+},
+{
+"text": "ingresado.",
+"start": 23.429,
+"end": 24.033
+},
+{
+"text": "Tranquilo,",
+"start": 24.25,
+"end": 24.682
+},
+{
+"text": "es",
+"start": 24.952,
+"end": 25.098
+},
+{
+"text": "rarísimo.",
+"start": 25.109,
+"end": 25.671
+},
+{
+"text": "Pero",
+"start": 25.92,
+"end": 26.028
+},
+{
+"text": "los",
+"start": 26.038,
+"end": 26.184
+},
+{
+"text": "médicos",
+"start": 26.195,
+"end": 26.528
+},
+{
+"text": "avisan:",
+"start": 26.538,
+"end": 26.903
+},
+{
+"text": "no",
+"start": 27.111,
+"end": 27.205
+},
+{
+"text": "te",
+"start": 27.215,
+"end": 27.299
+},
+{
+"text": "tapes",
+"start": 27.309,
+"end": 27.57
+},
+{
+"text": "nariz",
+"start": 27.58,
+"end": 27.851
+},
+{
+"text": "y",
+"start": 27.861,
+"end": 27.893
+},
+{
+"text": "boca.",
+"start": 27.903,
+"end": 28.309
+},
+{
+"text": "Así",
+"start": 28.54,
+"end": 28.721
+},
+{
+"text": "que",
+"start": 28.732,
+"end": 28.825
+},
+{
+"text": "la",
+"start": 28.836,
+"end": 28.919
+},
+{
+"text": "próxima",
+"start": 28.93,
+"end": 29.273
+},
+{
+"text": "vez",
+"start": 29.284,
+"end": 29.45
+},
+{
+"text": "que",
+"start": 29.461,
+"end": 29.544
+},
+{
+"text": "te",
+"start": 29.555,
+"end": 29.638
+},
+{
+"text": "pique",
+"start": 29.648,
+"end": 29.857
+},
+{
+"text": "la",
+"start": 29.867,
+"end": 29.94
+},
+{
+"text": "nariz,",
+"start": 29.95,
+"end": 30.273
+},
+{
+"text": "¿te",
+"start": 30.44,
+"end": 30.523
+},
+{
+"text": "aguantarías",
+"start": 30.534,
+"end": 30.982
+},
+{
+"text": "un",
+"start": 30.992,
+"end": 31.065
+},
+{
+"text": "estornudo?",
+"start": 31.075,
+"end": 31.617
+}
+]
