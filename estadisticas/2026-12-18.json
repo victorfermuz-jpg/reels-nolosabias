@@ -1,0 +1,50 @@
+{
+ "instagram": [
+  {
+   "media_id": "17984018820129070",
+   "slug": "miel",
+   "publicado": "2026-12-17T15:42+01:00",
+   "duracion_s": 63.8,
+   "views": 283,
+   "reach": 211,
+   "likes": 5,
+   "comentarios": 0,
+   "guardados": 0,
+   "compartidos": 0,
+   "avg_watch_s": 21.4,
+   "retencion_media_pct": 33.5,
+   "skip_rate": 0.373
+  },
+  {
+   "media_id": "17975863050192813",
+   "slug": "ascensor-41-horas",
+   "publicado": "2026-12-18T11:05+01:00",
+   "duracion_s": 34.5,
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "guardados": 0,
+   "compartidos": 0,
+   "avg_watch_s": 0,
+   "skip_rate": null
+  }
+ ],
+ "youtube": [],
+ "historico": [
+  {
+   "hora": "11:08",
+   "miel": {
+    "views": 283,
+    "reach": 211,
+    "avg_watch_s": 21.4,
+    "skip_rate": 0.373
+   },
+   "ascensor": {
+    "views": 0
+   }
+  }
+ ],
+ "fecha_analisis": "2026-12-18T11:08+01:00",
+ "notas": "YouTube (218713) sigue sin filas en 14 días. Ascensor recién publicado (sin métricas aún)."
+}
