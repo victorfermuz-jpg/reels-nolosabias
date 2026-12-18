@@ -89,6 +89,7 @@ Actualizado 18-dic-2026, 21:05. Cifras de las 18:36: a las 21:05 Windsor solo di
 - (19-dic, guerra del fútbol) Balón entre dos jugadores a top 1100 queda encima del subtítulo: balón a top ≈930 (por encima de 1080).
 - (19-dic) No voltees un personaje con `transform:scaleX(-1)`: el dorsal sale al revés («01»). Cambia los brazos en vez de voltearlo.
 - (19-dic) Si el corte de plano cae en la última palabra («prórroga»), el marcador del 2.º plano dura <1 s: corta en la cifra («tres») y deja el rótulo final para un 2.º momento (`cortes` con "b").
+- (19-dic) Varias ejecuciones tocan `motor/futbol.py` y `cola/hashtags-*.json` a la vez: no hagas `git stash` + `pull`; haz commit y `git pull --rebase`, y antes de push busca `^<<<<<<<` en lo cambiado (se coló un conflicto y hubo que arreglarlo).
 
 ## Datos (actualizado 18-dic-2026, 21:10; Windsor date_from=date_to=hoy, sin caché)
 
