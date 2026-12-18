@@ -1,0 +1,105 @@
+{
+ "titulo": "El portero que marcó 131 goles",
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "¿Y si un portero marcara más goles que muchos delanteros?",
+   "clave": [
+    "portero",
+    "goles"
+   ],
+   "cortes": {
+    "delanteros": "split"
+   }
+  },
+  {
+   "id": "real",
+   "texto": "Existe. Se llama Rogério Ceni y fue portero del São Paulo, en Brasil, durante más de veinte años.",
+   "clave": [
+    "Rogério",
+    "Ceni"
+   ],
+   "cortes": {
+    "llama": "split"
+   }
+  },
+  {
+   "id": "count",
+   "texto": "Marcó ciento treinta y un goles en su carrera. Siendo portero.",
+   "clave": [
+    "ciento",
+    "treinta",
+    "un",
+    "portero"
+   ],
+   "cortes": {
+    "Siendo": "split"
+   }
+  },
+  {
+   "id": "how",
+   "texto": "¿Cómo? Él tiraba las faltas y los penaltis de todo su equipo.",
+   "clave": [
+    "faltas",
+    "penaltis"
+   ],
+   "cortes": {
+    "tiraba": "split",
+    "penaltis": "b"
+   }
+  },
+  {
+   "id": "run",
+   "texto": "Salía de su portería, cruzaba todo el campo y chutaba él mismo.",
+   "clave": [
+    "todo",
+    "campo"
+   ],
+   "cortes": {
+    "cruzaba": "split",
+    "chutaba": "b"
+   }
+  },
+  {
+   "id": "risk",
+   "texto": "Y si fallaba, tenía que volver corriendo a su portería antes del contraataque.",
+   "clave": [
+    "fallaba",
+    "corriendo"
+   ],
+   "cortes": {
+    "tenía": "split"
+   }
+  },
+  {
+   "id": "record",
+   "texto": "Es el portero más goleador de toda la historia del fútbol.",
+   "clave": [
+    "goleador",
+    "historia"
+   ]
+  },
+  {
+   "id": "club",
+   "texto": "Y jugó más de mil partidos con el mismo club.",
+   "clave": [
+    "mil",
+    "partidos"
+   ],
+   "cortes": {
+    "mismo": "split"
+   }
+  },
+  {
+   "id": "loop",
+   "texto": "Para mí, un crack. ¿Tú le dejarías tirar los penaltis de tu equipo?",
+   "clave": [
+    "crack",
+    "penaltis"
+   ],
+   "cortes": {
+    "dejarías": "split"
+   }
+  }
+ ]
+}

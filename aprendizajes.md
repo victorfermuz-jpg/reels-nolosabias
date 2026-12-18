@@ -87,6 +87,9 @@ Actualizado 18-dic-2026, 21:05. Cifras de las 18:36: a las 21:05 Windsor solo di
 - (19-dic, perro y la Copa) Un perro (F.dog, más bajo que ancho) a top ≥740 queda cruzado por el subtítulo de 1080 px por el cuerpo, no por las patas: perros a top ≤700 (w 420-520).
 - (19-dic) `A.sign` con más de ~14 letras a w 960 se corta por la derecha: para frases largas usa `big` a 92 px con placa.
 - (19-dic, guerra del fútbol) Balón entre dos jugadores a top 1100 queda encima del subtítulo: balón a top ≈930 (por encima de 1080).
+- (19-dic, portero 131 goles) Un texto que cambia con `setv` a otra frase más larga («MÁS QUE MUCHOS» a 112 px) se sale por los lados: baja también el `fontSize` en el mismo instante (`tl.set(...,{fontSize:92})`).
+- (19-dic) Jugador secundario a x 860 con w 300 queda cortado por la derecha: x + w ≤ 1060.
+- (19-dic) Con 90 palabras a 1.2 salen 26 s: para 30-31 s hacen falta ~110 palabras.
 - (19-dic) No voltees un personaje con `transform:scaleX(-1)`: el dorsal sale al revés («01»). Cambia los brazos en vez de voltearlo.
 - (19-dic) Si el corte de plano cae en la última palabra («prórroga»), el marcador del 2.º plano dura <1 s: corta en la cifra («tres») y deja el rótulo final para un 2.º momento (`cortes` con "b").
 - (19-dic) Varias ejecuciones tocan `motor/futbol.py` y `cola/hashtags-*.json` a la vez: no hagas `git stash` + `pull`; haz commit y `git pull --rebase`, y antes de push busca `^<<<<<<<` en lo cambiado (se coló un conflicto y hubo que arreglarlo).

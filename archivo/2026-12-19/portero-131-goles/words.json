@@ -1,0 +1,552 @@
+[
+{
+"text": "¿Y",
+"start": 0.3,
+"end": 0.356
+},
+{
+"text": "si",
+"start": 0.367,
+"end": 0.481
+},
+{
+"text": "un",
+"start": 0.492,
+"end": 0.585
+},
+{
+"text": "portero",
+"start": 0.596,
+"end": 0.887
+},
+{
+"text": "marcara",
+"start": 0.898,
+"end": 1.221
+},
+{
+"text": "más",
+"start": 1.231,
+"end": 1.398
+},
+{
+"text": "goles",
+"start": 1.408,
+"end": 1.658
+},
+{
+"text": "que",
+"start": 1.669,
+"end": 1.752
+},
+{
+"text": "muchos",
+"start": 1.763,
+"end": 2.013
+},
+{
+"text": "delanteros?",
+"start": 2.023,
+"end": 2.637
+},
+{
+"text": "Existe.",
+"start": 2.98,
+"end": 3.511
+},
+{
+"text": "Se",
+"start": 3.79,
+"end": 3.899
+},
+{
+"text": "llama",
+"start": 3.91,
+"end": 4.118
+},
+{
+"text": "Rogério",
+"start": 4.128,
+"end": 4.493
+},
+{
+"text": "Ceni",
+"start": 4.503,
+"end": 4.764
+},
+{
+"text": "y",
+"start": 4.774,
+"end": 4.847
+},
+{
+"text": "fue",
+"start": 4.858,
+"end": 4.993
+},
+{
+"text": "portero",
+"start": 5.003,
+"end": 5.305
+},
+{
+"text": "del",
+"start": 5.316,
+"end": 5.43
+},
+{
+"text": "São",
+"start": 5.441,
+"end": 5.618
+},
+{
+"text": "Paulo,",
+"start": 5.628,
+"end": 5.941
+},
+{
+"text": "en",
+"start": 6.149,
+"end": 6.274
+},
+{
+"text": "Brasil,",
+"start": 6.285,
+"end": 6.628
+},
+{
+"text": "durante",
+"start": 6.826,
+"end": 7.108
+},
+{
+"text": "más",
+"start": 7.118,
+"end": 7.264
+},
+{
+"text": "de",
+"start": 7.274,
+"end": 7.337
+},
+{
+"text": "veinte",
+"start": 7.347,
+"end": 7.597
+},
+{
+"text": "años.",
+"start": 7.608,
+"end": 8.055
+},
+{
+"text": "Marcó",
+"start": 8.3,
+"end": 8.565
+},
+{
+"text": "ciento",
+"start": 8.576,
+"end": 8.826
+},
+{
+"text": "treinta",
+"start": 8.836,
+"end": 9.097
+},
+{
+"text": "y",
+"start": 9.107,
+"end": 9.17
+},
+{
+"text": "un",
+"start": 9.18,
+"end": 9.274
+},
+{
+"text": "goles",
+"start": 9.284,
+"end": 9.545
+},
+{
+"text": "en",
+"start": 9.555,
+"end": 9.649
+},
+{
+"text": "su",
+"start": 9.659,
+"end": 9.742
+},
+{
+"text": "carrera.",
+"start": 9.753,
+"end": 10.253
+},
+{
+"text": "Siendo",
+"start": 10.46,
+"end": 10.746
+},
+{
+"text": "portero.",
+"start": 10.756,
+"end": 11.246
+},
+{
+"text": "¿Cómo?",
+"start": 11.5,
+"end": 11.806
+},
+{
+"text": "Él",
+"start": 12.21,
+"end": 12.293
+},
+{
+"text": "tiraba",
+"start": 12.303,
+"end": 12.543
+},
+{
+"text": "las",
+"start": 12.553,
+"end": 12.689
+},
+{
+"text": "faltas",
+"start": 12.699,
+"end": 13.022
+},
+{
+"text": "y",
+"start": 13.032,
+"end": 13.064
+},
+{
+"text": "los",
+"start": 13.074,
+"end": 13.199
+},
+{
+"text": "penaltis",
+"start": 13.21,
+"end": 13.574
+},
+{
+"text": "de",
+"start": 13.585,
+"end": 13.668
+},
+{
+"text": "todo",
+"start": 13.678,
+"end": 13.876
+},
+{
+"text": "su",
+"start": 13.887,
+"end": 13.991
+},
+{
+"text": "equipo.",
+"start": 14.001,
+"end": 14.46
+},
+{
+"text": "Salía",
+"start": 14.69,
+"end": 14.965
+},
+{
+"text": "de",
+"start": 14.976,
+"end": 15.038
+},
+{
+"text": "su",
+"start": 15.049,
+"end": 15.153
+},
+{
+"text": "portería,",
+"start": 15.163,
+"end": 15.622
+},
+{
+"text": "cruzaba",
+"start": 15.809,
+"end": 16.163
+},
+{
+"text": "todo",
+"start": 16.174,
+"end": 16.361
+},
+{
+"text": "el",
+"start": 16.372,
+"end": 16.434
+},
+{
+"text": "campo",
+"start": 16.445,
+"end": 16.726
+},
+{
+"text": "y",
+"start": 16.736,
+"end": 16.778
+},
+{
+"text": "chutaba",
+"start": 16.788,
+"end": 17.101
+},
+{
+"text": "él",
+"start": 17.111,
+"end": 17.174
+},
+{
+"text": "mismo.",
+"start": 17.184,
+"end": 17.622
+},
+{
+"text": "Y",
+"start": 17.85,
+"end": 17.891
+},
+{
+"text": "si",
+"start": 17.902,
+"end": 18.006
+},
+{
+"text": "fallaba,",
+"start": 18.016,
+"end": 18.402
+},
+{
+"text": "tenía",
+"start": 18.631,
+"end": 18.87
+},
+{
+"text": "que",
+"start": 18.881,
+"end": 18.964
+},
+{
+"text": "volver",
+"start": 18.975,
+"end": 19.235
+},
+{
+"text": "corriendo",
+"start": 19.245,
+"end": 19.62
+},
+{
+"text": "a",
+"start": 19.631,
+"end": 19.652
+},
+{
+"text": "su",
+"start": 19.662,
+"end": 19.766
+},
+{
+"text": "portería",
+"start": 19.777,
+"end": 20.193
+},
+{
+"text": "antes",
+"start": 20.204,
+"end": 20.443
+},
+{
+"text": "del",
+"start": 20.454,
+"end": 20.558
+},
+{
+"text": "contraataque.",
+"start": 20.568,
+"end": 21.214
+},
+{
+"text": "Es",
+"start": 21.46,
+"end": 21.564
+},
+{
+"text": "el",
+"start": 21.574,
+"end": 21.668
+},
+{
+"text": "portero",
+"start": 21.678,
+"end": 21.991
+},
+{
+"text": "más",
+"start": 22.001,
+"end": 22.168
+},
+{
+"text": "goleador",
+"start": 22.178,
+"end": 22.532
+},
+{
+"text": "de",
+"start": 22.543,
+"end": 22.626
+},
+{
+"text": "toda",
+"start": 22.637,
+"end": 22.814
+},
+{
+"text": "la",
+"start": 22.824,
+"end": 22.897
+},
+{
+"text": "historia",
+"start": 22.908,
+"end": 23.22
+},
+{
+"text": "del",
+"start": 23.23,
+"end": 23.366
+},
+{
+"text": "fútbol.",
+"start": 23.376,
+"end": 23.845
+},
+{
+"text": "Y",
+"start": 24.08,
+"end": 24.116
+},
+{
+"text": "jugó",
+"start": 24.127,
+"end": 24.366
+},
+{
+"text": "más",
+"start": 24.377,
+"end": 24.522
+},
+{
+"text": "de",
+"start": 24.533,
+"end": 24.595
+},
+{
+"text": "mil",
+"start": 24.606,
+"end": 24.752
+},
+{
+"text": "partidos",
+"start": 24.762,
+"end": 25.168
+},
+{
+"text": "con",
+"start": 25.179,
+"end": 25.283
+},
+{
+"text": "el",
+"start": 25.293,
+"end": 25.366
+},
+{
+"text": "mismo",
+"start": 25.377,
+"end": 25.627
+},
+{
+"text": "club.",
+"start": 25.637,
+"end": 25.887
+},
+{
+"text": "Para",
+"start": 26.18,
+"end": 26.305
+},
+{
+"text": "mí,",
+"start": 26.315,
+"end": 26.471
+},
+{
+"text": "un",
+"start": 26.763,
+"end": 26.857
+},
+{
+"text": "crack.",
+"start": 26.867,
+"end": 27.232
+},
+{
+"text": "¿Tú",
+"start": 27.42,
+"end": 27.487
+},
+{
+"text": "le",
+"start": 27.497,
+"end": 27.57
+},
+{
+"text": "dejarías",
+"start": 27.58,
+"end": 27.987
+},
+{
+"text": "tirar",
+"start": 27.997,
+"end": 28.205
+},
+{
+"text": "los",
+"start": 28.216,
+"end": 28.33
+},
+{
+"text": "penaltis",
+"start": 28.341,
+"end": 28.695
+},
+{
+"text": "de",
+"start": 28.705,
+"end": 28.778
+},
+{
+"text": "tu",
+"start": 28.789,
+"end": 28.883
+},
+{
+"text": "equipo?",
+"start": 28.893,
+"end": 29.278
+}
+]
