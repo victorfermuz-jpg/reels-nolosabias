@@ -1,0 +1,577 @@
+[
+{
+"text": "¿Y",
+"start": 0.3,
+"end": 0.341
+},
+{
+"text": "si",
+"start": 0.352,
+"end": 0.466
+},
+{
+"text": "vivieras",
+"start": 0.477,
+"end": 0.831
+},
+{
+"text": "en",
+"start": 0.841,
+"end": 0.914
+},
+{
+"text": "el",
+"start": 0.925,
+"end": 0.997
+},
+{
+"text": "antiguo",
+"start": 1.008,
+"end": 1.341
+},
+{
+"text": "Egipto?",
+"start": 1.352,
+"end": 1.852
+},
+{
+"text": "Te",
+"start": 2.22,
+"end": 2.287
+},
+{
+"text": "pintarías",
+"start": 2.297,
+"end": 2.735
+},
+{
+"text": "los",
+"start": 2.745,
+"end": 2.891
+},
+{
+"text": "ojos",
+"start": 2.901,
+"end": 3.11
+},
+{
+"text": "con",
+"start": 3.12,
+"end": 3.276
+},
+{
+"text": "plomo.",
+"start": 3.287,
+"end": 3.682
+},
+{
+"text": "Hombres",
+"start": 3.9,
+"end": 4.185
+},
+{
+"text": "y",
+"start": 4.196,
+"end": 4.227
+},
+{
+"text": "mujeres,",
+"start": 4.238,
+"end": 4.675
+},
+{
+"text": "ricos",
+"start": 4.894,
+"end": 5.217
+},
+{
+"text": "y",
+"start": 5.227,
+"end": 5.269
+},
+{
+"text": "pobres.",
+"start": 5.279,
+"end": 5.769
+},
+{
+"text": "Todos",
+"start": 6.0,
+"end": 6.233
+},
+{
+"text": "con",
+"start": 6.244,
+"end": 6.39
+},
+{
+"text": "esta",
+"start": 6.4,
+"end": 6.598
+},
+{
+"text": "raya",
+"start": 6.608,
+"end": 6.879
+},
+{
+"text": "negra",
+"start": 6.89,
+"end": 7.119
+},
+{
+"text": "llamada",
+"start": 7.129,
+"end": 7.421
+},
+{
+"text": "kohl.",
+"start": 7.431,
+"end": 7.796
+},
+{
+"text": "El",
+"start": 8.03,
+"end": 8.134
+},
+{
+"text": "plomo",
+"start": 8.144,
+"end": 8.394
+},
+{
+"text": "es",
+"start": 8.405,
+"end": 8.498
+},
+{
+"text": "tóxico,",
+"start": 8.509,
+"end": 8.967
+},
+{
+"text": "sí.",
+"start": 9.165,
+"end": 9.457
+},
+{
+"text": "Pero",
+"start": 9.71,
+"end": 9.829
+},
+{
+"text": "en",
+"start": 9.839,
+"end": 9.902
+},
+{
+"text": "dos",
+"start": 9.912,
+"end": 10.037
+},
+{
+"text": "mil",
+"start": 10.048,
+"end": 10.173
+},
+{
+"text": "diez,",
+"start": 10.183,
+"end": 10.433
+},
+{
+"text": "en",
+"start": 10.631,
+"end": 10.704
+},
+{
+"text": "un",
+"start": 10.714,
+"end": 10.787
+},
+{
+"text": "laboratorio,",
+"start": 10.798,
+"end": 11.318
+},
+{
+"text": "llegó",
+"start": 11.579,
+"end": 11.777
+},
+{
+"text": "la",
+"start": 11.787,
+"end": 11.87
+},
+{
+"text": "sorpresa.",
+"start": 11.881,
+"end": 12.485
+},
+{
+"text": "Unos",
+"start": 12.7,
+"end": 12.892
+},
+{
+"text": "científicos",
+"start": 12.902,
+"end": 13.423
+},
+{
+"text": "franceses",
+"start": 13.433,
+"end": 13.902
+},
+{
+"text": "vieron",
+"start": 13.913,
+"end": 14.194
+},
+{
+"text": "que,",
+"start": 14.204,
+"end": 14.392
+},
+{
+"text": "en",
+"start": 14.59,
+"end": 14.673
+},
+{
+"text": "dosis",
+"start": 14.683,
+"end": 14.933
+},
+{
+"text": "pequeñas,",
+"start": 14.944,
+"end": 15.381
+},
+{
+"text": "ayudaba",
+"start": 15.61,
+"end": 15.923
+},
+{
+"text": "al",
+"start": 15.933,
+"end": 16.027
+},
+{
+"text": "ojo",
+"start": 16.038,
+"end": 16.215
+},
+{
+"text": "a",
+"start": 16.225,
+"end": 16.246
+},
+{
+"text": "defenderse.",
+"start": 16.256,
+"end": 16.86
+},
+{
+"text": "Y",
+"start": 17.12,
+"end": 17.161
+},
+{
+"text": "en",
+"start": 17.172,
+"end": 17.245
+},
+{
+"text": "el",
+"start": 17.255,
+"end": 17.328
+},
+{
+"text": "Nilo,",
+"start": 17.338,
+"end": 17.63
+},
+{
+"text": "con",
+"start": 17.818,
+"end": 17.974
+},
+{
+"text": "tanta",
+"start": 17.984,
+"end": 18.213
+},
+{
+"text": "arena",
+"start": 18.224,
+"end": 18.443
+},
+{
+"text": "y",
+"start": 18.453,
+"end": 18.495
+},
+{
+"text": "moscas,",
+"start": 18.505,
+"end": 18.932
+},
+{
+"text": "eso",
+"start": 19.109,
+"end": 19.265
+},
+{
+"text": "te",
+"start": 19.276,
+"end": 19.37
+},
+{
+"text": "salvaba",
+"start": 19.38,
+"end": 19.693
+},
+{
+"text": "de",
+"start": 19.703,
+"end": 19.765
+},
+{
+"text": "infecciones.",
+"start": 19.776,
+"end": 20.495
+},
+{
+"text": "¿Lo",
+"start": 20.72,
+"end": 20.813
+},
+{
+"text": "siguiente?",
+"start": 20.824,
+"end": 21.345
+},
+{
+"text": "Cabeza",
+"start": 21.75,
+"end": 22.015
+},
+{
+"text": "rapada",
+"start": 22.025,
+"end": 22.358
+},
+{
+"text": "al",
+"start": 22.369,
+"end": 22.494
+},
+{
+"text": "cero.",
+"start": 22.504,
+"end": 22.869
+},
+{
+"text": "Sin",
+"start": 23.11,
+"end": 23.308
+},
+{
+"text": "pelo,",
+"start": 23.318,
+"end": 23.579
+},
+{
+"text": "los",
+"start": 23.829,
+"end": 23.964
+},
+{
+"text": "piojos",
+"start": 23.975,
+"end": 24.297
+},
+{
+"text": "no",
+"start": 24.308,
+"end": 24.402
+},
+{
+"text": "tenían",
+"start": 24.412,
+"end": 24.714
+},
+{
+"text": "dónde",
+"start": 24.725,
+"end": 24.902
+},
+{
+"text": "esconderse.",
+"start": 24.912,
+"end": 25.558
+},
+{
+"text": "Problema",
+"start": 25.8,
+"end": 26.096
+},
+{
+"text": "resuelto.",
+"start": 26.106,
+"end": 26.7
+},
+{
+"text": "Y",
+"start": 26.93,
+"end": 26.971
+},
+{
+"text": "para",
+"start": 26.982,
+"end": 27.169
+},
+{
+"text": "salir",
+"start": 27.18,
+"end": 27.43
+},
+{
+"text": "guapo,",
+"start": 27.44,
+"end": 27.794
+},
+{
+"text": "peluca",
+"start": 28.023,
+"end": 28.305
+},
+{
+"text": "encima.",
+"start": 28.315,
+"end": 28.815
+},
+{
+"text": "Cuanto",
+"start": 29.05,
+"end": 29.253
+},
+{
+"text": "más",
+"start": 29.263,
+"end": 29.43
+},
+{
+"text": "grande,",
+"start": 29.44,
+"end": 29.742
+},
+{
+"text": "más",
+"start": 29.961,
+"end": 30.117
+},
+{
+"text": "importante",
+"start": 30.128,
+"end": 30.596
+},
+{
+"text": "eras.",
+"start": 30.607,
+"end": 31.034
+},
+{
+"text": "Calvo,",
+"start": 31.25,
+"end": 31.557
+},
+{
+"text": "con",
+"start": 31.723,
+"end": 31.89
+},
+{
+"text": "peluca",
+"start": 31.9,
+"end": 32.202
+},
+{
+"text": "y",
+"start": 32.213,
+"end": 32.275
+},
+{
+"text": "plomo",
+"start": 32.286,
+"end": 32.494
+},
+{
+"text": "en",
+"start": 32.505,
+"end": 32.557
+},
+{
+"text": "los",
+"start": 32.567,
+"end": 32.702
+},
+{
+"text": "ojos.",
+"start": 32.713,
+"end": 33.161
+},
+{
+"text": "Así",
+"start": 33.4,
+"end": 33.556
+},
+{
+"text": "de",
+"start": 33.566,
+"end": 33.65
+},
+{
+"text": "guapo",
+"start": 33.66,
+"end": 33.941
+},
+{
+"text": "irías",
+"start": 33.952,
+"end": 34.191
+},
+{
+"text": "si",
+"start": 34.202,
+"end": 34.285
+},
+{
+"text": "vivieras",
+"start": 34.295,
+"end": 34.66
+},
+{
+"text": "en",
+"start": 34.67,
+"end": 34.743
+},
+{
+"text": "el",
+"start": 34.754,
+"end": 34.827
+},
+{
+"text": "antiguo",
+"start": 34.837,
+"end": 35.16
+},
+{
+"text": "Egipto.",
+"start": 35.17,
+"end": 35.67
+}
+]

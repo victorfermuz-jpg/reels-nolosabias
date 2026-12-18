@@ -1,0 +1,14 @@
+{
+ "titulo": "¿Y si vivieras en el antiguo Egipto?",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si vivieras en el antiguo Egipto? Te pintarías los ojos con plomo.", "clave": ["Egipto", "plomo"], "cortes": {"pintarías": "split"}},
+  {"id": "all", "texto": "Hombres y mujeres, ricos y pobres. Todos con esta raya negra llamada kohl.", "clave": ["Hombres", "mujeres", "kohl"], "cortes": {"Todos": "split"}},
+  {"id": "toxic", "texto": "El plomo es tóxico, sí. Pero en dos mil diez, en un laboratorio, llegó la sorpresa.", "clave": ["tóxico", "sorpresa"], "cortes": {"laboratorio,": "split"}},
+  {"id": "study", "texto": "Unos científicos franceses vieron que, en dosis pequeñas, ayudaba al ojo a defenderse.", "clave": ["pequeñas", "defenderse"], "cortes": {"ayudaba": "split"}},
+  {"id": "nile", "texto": "Y en el Nilo, con tanta arena y moscas, eso te salvaba de infecciones.", "clave": ["Nilo", "infecciones"], "cortes": {"eso": "split"}},
+  {"id": "bald", "texto": "¿Lo siguiente? Cabeza rapada al cero.", "clave": ["rapada", "cero"], "cortes": {"Cabeza": "split"}},
+  {"id": "lice", "texto": "Sin pelo, los piojos no tenían dónde esconderse. Problema resuelto.", "clave": ["piojos", "resuelto"], "cortes": {"Problema": "split"}},
+  {"id": "wig", "texto": "Y para salir guapo, peluca encima. Cuanto más grande, más importante eras.", "clave": ["peluca", "importante"], "cortes": {"Cuanto": "split"}},
+  {"id": "loop", "texto": "Calvo, con peluca y plomo en los ojos. Así de guapo irías si vivieras en el antiguo Egipto.", "clave": ["Calvo", "peluca", "Egipto"], "cortes": {"Así": "split"}}
+ ]
+}

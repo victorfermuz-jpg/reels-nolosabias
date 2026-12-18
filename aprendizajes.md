@@ -93,6 +93,7 @@ Actualizado 18-dic-2026, 21:05. Cifras de las 18:36: a las 21:05 Windsor solo di
 - (19-dic) No voltees un personaje con `transform:scaleX(-1)`: el dorsal sale al revés («01»). Cambia los brazos en vez de voltearlo.
 - (19-dic) Si el corte de plano cae en la última palabra («prórroga»), el marcador del 2.º plano dura <1 s: corta en la cifra («tres») y deja el rótulo final para un 2.º momento (`cortes` con "b").
 - (19-dic) Varias ejecuciones tocan `motor/futbol.py` y `cola/hashtags-*.json` a la vez: no hagas `git stash` + `pull`; haz commit y `git pull --rebase`, y antes de push busca `^<<<<<<<` en lo cambiado (se coló un conflicto y hubo que arreglarlo).
+- (19-dic, Egipto) En escenas con rótulo `-t` fuera del grupo `-B` (z 20), ocúltalo en el corte (`tl.set("#{sid}-t",{opacity:0},t)`): si no, tapa el rótulo del 2.º plano («HOMBRES Y MUJERES» encima de «KOHL»).
 
 ## Datos (actualizado 18-dic-2026, 21:10; Windsor date_from=date_to=hoy, sin caché)
 
