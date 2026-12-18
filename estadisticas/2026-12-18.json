@@ -12,8 +12,8 @@
    "guardados": 0,
    "compartidos": 0,
    "avg_watch_s": 21.5,
-   "retencion_media_pct": 33.6,
-   "skip_rate": 0.372
+   "skip_rate": 0.372,
+   "retencion_media_pct": 33.6
   },
   {
    "media_id": "17975863050192813",
@@ -27,8 +27,8 @@
    "guardados": 0,
    "compartidos": 0,
    "avg_watch_s": 14.3,
-   "retencion_media_pct": 41.3,
-   "skip_rate": 0.305
+   "skip_rate": 0.305,
+   "retencion_media_pct": 41.3
   },
   {
    "media_id": "18146055757615583",
@@ -42,8 +42,8 @@
    "guardados": 0,
    "compartidos": 1,
    "avg_watch_s": 19.7,
-   "retencion_media_pct": 58.6,
-   "skip_rate": 0.341
+   "skip_rate": 0.341,
+   "retencion_media_pct": 58.6
   },
   {
    "media_id": "18171819883493029",
@@ -57,8 +57,8 @@
    "guardados": 0,
    "compartidos": 0,
    "avg_watch_s": 16.3,
-   "retencion_media_pct": 48.4,
-   "skip_rate": 0.331
+   "skip_rate": 0.331,
+   "retencion_media_pct": 48.4
   },
   {
    "media_id": "18107942477398549",
@@ -72,8 +72,8 @@
    "guardados": 0,
    "compartidos": 0,
    "avg_watch_s": 0.0,
-   "retencion_media_pct": null,
-   "skip_rate": null
+   "skip_rate": null,
+   "retencion_media_pct": 0.0
   }
  ],
  "youtube": [],
@@ -162,5 +162,6 @@
   }
  ],
  "fecha_analisis": "2026-12-18T16:08+01:00",
- "notas": "YouTube (218713) sin filas en 14 días. 16:08: force_refresh ya no está en el plan (devuelve caché de 4 h); last_14dT sin force también daba caché vieja; date_from/date_to 17-18 dic SÍ dio datos frescos."
+ "notas": "YouTube (218713) sin filas en 14 días. 16:08: force_refresh ya no está en el plan (devuelve caché de 4 h); last_14dT sin force también daba caché vieja; date_from/date_to 17-18 dic SÍ dio datos frescos.",
+ "actualizado": "2026-12-18T16:10+01:00"
 }

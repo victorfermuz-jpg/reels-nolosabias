@@ -66,53 +66,52 @@ tiene 291). El «arranque lento» de las 12:37 era caché de Windsor, no la cuen
 - (18-dic) `confetti()` con `opacity:1` en el «from» se pinta desde el primer fotograma de la escena: añade `immediateRender:false` al fromTo.
 - (18-dic) El reloj de `F.scoreboard` a w 560 no se lee: marcador con reloj siempre a w 860.
 
-## Datos (actualizado 18-dic-2026, 16:08)
+## Datos (actualizado 18-dic-2026, 16:10)
 
 ### Ranking Instagram (@nolosabias240)
 | # | reel | dur. | views | alcance | ver medio | retención | skip 3 s | likes/coment./guard./compart. |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ¿Y si nacieras noble en el Japón antiguo? (18-dic, 12:05) | 33,6 s | **527** | 398 | 19,7 s | **59 %** | 34,1 % | 8 / 0 / 0 / **1** (4 h) |
-| 2 | La miel que no caduca (17-dic, 15:42) | 63,8 s | 319 | 239 | 21,5 s | 34 % | 37,2 % | 5 / 0 / 0 / 0 (25 h) |
-| 3 | ¿Y si te quedas encerrado en el ascensor? (18-dic, 11:05) | 34,5 s | 183 | 152 | 14,3 s | 41 % | **30,5 %** | 2 / 0 / 0 / 0 (5 h) |
-| 4 | ¿Y si te pasas dos meses sin salir de la cama? (18-dic, 13:05) | 33,6 s | 170 | 138 | 16,3 s | 48 % | 33,1 % | 3 / 0 / 0 / 0 (3 h) |
-| 5 | ¿Qué pasa si nace un bebé en pleno vuelo? (18-dic, 16:04) | 34,1 s | 0 | 0 | – | – | – | recién publicado (con 2 h de retraso) |
+| 1 | ¿Y si nacieras noble en el Japón antiguo? (18-dic, 12:05) | 33,6 s | **527** | **398** | **19,7 s** | **59 %** | 34,1 % | 8 / 0 / 0 / **1** (4 h) |
+| 2 | La miel que no caduca (17-dic, 15:42) | 63,8 s | 319 | 239 | 21,5 s | 34 % | 37,2 % | 5 / 0 / 0 / 0 (24 h) |
+| 3 | ¿Y si te quedas encerrado en el ascensor? (18-dic, 11:05) | 34,5 s | 183 | 152 | 14,3 s | 41 % | 30,5 % | 2 / 0 / 0 / 0 (5 h) |
+| 4 | ¿Y si te pasas 2 meses en cama? (18-dic, 13:05) | 33,6 s | 170 | 138 | 16,3 s | 48 % | 33,1 % | 3 / 0 / 0 / 0 (3 h) |
+| 5 | ¿Qué pasa si nace un bebé en pleno vuelo? (18-dic, 16:04) | 34,1 s | 0 | – | – | – | – | recién publicado |
 
-- **Japón es el mejor con diferencia**: en 4 h tiene 1,7× las views de la miel en 25 h, 59 % de retención y el 1.er compartido.
-  Lo que tiene distinto: tema histórico-exótico y visual (caras sin cejas, dientes negros), cada 3 s una rareza nueva
-  y una «receta» concreta (hierro + vinagre). Más temas así: costumbres raras de otras épocas/países.
-- Ojo: el skip de Japón a las 13:10 (17,4 %) era con 48 personas; con 398 ha subido a 34 %. **Las cifras de la 1.ª hora
-  engañan**: compara reels a partir de ~3 h y 100+ personas.
-- Los 4 cortos (33-35 s) retienen 41-59 % frente al 34 % de la miel (64 s). Confirmado: 30-40 s.
-- El skip está atascado en 30-37 % en todos: ningún gancho baja de ahí con público amplio. Es lo siguiente a atacar.
-- Cama (48 %) mejora al ascensor (41 %): «¿Y si te pasas...?» en 2.ª persona retiene mejor que contar la historia de otro.
+**Japón es el mejor reel de la cuenta**: en 4 h supera a la miel en 24 h, y retiene el 59 % (la gente ve 20 de 34 s).
+Es el único con un compartido. Lo que tiene distinto: tema de «cómo era vivir en otra época», muy visual (cara sin
+cejas, dientes negros) y un dato raro nuevo cada 3 s.
+El skip de Japón ha subido de 17 % (con 48 personas) a 34 % (con 398): con poco alcance el skip no es fiable;
+juzga el gancho a partir de ~150 de alcance. Con alcance real, todos los «¿Y si...?» están en 30-34 % (miel 37 %).
+Windsor: `force_refresh` ya NO funciona (plan sin refresco: devuelve caché de ~4 h). Pedir con `date_from`/`date_to`
+explícitos (17-dic → hoy) sí trae datos frescos (`cache_age` vacío) e incluye el reel recién publicado.
 
 ### YouTube (canal "En este pueblo")
-Sin datos a 18-dic 16:08 (0 filas en 14 días; caché de Windsor de ~5 h). La analítica de YouTube tarda 24-72 h.
+Sin datos a 18-dic 16:10 (0 filas en 14 días; la analítica de YouTube tarda 24-72 h). Revisar la curva en cuanto aparezca.
 
 ### Dónde se va la gente
-- Miel: ver medio 21 s = justo al empezar la explicación (gancho de ~5 s).
-- Ascensor (14 s): «Pulsa la alarma. Grita. Nadie viene.» Tres frases de relleno sin dato nuevo.
-- Cama (16 s): «Ni un segundo de pie. **¿Y tu cuerpo?**» La pregunta-anuncio vuelve a coincidir con la fuga; el dato
-  fuerte (25 % del gemelo) llega a los 19 s, tarde.
-- Japón (20 s): justo después de la receta, en «Ese líquido negro te lo pintabas en los dientes»: repite lo ya dicho.
-- Patrón en los 4: **la gente se va en la frase que anuncia o repite en vez de dar un dato nuevo**.
+- Miel (ver medio 21,5 s): justo al empezar la explicación; gancho de ~5 s hasta lo sorprendente.
+- Ascensor (14,3 s): a los 13-15 s «Pulsa la alarma. Grita. Nadie viene.»: acción de relleno sin dato nuevo.
+- Dos meses en cama (16,3 s): a los 14-17 s «Comes tumbado. Te duchas tumbado. Ni un segundo de pie. ¿Y tu cuerpo?»:
+  tres frases que repiten la misma idea y luego una pregunta que anuncia en vez de dar el dato.
+- Japón (19,7 s): a los 17-22 s «La receta: limaduras de hierro en remojo con vinagre...»: el «cómo se hacía» (proceso)
+  aburre más que el «qué» (rareza). Aun así es el que más aguanta.
 
 ## Reglas que salen de los datos
-1. (17-18 dic, skip 30-37 % en todos) **Dato sorprendente en la 1.ª frase (<2 s)** y algo raro en pantalla antes de 3 s.
-   Para bajar del 30 %: prueba a empezar con la imagen más rara del vídeo (p. ej. la cara sin cejas) desde el frame 0.
-2. (18-dic, 41-59 % con 34 s vs 34 % con 64 s) **Duración 30-40 s**. Mantener ~34 s.
-3. (18-dic, fugas a 14, 16 y 20 s) **Nada de preguntas-anuncio** («¿Y tu cuerpo?», «falta lo mejor», «¿cómo es
-   posible?») ni repetir lo dicho: el 2.º dato fuerte directo entre los 12 y 16 s. Cada 3 s algo nuevo.
-4. (18-dic, Japón 527 views y 1 compartido) **Priorizar temas de costumbres raras de otras épocas o países**, muy
-   visuales, con una «receta» o regla concreta. Siguen los «¿Y si tú...?» en 2.ª persona (cama 48 % > ascensor 41 %).
-5. (18-dic, Japón 1,3 views/persona) Final que enlaza con el inicio para que lo vuelvan a ver. Mantener siempre.
-6. (17-18 dic, 0 comentarios en 5 reels) La pregunta A/B del caption no basta: pregunta **dentro del vídeo** (voz +
-   rótulo en los 2 últimos segundos) en los guiones de mañana.
+1. (17-18 dic, skip 37 % miel vs 30-34 % «¿Y si...?») **El dato sorprendente en la primera frase, <2 s**, y algo raro
+   o visual antes de los 3 s. «¿Y si tú...?» en 2.ª persona; tras el gancho, nada de presentar al protagonista.
+2. (18-dic, retención 41-59 % con 34 s vs 34 % con 64 s) **Duración 30-40 s**. Mantener ~34 s.
+3. (18-dic, las 4 caídas a los 14-22 s) **Entre los 12 y 22 s, una rareza nueva cada 3 s**. Prohibido: acciones de
+   relleno («pulsa, grita»), repetir la misma idea en 3 frases («comes tumbado, te duchas tumbado...»), anuncios
+   («¿y tu cuerpo?», «falta lo mejor») y recetas/procesos paso a paso. Di el resultado raro, no cómo se llega.
+4. (18-dic, Japón 527 views y 59 %) **Temas de «vida en otra época/cultura» con algo que se ve** (cejas, dientes)
+   rinden el triple que las anécdotas de una persona (ascensor 183). Para los temas de mañana, priorízalos.
+5. (18-dic, Japón 1,3 views/persona) **Final que enlaza con el inicio**: mantener siempre.
+6. (17-18 dic, 0 comentarios en 4 reels con A/B en el caption) Haz la pregunta **dentro del vídeo** (voz + rótulo
+   en los 2 últimos segundos) en los guiones de mañana.
 7. Mantener: palabra clave en amarillo, plano nuevo cada 1,5-2 s, voz 1.2.
 
 ## Qué mirar en el próximo análisis
-- Bebé en pleno vuelo: gancho «Dicen que vuela gratis» (mito a desmontar) frente a los «¿Y si...?».
-- ¿Japón sigue creciendo (lo está empujando el algoritmo) o se frena? Compartidos y guardados.
-- Skip <30 % en algún reel con 100+ personas: qué gancho lo consigue.
-- Windsor: usar date_from/date_to (17-dic → hoy); force_refresh ya no está en el plan y last_14dT daba caché de 4 h.
-- Primer dato de retención de YouTube (cruzar la caída con archivo/).
+- Bebé en pleno vuelo (gancho «¿Qué pasa si...?», no 2.ª persona) frente a los «¿Y si tú...?».
+- ¿Algún otro reel pasa de 300 views en 4 h como Japón? Si los de hoy se quedan en ~180, el tema pesa más que el gancho.
+- Primer comentario o guardado.
+- Primer dato de retención de YouTube y frase en el segundo de la caída más fuerte (cruzar con archivo/).
