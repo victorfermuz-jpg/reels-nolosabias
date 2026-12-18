@@ -13,77 +13,70 @@
    "s02",
    "real",
    2.97,
-   3.75,
+   3.11,
    {
-    "split": 0.678
+    "split": 0.608
    }
   ],
   [
    "s03",
    "rule",
-   6.72,
-   3.25,
+   6.08,
+   5.14,
    {
-    "split": 0.755
+    "split": 0.414
    }
   ],
   [
    "s04",
-   "need",
-   9.97,
-   4.75,
+   "score",
+   11.22,
+   4.33,
    {
-    "b": 0.436,
-    "split": 0.624
+    "split": 0.335
    }
   ],
   [
    "s05",
    "own",
-   14.72,
-   3.81,
+   15.55,
+   4.21,
    {
-    "split": 0.501
+    "split": 0.464,
+    "b": 0.812
    }
   ],
   [
    "s06",
-   "tie",
-   18.53,
-   2.82,
+   "crazy",
+   19.76,
+   4.22,
    {
-    "split": 0.294
+    "split": 0.654
    }
   ],
   [
    "s07",
-   "crazy",
-   21.35,
-   3.12,
+   "finish",
+   23.98,
+   3.23,
    {
-    "split": 0.519
+    "split": 0.669
    }
   ],
   [
    "s08",
-   "defend",
-   24.47,
-   1.75,
-   {}
-  ],
-  [
-   "s09",
-   "win",
-   26.22,
-   4.26,
+   "coach",
+   27.21,
+   2.53,
    {
-    "split": 0.596
+    "split": 0.414
    }
   ],
   [
-   "s10",
+   "s09",
    "loop",
-   30.48,
+   29.74,
    3.68,
    {}
   ]
@@ -95,7 +88,6 @@
    0.638,
    [
     "clasificarte",
-    "gol",
     "propia"
    ]
   ],
@@ -105,7 +97,6 @@
    1.211,
    [
     "clasificarte",
-    "gol",
     "propia"
    ]
   ],
@@ -115,7 +106,6 @@
    1.659,
    [
     "clasificarte",
-    "gol",
     "propia"
    ]
   ],
@@ -125,7 +115,6 @@
    2.19,
    [
     "clasificarte",
-    "gol",
     "propia"
    ]
   ],
@@ -135,23 +124,13 @@
    3.09,
    [
     "clasificarte",
-    "gol",
     "propia"
    ]
   ],
   [
-   "Le pasó a",
+   "Pasó en mil",
    3.09,
-   3.45,
-   [
-    "Barbados",
-    "Granada"
-   ]
-  ],
-  [
-   "Barbados en mil",
-   3.45,
-   4.137,
+   3.516,
    [
     "Barbados",
     "Granada"
@@ -159,8 +138,8 @@
   ],
   [
    "novecientos",
-   4.137,
-   4.606,
+   3.516,
+   3.985,
    [
     "Barbados",
     "Granada"
@@ -168,398 +147,405 @@
   ],
   [
    "noventa y",
-   4.606,
-   4.95,
+   3.985,
+   4.329,
    [
     "Barbados",
     "Granada"
    ]
   ],
   [
-   "cuatro,",
-   4.95,
-   5.512,
+   "cuatro:",
+   4.329,
+   4.86,
    [
     "Barbados",
     "Granada"
    ]
   ],
   [
-   "contra la isla",
-   5.512,
-   6.054,
+   "Barbados contra",
+   4.86,
+   5.495,
    [
     "Barbados",
     "Granada"
    ]
   ],
   [
-   "de Granada.",
-   6.054,
+   "Granada.",
+   5.495,
+   6.2,
+   [
+    "Barbados",
+    "Granada"
+   ]
+  ],
+  [
+   "Barbados tenía",
+   6.2,
    6.84,
    [
-    "Barbados",
-    "Granada"
-   ]
-  ],
-  [
-   "Había una norma",
-   6.84,
-   7.485,
-   [
+    "dos",
     "oro",
     "doble"
    ]
   ],
   [
-   "rara:",
-   7.485,
-   7.944,
+   "que ganar por",
+   6.84,
+   7.36,
    [
+    "dos",
     "oro",
     "doble"
    ]
   ],
   [
-   "en la prórroga,",
-   7.944,
-   8.673,
+   "dos goles.",
+   7.36,
+   8.21,
    [
+    "dos",
+    "oro",
+    "doble"
+   ]
+  ],
+  [
+   "Y había una",
+   8.21,
+   8.637,
+   [
+    "dos",
+    "oro",
+    "doble"
+   ]
+  ],
+  [
+   "regla rara:",
+   8.637,
+   9.366,
+   [
+    "dos",
     "oro",
     "doble"
    ]
   ],
   [
    "el gol de",
-   8.673,
-   9.027,
+   9.366,
+   9.73,
    [
+    "dos",
     "oro",
     "doble"
    ]
   ],
   [
-   "oro valía doble.",
-   9.027,
-   10.09,
+   "oro en la",
+   9.73,
+   10.053,
    [
+    "dos",
     "oro",
     "doble"
    ]
   ],
   [
-   "Barbados",
-   10.09,
-   10.496,
+   "prórroga valía",
+   10.053,
+   10.699,
    [
     "dos",
-    "uno"
+    "oro",
+    "doble"
    ]
   ],
   [
-   "necesitaba ganar",
-   10.496,
-   11.267,
+   "doble.",
+   10.699,
+   11.34,
    [
     "dos",
-    "uno"
+    "oro",
+    "doble"
    ]
   ],
   [
-   "por dos.",
-   11.267,
-   12.04,
+   "Ganaban dos a",
+   11.34,
+   11.927,
    [
     "dos",
-    "uno"
+    "uno",
+    "ochenta"
    ]
   ],
   [
-   "Iba dos a",
-   12.04,
-   12.466,
+   "cero...",
+   11.927,
+   12.67,
    [
     "dos",
-    "uno"
-   ]
-  ],
-  [
-   "cero,",
-   12.466,
-   12.935,
-   [
-    "dos",
-    "uno"
+    "uno",
+    "ochenta"
    ]
   ],
   [
    "pero Granada",
-   12.935,
-   13.393,
+   12.67,
+   13.101,
    [
     "dos",
-    "uno"
+    "uno",
+    "ochenta"
    ]
   ],
   [
    "marcó:",
-   13.393,
-   14.008,
+   13.101,
+   13.747,
    [
     "dos",
-    "uno"
+    "uno",
+    "ochenta"
    ]
   ],
   [
-   "dos a uno.",
-   14.008,
-   14.84,
+   "dos a uno,",
+   13.747,
+   14.445,
    [
     "dos",
-    "uno"
+    "uno",
+    "ochenta"
    ]
   ],
   [
-   "Minuto ochenta y",
-   14.84,
-   15.527,
+   "minuto ochenta y",
+   14.445,
+   15.06,
    [
-    "ochenta",
-    "siete",
+    "dos",
+    "uno",
+    "ochenta"
+   ]
+  ],
+  [
+   "tres.",
+   15.06,
+   15.67,
+   [
+    "dos",
+    "uno",
+    "ochenta"
+   ]
+  ],
+  [
+   "Entonces",
+   15.67,
+   16.076,
+   [
     "propia",
-    "propósito"
+    "Dos"
    ]
   ],
   [
-   "siete.",
-   15.527,
-   16.17,
+   "Barbados tuvo",
+   16.076,
+   16.68,
    [
-    "ochenta",
-    "siete",
     "propia",
-    "propósito"
+    "Dos"
    ]
   ],
   [
-   "Barbados se mete",
-   16.17,
-   16.847,
+   "una idea loca:",
+   16.68,
+   17.503,
    [
-    "ochenta",
-    "siete",
     "propia",
-    "propósito"
+    "Dos"
    ]
   ],
   [
-   "un gol en",
-   16.847,
-   17.201,
+   "chutar a su",
+   17.503,
+   17.94,
    [
-    "ochenta",
-    "siete",
     "propia",
-    "propósito"
+    "Dos"
    ]
   ],
   [
-   "propia,",
-   17.201,
-   17.69,
+   "propia portería.",
+   17.94,
+   18.97,
    [
-    "ochenta",
-    "siete",
     "propia",
-    "propósito"
+    "Dos"
    ]
   ],
   [
-   "a propósito.",
-   17.69,
-   18.65,
+   "¡Dos a dos!",
+   18.97,
+   19.88,
    [
-    "ochenta",
-    "siete",
     "propia",
-    "propósito"
+    "Dos"
    ]
   ],
   [
-   "Dos a dos:",
-   18.65,
-   19.358,
+   "Ahora a Granada",
+   19.88,
+   20.488,
    [
-    "prórroga",
-    "dos"
-   ]
-  ],
-  [
-   "prórroga,",
-   19.358,
-   20.004,
-   [
-    "prórroga",
-    "dos"
-   ]
-  ],
-  [
-   "y un gol",
-   20.004,
-   20.316,
-   [
-    "prórroga",
-    "dos"
-   ]
-  ],
-  [
-   "valdría por dos.",
-   20.316,
-   21.47,
-   [
-    "prórroga",
-    "dos"
-   ]
-  ],
-  [
-   "Entonces Granada",
-   21.47,
-   22.24,
-   [
-    "cualquiera",
-    "porterías"
-   ]
-  ],
-  [
-   "intentó marcar",
-   22.24,
-   22.886,
-   [
-    "cualquiera",
-    "porterías"
-   ]
-  ],
-  [
-   "en cualquiera de",
-   22.886,
-   23.375,
-   [
-    "cualquiera",
-    "porterías"
-   ]
-  ],
-  [
-   "las dos",
-   23.375,
-   23.657,
-   [
-    "cualquiera",
-    "porterías"
-   ]
-  ],
-  [
-   "porterías.",
-   23.657,
-   24.59,
-   [
-    "cualquiera",
-    "porterías"
-   ]
-  ],
-  [
-   "Y Barbados",
-   24.59,
-   25.048,
-   [
+    "cualquier",
     "las",
-    "dos",
-    "vez"
+    "dos"
    ]
   ],
   [
-   "defendió las dos",
-   25.048,
-   25.735,
+   "le valía marcar",
+   20.488,
+   21.165,
    [
+    "cualquier",
     "las",
-    "dos",
-    "vez"
+    "dos"
    ]
   ],
   [
-   "a la vez.",
-   25.735,
-   26.34,
+   "en cualquier",
+   21.165,
+   21.582,
    [
+    "cualquier",
     "las",
-    "dos",
-    "vez"
+    "dos"
+   ]
+  ],
+  [
+   "portería...",
+   21.582,
+   22.52,
+   [
+    "cualquier",
+    "las",
+    "dos"
+   ]
+  ],
+  [
+   "y Barbados",
+   22.52,
+   22.968,
+   [
+    "cualquier",
+    "las",
+    "dos"
+   ]
+  ],
+  [
+   "defendía las",
+   22.968,
+   23.499,
+   [
+    "cualquier",
+    "las",
+    "dos"
+   ]
+  ],
+  [
+   "dos.",
+   23.499,
+   24.1,
+   [
+    "cualquier",
+    "las",
+    "dos"
    ]
   ],
   [
    "En la prórroga,",
-   26.34,
-   27.131,
+   24.1,
+   24.902,
    [
     "oro",
-    "Cuatro",
-    "Clasificados"
+    "cuatro"
    ]
   ],
   [
-   "Barbados marcó",
-   27.131,
-   27.84,
+   "Barbados metió",
+   24.902,
+   25.537,
    [
     "oro",
-    "Cuatro",
-    "Clasificados"
+    "cuatro"
    ]
   ],
   [
    "el gol de",
-   27.84,
-   28.183,
+   25.537,
+   25.881,
    [
     "oro",
-    "Cuatro",
-    "Clasificados"
+    "cuatro"
    ]
   ],
   [
-   "oro.",
-   28.183,
-   28.76,
+   "oro y ganó",
+   25.881,
+   26.37,
    [
     "oro",
-    "Cuatro",
-    "Clasificados"
+    "cuatro"
    ]
   ],
   [
-   "Cuatro a dos.",
-   28.76,
-   29.68,
+   "cuatro a dos.",
+   26.37,
+   27.33,
    [
     "oro",
-    "Cuatro",
-    "Clasificados"
+    "cuatro"
    ]
   ],
   [
-   "¡Clasificados!",
-   29.68,
-   30.6,
+   "El entrenador de",
+   27.33,
+   27.903,
    [
-    "oro",
-    "Cuatro",
-    "Clasificados"
+    "estafado"
+   ]
+  ],
+  [
+   "Granada dijo que",
+   27.903,
+   28.632,
+   [
+    "estafado"
+   ]
+  ],
+  [
+   "se sentía",
+   28.632,
+   29.059,
+   [
+    "estafado"
+   ]
+  ],
+  [
+   "estafado.",
+   29.059,
+   29.86,
+   [
+    "estafado"
    ]
   ],
   [
    "¿Tú te habrías",
-   30.6,
-   31.021,
+   29.86,
+   30.281,
    [
     "propia",
     "Sí",
@@ -568,8 +554,8 @@
   ],
   [
    "metido el gol",
-   31.021,
-   31.542,
+   30.281,
+   30.802,
    [
     "propia",
     "Sí",
@@ -578,8 +564,8 @@
   ],
   [
    "en propia?",
-   31.542,
-   32.42,
+   30.802,
+   31.68,
    [
     "propia",
     "Sí",
@@ -588,8 +574,8 @@
   ],
   [
    "Sí o no.",
-   32.42,
-   33.036,
+   31.68,
+   32.296,
    [
     "propia",
     "Sí",
@@ -597,9 +583,9 @@
    ]
   ]
  ],
- "total": 34.16,
+ "total": 33.42,
  "voice": "assets/voice.wav",
  "music": "assets/music.wav",
  "music_vol": 0.12,
- "voice_dur": 33.18
+ "voice_dur": 32.44
 }
