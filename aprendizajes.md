@@ -7,8 +7,10 @@
 
 ## Fútbol (@minuto90.datos)
 
-Sin datos todavía: los primeros 10 reels salen el 18-dic (11:30-20:30). Mientras no haya cifras, aplica las
-reglas de Datos de abajo (dato fuerte en <2 s, 30-40 s, sin anunciar la explicación, pregunta fácil A/B).
+Actualizado 18-dic-2026, 11:35. Primer reel publicado (fut-21 «partido de una semana», 34,7 s, 11:33):
+a los 2 min Windsor da 0 vistas, 0 alcance; aún no hay cifras útiles (Instagram tarda horas en contarlas).
+Mientras no haya datos, aplica las reglas de Datos de abajo (dato fuerte en <2 s, 30-40 s, sin anunciar la
+explicación, pregunta fácil A/B). En el próximo análisis mira skip rate y tiempo medio de fut-21 y fut-22.
 
 ### Fallos de montaje corregidos (no repetir)
 - (18-dic, partido de una semana) Los carteles fijos de arriba (z 20) tapaban el rótulo del 2.º plano: al cortar de plano, quita o funde los carteles del 1.º.
