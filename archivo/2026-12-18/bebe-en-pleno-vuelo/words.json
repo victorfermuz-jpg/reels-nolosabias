@@ -1,0 +1,592 @@
+[
+{
+"text": "¿Qué",
+"start": 0.3,
+"end": 0.377
+},
+{
+"text": "pasa",
+"start": 0.387,
+"end": 0.596
+},
+{
+"text": "si",
+"start": 0.606,
+"end": 0.71
+},
+{
+"text": "nace",
+"start": 0.721,
+"end": 0.94
+},
+{
+"text": "un",
+"start": 0.95,
+"end": 1.023
+},
+{
+"text": "bebé",
+"start": 1.033,
+"end": 1.21
+},
+{
+"text": "en",
+"start": 1.221,
+"end": 1.325
+},
+{
+"text": "pleno",
+"start": 1.335,
+"end": 1.544
+},
+{
+"text": "vuelo?",
+"start": 1.554,
+"end": 1.95
+},
+{
+"text": "Dicen",
+"start": 2.32,
+"end": 2.605
+},
+{
+"text": "que",
+"start": 2.615,
+"end": 2.699
+},
+{
+"text": "vuela",
+"start": 2.709,
+"end": 2.897
+},
+{
+"text": "gratis",
+"start": 2.907,
+"end": 3.23
+},
+{
+"text": "toda",
+"start": 3.24,
+"end": 3.407
+},
+{
+"text": "la",
+"start": 3.418,
+"end": 3.48
+},
+{
+"text": "vida.",
+"start": 3.49,
+"end": 3.855
+},
+{
+"text": "Pues",
+"start": 4.09,
+"end": 4.24
+},
+{
+"text": "no:",
+"start": 4.25,
+"end": 4.417
+},
+{
+"text": "es",
+"start": 4.635,
+"end": 4.76
+},
+{
+"text": "un",
+"start": 4.771,
+"end": 4.854
+},
+{
+"text": "mito.",
+"start": 4.865,
+"end": 5.302
+},
+{
+"text": "Ninguna",
+"start": 5.5,
+"end": 5.822
+},
+{
+"text": "ley",
+"start": 5.833,
+"end": 5.989
+},
+{
+"text": "lo",
+"start": 5.999,
+"end": 6.082
+},
+{
+"text": "obliga,",
+"start": 6.093,
+"end": 6.437
+},
+{
+"text": "aunque",
+"start": 6.603,
+"end": 6.791
+},
+{
+"text": "alguna",
+"start": 6.801,
+"end": 7.02
+},
+{
+"text": "aerolínea",
+"start": 7.03,
+"end": 7.447
+},
+{
+"text": "lo",
+"start": 7.458,
+"end": 7.583
+},
+{
+"text": "ha",
+"start": 7.593,
+"end": 7.624
+},
+{
+"text": "regalado.",
+"start": 7.635,
+"end": 8.197
+},
+{
+"text": "Lo",
+"start": 8.42,
+"end": 8.498
+},
+{
+"text": "complicado",
+"start": 8.509,
+"end": 8.998
+},
+{
+"text": "es",
+"start": 9.009,
+"end": 9.113
+},
+{
+"text": "otra",
+"start": 9.123,
+"end": 9.29
+},
+{
+"text": "cosa:",
+"start": 9.3,
+"end": 9.602
+},
+{
+"text": "¿de",
+"start": 9.78,
+"end": 9.842
+},
+{
+"text": "qué",
+"start": 9.852,
+"end": 9.946
+},
+{
+"text": "país",
+"start": 9.957,
+"end": 10.238
+},
+{
+"text": "es",
+"start": 10.248,
+"end": 10.352
+},
+{
+"text": "el",
+"start": 10.363,
+"end": 10.436
+},
+{
+"text": "bebé?",
+"start": 10.446,
+"end": 10.78
+},
+{
+"text": "Algunos",
+"start": 11.17,
+"end": 11.497
+},
+{
+"text": "países",
+"start": 11.508,
+"end": 11.872
+},
+{
+"text": "te",
+"start": 11.882,
+"end": 11.966
+},
+{
+"text": "dan",
+"start": 11.976,
+"end": 12.091
+},
+{
+"text": "la",
+"start": 12.101,
+"end": 12.164
+},
+{
+"text": "nacionalidad",
+"start": 12.174,
+"end": 12.695
+},
+{
+"text": "por",
+"start": 12.705,
+"end": 12.841
+},
+{
+"text": "nacer",
+"start": 12.851,
+"end": 13.091
+},
+{
+"text": "en",
+"start": 13.101,
+"end": 13.174
+},
+{
+"text": "su",
+"start": 13.185,
+"end": 13.278
+},
+{
+"text": "suelo.",
+"start": 13.289,
+"end": 13.705
+},
+{
+"text": "Y",
+"start": 13.92,
+"end": 13.961
+},
+{
+"text": "su",
+"start": 13.972,
+"end": 14.107
+},
+{
+"text": "cielo",
+"start": 14.118,
+"end": 14.336
+},
+{
+"text": "también",
+"start": 14.347,
+"end": 14.659
+},
+{
+"text": "cuenta.",
+"start": 14.67,
+"end": 15.138
+},
+{
+"text": "Nace",
+"start": 15.35,
+"end": 15.595
+},
+{
+"text": "sobre",
+"start": 15.605,
+"end": 15.824
+},
+{
+"text": "Estados",
+"start": 15.834,
+"end": 16.167
+},
+{
+"text": "Unidos:",
+"start": 16.178,
+"end": 16.522
+},
+{
+"text": "estadounidense.",
+"start": 16.709,
+"end": 17.511
+},
+{
+"text": "Otros,",
+"start": 17.76,
+"end": 18.098
+},
+{
+"text": "como",
+"start": 18.285,
+"end": 18.483
+},
+{
+"text": "España,",
+"start": 18.493,
+"end": 18.868
+},
+{
+"text": "miran",
+"start": 19.108,
+"end": 19.306
+},
+{
+"text": "a",
+"start": 19.316,
+"end": 19.337
+},
+{
+"text": "los",
+"start": 19.348,
+"end": 19.472
+},
+{
+"text": "padres.",
+"start": 19.483,
+"end": 19.962
+},
+{
+"text": "Hijo",
+"start": 20.18,
+"end": 20.357
+},
+{
+"text": "de",
+"start": 20.367,
+"end": 20.45
+},
+{
+"text": "españoles,",
+"start": 20.461,
+"end": 20.982
+},
+{
+"text": "español.",
+"start": 21.117,
+"end": 21.669
+},
+{
+"text": "Y",
+"start": 21.9,
+"end": 21.941
+},
+{
+"text": "a",
+"start": 21.952,
+"end": 21.993
+},
+{
+"text": "veces",
+"start": 22.004,
+"end": 22.275
+},
+{
+"text": "cuenta",
+"start": 22.285,
+"end": 22.556
+},
+{
+"text": "hasta",
+"start": 22.566,
+"end": 22.712
+},
+{
+"text": "el",
+"start": 22.723,
+"end": 22.795
+},
+{
+"text": "país",
+"start": 22.806,
+"end": 23.045
+},
+{
+"text": "del",
+"start": 23.056,
+"end": 23.16
+},
+{
+"text": "avión.",
+"start": 23.17,
+"end": 23.608
+},
+{
+"text": "Así",
+"start": 23.82,
+"end": 23.991
+},
+{
+"text": "que",
+"start": 24.001,
+"end": 24.116
+},
+{
+"text": "puede",
+"start": 24.126,
+"end": 24.324
+},
+{
+"text": "acabar",
+"start": 24.335,
+"end": 24.626
+},
+{
+"text": "con",
+"start": 24.637,
+"end": 24.803
+},
+{
+"text": "dos",
+"start": 24.814,
+"end": 24.949
+},
+{
+"text": "nacionalidades.",
+"start": 24.96,
+"end": 25.762
+},
+{
+"text": "¡O",
+"start": 25.99,
+"end": 26.026
+},
+{
+"text": "con",
+"start": 26.037,
+"end": 26.203
+},
+{
+"text": "tres!",
+"start": 26.214,
+"end": 26.589
+},
+{
+"text": "Por",
+"start": 26.84,
+"end": 26.933
+},
+{
+"text": "eso",
+"start": 26.943,
+"end": 27.11
+},
+{
+"text": "muchas",
+"start": 27.12,
+"end": 27.381
+},
+{
+"text": "aerolíneas",
+"start": 27.391,
+"end": 27.891
+},
+{
+"text": "no",
+"start": 27.902,
+"end": 28.027
+},
+{
+"text": "te",
+"start": 28.037,
+"end": 28.12
+},
+{
+"text": "dejan",
+"start": 28.131,
+"end": 28.391
+},
+{
+"text": "volar",
+"start": 28.402,
+"end": 28.641
+},
+{
+"text": "en",
+"start": 28.652,
+"end": 28.714
+},
+{
+"text": "las",
+"start": 28.725,
+"end": 28.87
+},
+{
+"text": "últimas",
+"start": 28.881,
+"end": 29.183
+},
+{
+"text": "semanas",
+"start": 29.193,
+"end": 29.527
+},
+{
+"text": "de",
+"start": 29.537,
+"end": 29.589
+},
+{
+"text": "embarazo.",
+"start": 29.6,
+"end": 30.12
+},
+{
+"text": "Entonces,",
+"start": 30.35,
+"end": 30.844
+},
+{
+"text": "¿de",
+"start": 31.032,
+"end": 31.105
+},
+{
+"text": "dónde",
+"start": 31.115,
+"end": 31.303
+},
+{
+"text": "sería",
+"start": 31.313,
+"end": 31.573
+},
+{
+"text": "un",
+"start": 31.584,
+"end": 31.657
+},
+{
+"text": "bebé",
+"start": 31.667,
+"end": 31.865
+},
+{
+"text": "que",
+"start": 31.875,
+"end": 31.969
+},
+{
+"text": "nace",
+"start": 31.98,
+"end": 32.167
+},
+{
+"text": "en",
+"start": 32.178,
+"end": 32.271
+},
+{
+"text": "pleno",
+"start": 32.282,
+"end": 32.49
+},
+{
+"text": "vuelo?",
+"start": 32.5,
+"end": 32.865
+}
+]

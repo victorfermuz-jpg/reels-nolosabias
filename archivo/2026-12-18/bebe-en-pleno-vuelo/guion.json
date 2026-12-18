@@ -1,0 +1,16 @@
+{
+ "titulo": "¿Qué pasa si nace un bebé en pleno vuelo?",
+ "escenas": [
+  {"id": "hook", "texto": "¿Qué pasa si nace un bebé en pleno vuelo?", "clave": ["bebé", "pleno", "vuelo"], "cortes": {"en": "split"}},
+  {"id": "myth", "texto": "Dicen que vuela gratis toda la vida. Pues no: es un mito.", "clave": ["gratis", "vida", "mito"], "cortes": {"Pues": "split"}},
+  {"id": "gift", "texto": "Ninguna ley lo obliga, aunque alguna aerolínea lo ha regalado.", "clave": ["Ninguna", "ley", "regalado"], "cortes": {"aunque": "split"}},
+  {"id": "country", "texto": "Lo complicado es otra cosa: ¿de qué país es el bebé?", "clave": ["complicado", "país", "bebé"], "cortes": {"¿de": "split"}},
+  {"id": "soil", "texto": "Algunos países te dan la nacionalidad por nacer en su suelo.", "clave": ["nacionalidad", "suelo"], "cortes": {"por": "split"}},
+  {"id": "sky", "texto": "Y su cielo también cuenta. Nace sobre Estados Unidos: estadounidense.", "clave": ["cielo", "Estados", "Unidos", "estadounidense"], "cortes": {"Nace": "split"}},
+  {"id": "parents", "texto": "Otros, como España, miran a los padres. Hijo de españoles, español.", "clave": ["España", "padres", "español"], "cortes": {"Hijo": "split"}},
+  {"id": "plane", "texto": "Y a veces cuenta hasta el país del avión.", "clave": ["país", "avión"], "cortes": {"el": "split"}},
+  {"id": "two", "texto": "Así que puede acabar con dos nacionalidades. ¡O con tres!", "clave": ["dos", "nacionalidades", "tres"], "cortes": {"¡O": "split"}},
+  {"id": "rule", "texto": "Por eso muchas aerolíneas no te dejan volar en las últimas semanas de embarazo.", "clave": ["aerolíneas", "volar", "embarazo"], "cortes": {"no": "split"}},
+  {"id": "loop", "texto": "Entonces, ¿de dónde sería un bebé que nace en pleno vuelo?", "clave": ["dónde", "pleno", "vuelo"], "cortes": {"un": "split"}}
+ ]
+}
