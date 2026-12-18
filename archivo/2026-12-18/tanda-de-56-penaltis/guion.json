@@ -1,0 +1,14 @@
+{
+ "titulo": "La tanda de penaltis que no acababa nunca",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si una tanda de penaltis no acabara nunca?", "clave": ["penaltis", "nunca"], "cortes": {"acabara": "split"}},
+  {"id": "real", "texto": "Pasó en Israel, en dos mil veinticuatro: Dimona contra Shimshon Tel Aviv.", "clave": ["Israel", "Dimona", "Shimshon"], "cortes": {"Dimona": "split"}},
+  {"id": "tied", "texto": "Dos a dos tras la prórroga. Toca penaltis.", "clave": ["prórroga", "penaltis"], "cortes": {"Toca": "split"}},
+  {"id": "keep", "texto": "Gol, gol, gol... Nadie fallaba. Diez, veinte, treinta tiros. Y seguían empatados.", "clave": ["Nadie", "treinta", "empatados"], "cortes": {"seguían": "split"}},
+  {"id": "keepers", "texto": "Tuvieron que tirar todos, hasta los porteros. Y vuelta a empezar.", "clave": ["todos", "porteros"], "cortes": {"vuelta": "split"}},
+  {"id": "final", "texto": "Al final chuta el portero de Shimshon... y el portero de Dimona se lo para.", "clave": ["portero", "para"], "cortes": {"Dimona": "split"}},
+  {"id": "score", "texto": "Veintitrés a veintidós. Cincuenta y seis penaltis, veintiocho por equipo: récord mundial.", "clave": ["Veintitrés", "veintidós", "récord", "mundial"], "cortes": {"Cincuenta": "split"}},
+  {"id": "time", "texto": "El partido duró más de tres horas. El récord anterior era de cincuenta y cuatro, en Inglaterra.", "clave": ["tres", "horas", "Inglaterra"], "cortes": {"anterior": "split"}},
+  {"id": "loop", "texto": "¿Tú aguantarías los cincuenta y seis penaltis? Sí o no.", "clave": ["aguantarías", "Sí", "no"]}
+ ]
+}
