@@ -1,0 +1,636 @@
+{
+ "scenes": [
+  [
+   "s01",
+   "hook",
+   0,
+   2.45,
+   {
+    "split": 0.533
+   }
+  ],
+  [
+   "s02",
+   "real",
+   2.45,
+   2.91,
+   {
+    "split": 0.292
+   }
+  ],
+  [
+   "s03",
+   "tilt",
+   5.36,
+   2.97,
+   {
+    "split": 0.44
+   }
+  ],
+  [
+   "s04",
+   "fluid",
+   8.33,
+   3.19,
+   {
+    "split": 0.677
+   }
+  ],
+  [
+   "s05",
+   "rule",
+   11.52,
+   2.27,
+   {
+    "split": 0.307
+   }
+  ],
+  [
+   "s06",
+   "eat",
+   13.79,
+   3.34,
+   {
+    "a": 0.332,
+    "b": 0.662
+   }
+  ],
+  [
+   "s07",
+   "muscle",
+   17.13,
+   3.85,
+   {
+    "split": 0.281
+   }
+  ],
+  [
+   "s08",
+   "bone",
+   20.98,
+   2.99,
+   {
+    "split": 0.42
+   }
+  ],
+  [
+   "s09",
+   "phone",
+   23.97,
+   3.34,
+   {
+    "split": 0.599
+   }
+  ],
+  [
+   "s10",
+   "rehab",
+   27.31,
+   2.37,
+   {
+    "split": 0.371
+   }
+  ],
+  [
+   "s11",
+   "loop",
+   29.68,
+   3.93,
+   {
+    "split": 0.36
+   }
+  ]
+ ],
+ "caps": [
+  [
+   "¿Y si te",
+   0.3,
+   0.575,
+   [
+    "dos",
+    "meses",
+    "cama"
+   ]
+  ],
+  [
+   "pasas dos meses",
+   0.575,
+   1.305,
+   [
+    "dos",
+    "meses",
+    "cama"
+   ]
+  ],
+  [
+   "sin salir de",
+   1.305,
+   1.753,
+   [
+    "dos",
+    "meses",
+    "cama"
+   ]
+  ],
+  [
+   "la cama?",
+   1.753,
+   2.57,
+   [
+    "dos",
+    "meses",
+    "cama"
+   ]
+  ],
+  [
+   "No es broma:",
+   2.57,
+   3.299,
+   [
+    "broma",
+    "alemana",
+    "verdad"
+   ]
+  ],
+  [
+   "la agencia",
+   3.299,
+   3.715,
+   [
+    "broma",
+    "alemana",
+    "verdad"
+   ]
+  ],
+  [
+   "espacial alemana",
+   3.715,
+   4.455,
+   [
+    "broma",
+    "alemana",
+    "verdad"
+   ]
+  ],
+  [
+   "lo hace de",
+   4.455,
+   4.851,
+   [
+    "broma",
+    "alemana",
+    "verdad"
+   ]
+  ],
+  [
+   "verdad.",
+   4.851,
+   5.48,
+   [
+    "broma",
+    "alemana",
+    "verdad"
+   ]
+  ],
+  [
+   "Sesenta días",
+   5.48,
+   6.074,
+   [
+    "Sesenta",
+    "cabeza",
+    "pies"
+   ]
+  ],
+  [
+   "tumbado,",
+   6.074,
+   6.667,
+   [
+    "Sesenta",
+    "cabeza",
+    "pies"
+   ]
+  ],
+  [
+   "con la cabeza",
+   6.667,
+   7.167,
+   [
+    "Sesenta",
+    "cabeza",
+    "pies"
+   ]
+  ],
+  [
+   "más baja que",
+   7.167,
+   7.667,
+   [
+    "Sesenta",
+    "cabeza",
+    "pies"
+   ]
+  ],
+  [
+   "los pies.",
+   7.667,
+   8.45,
+   [
+    "Sesenta",
+    "cabeza",
+    "pies"
+   ]
+  ],
+  [
+   "Así los líquidos",
+   8.45,
+   9.116,
+   [
+    "líquidos",
+    "cabeza",
+    "espacio"
+   ]
+  ],
+  [
+   "del cuerpo suben",
+   9.116,
+   9.814,
+   [
+    "líquidos",
+    "cabeza",
+    "espacio"
+   ]
+  ],
+  [
+   "a la cabeza,",
+   9.814,
+   10.491,
+   [
+    "líquidos",
+    "cabeza",
+    "espacio"
+   ]
+  ],
+  [
+   "como en el",
+   10.491,
+   10.845,
+   [
+    "líquidos",
+    "cabeza",
+    "espacio"
+   ]
+  ],
+  [
+   "espacio.",
+   10.845,
+   11.64,
+   [
+    "líquidos",
+    "cabeza",
+    "espacio"
+   ]
+  ],
+  [
+   "La regla:",
+   11.64,
+   12.218,
+   [
+    "regla",
+    "hombro",
+    "colchón"
+   ]
+  ],
+  [
+   "un hombro",
+   12.218,
+   12.51,
+   [
+    "regla",
+    "hombro",
+    "colchón"
+   ]
+  ],
+  [
+   "siempre pegado",
+   12.51,
+   13.093,
+   [
+    "regla",
+    "hombro",
+    "colchón"
+   ]
+  ],
+  [
+   "al colchón.",
+   13.093,
+   13.91,
+   [
+    "regla",
+    "hombro",
+    "colchón"
+   ]
+  ],
+  [
+   "Comes tumbado.",
+   13.91,
+   14.9,
+   [
+    "Comes",
+    "duchas",
+    "pie"
+   ]
+  ],
+  [
+   "Te duchas",
+   14.9,
+   15.254,
+   [
+    "Comes",
+    "duchas",
+    "pie"
+   ]
+  ],
+  [
+   "tumbado.",
+   15.254,
+   16.0,
+   [
+    "Comes",
+    "duchas",
+    "pie"
+   ]
+  ],
+  [
+   "Ni un segundo",
+   16.0,
+   16.604,
+   [
+    "Comes",
+    "duchas",
+    "pie"
+   ]
+  ],
+  [
+   "de pie.",
+   16.604,
+   17.25,
+   [
+    "Comes",
+    "duchas",
+    "pie"
+   ]
+  ],
+  [
+   "¿Y tu cuerpo?",
+   17.25,
+   18.21,
+   [
+    "gemelo",
+    "veinticinco",
+    "músculo"
+   ]
+  ],
+  [
+   "El gemelo puede",
+   18.21,
+   18.855,
+   [
+    "gemelo",
+    "veinticinco",
+    "músculo"
+   ]
+  ],
+  [
+   "perder hasta un",
+   18.855,
+   19.366,
+   [
+    "gemelo",
+    "veinticinco",
+    "músculo"
+   ]
+  ],
+  [
+   "veinticinco por",
+   19.366,
+   20.022,
+   [
+    "gemelo",
+    "veinticinco",
+    "músculo"
+   ]
+  ],
+  [
+   "ciento de",
+   20.022,
+   20.366,
+   [
+    "gemelo",
+    "veinticinco",
+    "músculo"
+   ]
+  ],
+  [
+   "músculo.",
+   20.366,
+   21.1,
+   [
+    "gemelo",
+    "veinticinco",
+    "músculo"
+   ]
+  ],
+  [
+   "Y el hueso",
+   21.1,
+   21.495,
+   [
+    "cadera",
+    "dos",
+    "cuatro"
+   ]
+  ],
+  [
+   "de la cadera,",
+   21.495,
+   22.235,
+   [
+    "cadera",
+    "dos",
+    "cuatro"
+   ]
+  ],
+  [
+   "entre un dos",
+   22.235,
+   22.787,
+   [
+    "cadera",
+    "dos",
+    "cuatro"
+   ]
+  ],
+  [
+   "y un cuatro",
+   22.787,
+   23.225,
+   [
+    "cadera",
+    "dos",
+    "cuatro"
+   ]
+  ],
+  [
+   "por ciento.",
+   23.225,
+   24.09,
+   [
+    "cadera",
+    "dos",
+    "cuatro"
+   ]
+  ],
+  [
+   "Eso sí:",
+   24.09,
+   24.725,
+   [
+    "móvil",
+    "internet",
+    "ninguna"
+   ]
+  ],
+  [
+   "tienes móvil e",
+   24.725,
+   25.267,
+   [
+    "móvil",
+    "internet",
+    "ninguna"
+   ]
+  ],
+  [
+   "internet.",
+   25.267,
+   25.97,
+   [
+    "móvil",
+    "internet",
+    "ninguna"
+   ]
+  ],
+  [
+   "Pero visitas,",
+   25.97,
+   26.719,
+   [
+    "móvil",
+    "internet",
+    "ninguna"
+   ]
+  ],
+  [
+   "ninguna.",
+   26.719,
+   27.43,
+   [
+    "móvil",
+    "internet",
+    "ninguna"
+   ]
+  ],
+  [
+   "Y al acabar,",
+   27.43,
+   28.19,
+   [
+    "dos",
+    "semanas",
+    "rehabilitación"
+   ]
+  ],
+  [
+   "dos semanas de",
+   28.19,
+   28.773,
+   [
+    "dos",
+    "semanas",
+    "rehabilitación"
+   ]
+  ],
+  [
+   "rehabilitación.",
+   28.773,
+   29.8,
+   [
+    "dos",
+    "semanas",
+    "rehabilitación"
+   ]
+  ],
+  [
+   "Entonces,",
+   29.8,
+   30.502,
+   [
+    "aguantarías",
+    "dos",
+    "meses",
+    "cama"
+   ]
+  ],
+  [
+   "¿tú aguantarías",
+   30.502,
+   31.096,
+   [
+    "aguantarías",
+    "dos",
+    "meses",
+    "cama"
+   ]
+  ],
+  [
+   "dos meses sin",
+   31.096,
+   31.658,
+   [
+    "aguantarías",
+    "dos",
+    "meses",
+    "cama"
+   ]
+  ],
+  [
+   "salir de la",
+   31.658,
+   32.044,
+   [
+    "aguantarías",
+    "dos",
+    "meses",
+    "cama"
+   ]
+  ],
+  [
+   "cama?",
+   32.044,
+   32.488,
+   [
+    "aguantarías",
+    "dos",
+    "meses",
+    "cama"
+   ]
+  ]
+ ],
+ "total": 33.61,
+ "voice": "assets/voice.wav",
+ "music": "assets/music.wav",
+ "music_vol": 0.12,
+ "voice_dur": 32.76
+}

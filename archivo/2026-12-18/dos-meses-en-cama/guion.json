@@ -1,0 +1,16 @@
+{
+ "titulo": "¿Y si te pasas dos meses sin salir de la cama?",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si te pasas dos meses sin salir de la cama?", "clave": ["dos", "meses", "cama"], "cortes": {"sin": "split"}},
+  {"id": "real", "texto": "No es broma: la agencia espacial alemana lo hace de verdad.", "clave": ["broma", "alemana", "verdad"], "cortes": {"la": "split"}},
+  {"id": "tilt", "texto": "Sesenta días tumbado, con la cabeza más baja que los pies.", "clave": ["Sesenta", "cabeza", "pies"], "cortes": {"con": "split"}},
+  {"id": "fluid", "texto": "Así los líquidos del cuerpo suben a la cabeza, como en el espacio.", "clave": ["líquidos", "cabeza", "espacio"], "cortes": {"como": "split"}},
+  {"id": "rule", "texto": "La regla: un hombro siempre pegado al colchón.", "clave": ["regla", "hombro", "colchón"], "cortes": {"un": "split"}},
+  {"id": "eat", "texto": "Comes tumbado. Te duchas tumbado. Ni un segundo de pie.", "clave": ["Comes", "duchas", "pie"], "cortes": {"Te": "a", "Ni": "b"}},
+  {"id": "muscle", "texto": "¿Y tu cuerpo? El gemelo puede perder hasta un veinticinco por ciento de músculo.", "clave": ["gemelo", "veinticinco", "músculo"], "cortes": {"El": "split"}},
+  {"id": "bone", "texto": "Y el hueso de la cadera, entre un dos y un cuatro por ciento.", "clave": ["cadera", "dos", "cuatro"], "cortes": {"entre": "split"}},
+  {"id": "phone", "texto": "Eso sí: tienes móvil e internet. Pero visitas, ninguna.", "clave": ["móvil", "internet", "ninguna"], "cortes": {"Pero": "split"}},
+  {"id": "rehab", "texto": "Y al acabar, dos semanas de rehabilitación.", "clave": ["dos", "semanas", "rehabilitación"], "cortes": {"dos": "split"}},
+  {"id": "loop", "texto": "Entonces, ¿tú aguantarías dos meses sin salir de la cama?", "clave": ["aguantarías", "dos", "meses", "cama"], "cortes": {"dos": "split"}}
+ ]
+}

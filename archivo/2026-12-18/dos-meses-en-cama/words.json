@@ -1,0 +1,592 @@
+[
+{
+"text": "¿Y",
+"start": 0.3,
+"end": 0.346
+},
+{
+"text": "si",
+"start": 0.357,
+"end": 0.461
+},
+{
+"text": "te",
+"start": 0.471,
+"end": 0.565
+},
+{
+"text": "pasas",
+"start": 0.575,
+"end": 0.857
+},
+{
+"text": "dos",
+"start": 0.867,
+"end": 1.013
+},
+{
+"text": "meses",
+"start": 1.023,
+"end": 1.294
+},
+{
+"text": "sin",
+"start": 1.305,
+"end": 1.44
+},
+{
+"text": "salir",
+"start": 1.45,
+"end": 1.68
+},
+{
+"text": "de",
+"start": 1.69,
+"end": 1.742
+},
+{
+"text": "la",
+"start": 1.753,
+"end": 1.825
+},
+{
+"text": "cama?",
+"start": 1.836,
+"end": 2.221
+},
+{
+"text": "No",
+"start": 2.57,
+"end": 2.684
+},
+{
+"text": "es",
+"start": 2.695,
+"end": 2.788
+},
+{
+"text": "broma:",
+"start": 2.799,
+"end": 3.07
+},
+{
+"text": "la",
+"start": 3.299,
+"end": 3.372
+},
+{
+"text": "agencia",
+"start": 3.382,
+"end": 3.705
+},
+{
+"text": "espacial",
+"start": 3.715,
+"end": 4.08
+},
+{
+"text": "alemana",
+"start": 4.09,
+"end": 4.445
+},
+{
+"text": "lo",
+"start": 4.455,
+"end": 4.59
+},
+{
+"text": "hace",
+"start": 4.601,
+"end": 4.757
+},
+{
+"text": "de",
+"start": 4.768,
+"end": 4.84
+},
+{
+"text": "verdad.",
+"start": 4.851,
+"end": 5.195
+},
+{
+"text": "Sesenta",
+"start": 5.48,
+"end": 5.855
+},
+{
+"text": "días",
+"start": 5.865,
+"end": 6.063
+},
+{
+"text": "tumbado,",
+"start": 6.074,
+"end": 6.501
+},
+{
+"text": "con",
+"start": 6.667,
+"end": 6.782
+},
+{
+"text": "la",
+"start": 6.792,
+"end": 6.865
+},
+{
+"text": "cabeza",
+"start": 6.876,
+"end": 7.157
+},
+{
+"text": "más",
+"start": 7.167,
+"end": 7.334
+},
+{
+"text": "baja",
+"start": 7.345,
+"end": 7.574
+},
+{
+"text": "que",
+"start": 7.584,
+"end": 7.657
+},
+{
+"text": "los",
+"start": 7.667,
+"end": 7.813
+},
+{
+"text": "pies.",
+"start": 7.824,
+"end": 8.23
+},
+{
+"text": "Así",
+"start": 8.45,
+"end": 8.627
+},
+{
+"text": "los",
+"start": 8.637,
+"end": 8.762
+},
+{
+"text": "líquidos",
+"start": 8.772,
+"end": 9.106
+},
+{
+"text": "del",
+"start": 9.116,
+"end": 9.231
+},
+{
+"text": "cuerpo",
+"start": 9.241,
+"end": 9.543
+},
+{
+"text": "suben",
+"start": 9.554,
+"end": 9.804
+},
+{
+"text": "a",
+"start": 9.814,
+"end": 9.835
+},
+{
+"text": "la",
+"start": 9.845,
+"end": 9.918
+},
+{
+"text": "cabeza,",
+"start": 9.929,
+"end": 10.314
+},
+{
+"text": "como",
+"start": 10.491,
+"end": 10.689
+},
+{
+"text": "en",
+"start": 10.7,
+"end": 10.762
+},
+{
+"text": "el",
+"start": 10.772,
+"end": 10.835
+},
+{
+"text": "espacio.",
+"start": 10.845,
+"end": 11.408
+},
+{
+"text": "La",
+"start": 11.64,
+"end": 11.729
+},
+{
+"text": "regla:",
+"start": 11.739,
+"end": 12.041
+},
+{
+"text": "un",
+"start": 12.218,
+"end": 12.291
+},
+{
+"text": "hombro",
+"start": 12.302,
+"end": 12.5
+},
+{
+"text": "siempre",
+"start": 12.51,
+"end": 12.802
+},
+{
+"text": "pegado",
+"start": 12.812,
+"end": 13.083
+},
+{
+"text": "al",
+"start": 13.093,
+"end": 13.156
+},
+{
+"text": "colchón.",
+"start": 13.166,
+"end": 13.708
+},
+{
+"text": "Comes",
+"start": 13.91,
+"end": 14.133
+},
+{
+"text": "tumbado.",
+"start": 14.143,
+"end": 14.654
+},
+{
+"text": "Te",
+"start": 14.9,
+"end": 14.941
+},
+{
+"text": "duchas",
+"start": 14.952,
+"end": 15.243
+},
+{
+"text": "tumbado.",
+"start": 15.254,
+"end": 15.743
+},
+{
+"text": "Ni",
+"start": 16.0,
+"end": 16.135
+},
+{
+"text": "un",
+"start": 16.146,
+"end": 16.25
+},
+{
+"text": "segundo",
+"start": 16.26,
+"end": 16.594
+},
+{
+"text": "de",
+"start": 16.604,
+"end": 16.698
+},
+{
+"text": "pie.",
+"start": 16.708,
+"end": 17.01
+},
+{
+"text": "¿Y",
+"start": 17.25,
+"end": 17.275
+},
+{
+"text": "tu",
+"start": 17.285,
+"end": 17.379
+},
+{
+"text": "cuerpo?",
+"start": 17.39,
+"end": 17.796
+},
+{
+"text": "El",
+"start": 18.21,
+"end": 18.303
+},
+{
+"text": "gemelo",
+"start": 18.314,
+"end": 18.616
+},
+{
+"text": "puede",
+"start": 18.626,
+"end": 18.845
+},
+{
+"text": "perder",
+"start": 18.855,
+"end": 19.105
+},
+{
+"text": "hasta",
+"start": 19.116,
+"end": 19.262
+},
+{
+"text": "un",
+"start": 19.272,
+"end": 19.355
+},
+{
+"text": "veinticinco",
+"start": 19.366,
+"end": 19.855
+},
+{
+"text": "por",
+"start": 19.866,
+"end": 20.012
+},
+{
+"text": "ciento",
+"start": 20.022,
+"end": 20.282
+},
+{
+"text": "de",
+"start": 20.293,
+"end": 20.355
+},
+{
+"text": "músculo.",
+"start": 20.366,
+"end": 20.866
+},
+{
+"text": "Y",
+"start": 21.1,
+"end": 21.141
+},
+{
+"text": "el",
+"start": 21.152,
+"end": 21.266
+},
+{
+"text": "hueso",
+"start": 21.277,
+"end": 21.485
+},
+{
+"text": "de",
+"start": 21.495,
+"end": 21.558
+},
+{
+"text": "la",
+"start": 21.568,
+"end": 21.641
+},
+{
+"text": "cadera,",
+"start": 21.652,
+"end": 22.016
+},
+{
+"text": "entre",
+"start": 22.235,
+"end": 22.464
+},
+{
+"text": "un",
+"start": 22.475,
+"end": 22.579
+},
+{
+"text": "dos",
+"start": 22.589,
+"end": 22.777
+},
+{
+"text": "y",
+"start": 22.787,
+"end": 22.829
+},
+{
+"text": "un",
+"start": 22.839,
+"end": 22.943
+},
+{
+"text": "cuatro",
+"start": 22.954,
+"end": 23.214
+},
+{
+"text": "por",
+"start": 23.225,
+"end": 23.37
+},
+{
+"text": "ciento.",
+"start": 23.381,
+"end": 23.881
+},
+{
+"text": "Eso",
+"start": 24.09,
+"end": 24.267
+},
+{
+"text": "sí:",
+"start": 24.277,
+"end": 24.506
+},
+{
+"text": "tienes",
+"start": 24.725,
+"end": 24.985
+},
+{
+"text": "móvil",
+"start": 24.996,
+"end": 25.225
+},
+{
+"text": "e",
+"start": 25.235,
+"end": 25.256
+},
+{
+"text": "internet.",
+"start": 25.267,
+"end": 25.746
+},
+{
+"text": "Pero",
+"start": 25.97,
+"end": 26.073
+},
+{
+"text": "visitas,",
+"start": 26.084,
+"end": 26.553
+},
+{
+"text": "ninguna.",
+"start": 26.719,
+"end": 27.198
+},
+{
+"text": "Y",
+"start": 27.43,
+"end": 27.482
+},
+{
+"text": "al",
+"start": 27.492,
+"end": 27.565
+},
+{
+"text": "acabar,",
+"start": 27.575,
+"end": 27.94
+},
+{
+"text": "dos",
+"start": 28.19,
+"end": 28.357
+},
+{
+"text": "semanas",
+"start": 28.367,
+"end": 28.69
+},
+{
+"text": "de",
+"start": 28.7,
+"end": 28.763
+},
+{
+"text": "rehabilitación.",
+"start": 28.773,
+"end": 29.575
+},
+{
+"text": "Entonces,",
+"start": 29.8,
+"end": 30.325
+},
+{
+"text": "¿tú",
+"start": 30.502,
+"end": 30.585
+},
+{
+"text": "aguantarías",
+"start": 30.596,
+"end": 31.085
+},
+{
+"text": "dos",
+"start": 31.096,
+"end": 31.242
+},
+{
+"text": "meses",
+"start": 31.252,
+"end": 31.512
+},
+{
+"text": "sin",
+"start": 31.523,
+"end": 31.648
+},
+{
+"text": "salir",
+"start": 31.658,
+"end": 31.887
+},
+{
+"text": "de",
+"start": 31.898,
+"end": 31.95
+},
+{
+"text": "la",
+"start": 31.96,
+"end": 32.033
+},
+{
+"text": "cama?",
+"start": 32.044,
+"end": 32.408
+}
+]
