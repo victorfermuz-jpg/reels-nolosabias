@@ -7,37 +7,41 @@
 
 ## Fútbol (@minuto90.datos)
 
-Actualizado 18-dic-2026, 16:35 (Windsor con caché de 22 min: cifras de las ~16:12).
+Actualizado 18-dic-2026, 17:38 (Windsor con date_from/date_to, sin caché: cifras de las 17:38).
 
 ### Ranking Instagram
 | # | reel | dur. | views | alcance | ver medio | retención | skip 3 s | likes/coment./guard./compart. |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Futbolista sin saber jugar (fut-22, 12:33) | 31,4 s | **1.765** | 1.269 | 17,9 s | **57 %** | 29 % | 45 / 0 / 2 / 2 (3,7 h) |
-| 2 | Partido de una semana (fut-21, 11:33) | 34,7 s | 1.290 | 1.053 | **19,3 s** | 55 % | **24 %** | 46 / 0 / 3 / 0 (4,7 h) |
-| 3 | Portero en la niebla (fut-23, 16:05) | 35,5 s | 1 | 0 | – | – | – | sin datos aún (iba a las 13:00) |
-| 4 | Gol en propia para clasificar (fut-24, 16:10) | 33,4 s | 0 | 0 | – | – | – | sin datos aún (iba a las 14:00) |
-| 5 | Perder 149-0 (fut-25, 16:33) | 32,1 s | – | – | – | – | – | recién publicado (iba a las 15:00) |
+| 1 | Futbolista sin saber jugar (fut-22, 12:33) | 31,4 s | **1.784** | 1.282 | 17,9 s | 57 % | 29 % | 45 / 0 / 2 / 2 (5 h) |
+| 2 | Partido de una semana (fut-21, 11:33) | 34,7 s | 1.296 | 1.054 | 19,2 s | 55 % | 24 % | 46 / 0 / 3 / 0 (6 h) |
+| 3 | Gol en propia para clasificar (fut-24, 16:10) | 33,4 s | 372 | 290 | 16,8 s | 50 % | 17 % | 8 / 0 / 0 / 0 (1,5 h) |
+| 4 | Perder 149-0 (fut-25, 16:33) | 32,1 s | 233 | 69 | **19,1 s** | **60 %** | **12 %** | 5 / 0 / 0 / 0 (1 h) |
+| 5 | Portero en la niebla (fut-23, 16:05) | 35,5 s | 211 | 138 | 14,3 s | 40 % | 25 % | 7 / 0 / 0 / 0 (1,5 h) |
+| 6 | Fichado por gambas (fut-26, 17:33) | 35,1 s | 0 | – | – | – | – | recién publicado |
 
-**La cuenta de fútbol arranca mucho mejor que la de datos**: 1.290-1.765 views (el mejor de @nolosabias240 tiene 527).
-- **Se estancan pronto**: fut-21 sigue en 1.290 y fut-22 solo +2 views desde las 16:10. El empujón de Instagram llega en
-  las 2-3 primeras horas y luego se para → lo que cuenta es publicar seguido y a su hora, no esperar a que crezcan.
-- Retención 55-57 %: la gente ve más de media historia (en datos, 34-59 %). El formato historia de fútbol + 30-35 s funciona.
-- Skip 24-29 %: gancho bueno. El de cifra rara («168 horas seguidas», 24 %) retiene mejor en los 3 primeros segundos
-  que el de personaje («sin saber jugar», 29 %), pero el de personaje se reparte más (1.765 views, 2 compartidos).
-- Likes ~4 % del alcance (45-46) y 0 comentarios en los dos: ni la pregunta A/B ni «¿Genio o caradura?» provocan
-  respuestas. Probar una pregunta con postura clara («Para mí es un genio. ¿Y para ti?») o pedir que etiqueten a alguien.
-- Guardados/compartidos muy bajos (2-3): historias de «pillo/engaño» se comparten algo más que los récords.
+- **fut-21/22 ya están parados** (+6 y +19 views en 1 h): confirmado que el alcance llega en las 2-3 primeras horas.
+- **Los tres de la tarde (fut-23/24/25) van muy por detrás** (211-372 views a 1-1,5 h; fut-21/22 pasaron de 1.000).
+  Causa probable: salieron 3 reels en 28 min (16:05, 16:10, 16:33) y se repartieron el empujón. Instagram no
+  enseña a la vez tres reels nuevos de una cuenta pequeña a la misma gente. Mirar a las 18:30 si alguno despega.
+- **149-0 tiene el mejor gancho y la mejor retención** (skip 12 %, 60 %): cifra absurda + marcador que sube en
+  el gancho. Pero alcance 69 para 233 views: lo están viendo pocas personas varias veces (bucle), aún no se reparte.
+- **El portero en la niebla es el más flojo en retención (40 %)**: es el más largo (35,5 s) y la historia tarda en
+  llegar al giro. Más de 35 s sin cifra fuerte al principio → la gente se va antes de la mitad.
+- 0 comentarios en los 5: ni A/B, ni «¿Genio o caradura?», ni «Sí o no 👇». Hay que cambiar la llamada.
+- Guardados/compartidos casi nulos fuera de fut-21/22.
 
 ### Reglas (18-dic)
-- Mantener 30-36 s y un plano nuevo cada ~3 s (los dos que funcionan lo cumplen).
-- Gancho = cifra absurda o personaje imposible dicho en <2 s; los dos tipos funcionan (skip <30 %).
-- Publicar a su hora: fut-23 y fut-24 salieron a las 16:05 y 16:10 (iban a las 13:00 y 14:00) porque se cortaron
-  ejecuciones; quedan 4 «listo» atrasados (15-18 h). Dos reels con 5 min de diferencia se pisan: no recuperar más de uno por hora.
-- Windsor: para cifras frescas usa `date_from`/`date_to` (sin `force_refresh`). Si `create_video_post` da «identical
-  request still being processed», no lo repitas: mira `get_action_history`.
-- 16:33: fut-25 (149-0) salió 23 min después de fut-24; aún quedan 5 «listo» (16-20 h) y una publicación por hora: van al día desde las 17:30.
-- La caché de Windsor (date_from/date_to) a las 16:35 tenía 22 min: fut-23/24 siguen a 0. No sacar conclusiones de un reel con <1 h de datos.
-- Próximo análisis (17:30): primeras cifras de fut-23/24/25 frente a fut-21/22 (1.290-1.765 a las 3 h); ver si el gancho de cifra («149-0») baja el skip del 24 %.
+- Duración 31-34 s. Por encima de 35 s la retención baja (niebla 35,5 s → 40 %).
+- Gancho = **cifra absurda dicha en <2 s y visible en pantalla** (149-0: skip 12 %; 168 h: 24 %). Personaje imposible
+  también vale (29 %) y se comparte más. Evitar arrancar con contexto («Navidad de 1937...»).
+- **Un reel por hora, nunca dos en menos de 45 min**: los tres seguidos de las 16:05-16:33 se pisaron.
+  Desde las 17:33 se va al día (fut-26), quedan 4 «listo» (18, 19, 20 h... y el de las 17 h a las 18:30).
+- Probar en el caption una pregunta con postura («Para mí, un genio. ¿Y tú?») o «Etiqueta a quien...» para sacar comentarios.
+- Windsor: para cifras frescas usa `date_from`/`date_to` con solo el día de hoy (a las 17:38 el rango 17-18 dic venía
+  con caché de 82 min y sin fut-25; solo hoy vino sin caché). `create_video_post` dio timeout a 60 s pero publicó:
+  mira `get_action_history` y saca el `media_id` con `get_data`.
+- Próximo análisis (18:30): primera hora de fut-26 (gambas, publicado solo) frente a fut-25; si fut-26 pasa de 500
+  en 1 h, confirmado que publicar separado es la clave.
 
 ### Fallos de montaje corregidos (no repetir)
 - (18-dic, partido de una semana) Los carteles fijos de arriba (z 20) tapaban el rótulo del 2.º plano: al cortar de plano, quita o funde los carteles del 1.º.

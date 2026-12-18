@@ -1,11 +1,10 @@
 {
   "cuenta": "17841478007310943",
-  "actualizado": "2026-12-18 16:35 Madrid (caché Windsor 1346 s)",
+  "actualizado": "2026-12-18 17:38 Madrid (date_from/date_to, sin caché)",
   "reels": [
     {
-      "media_id": "18116366132181894",
-      "slug": "gol-en-propia-para-clasificar",
-      "timestamp": "2026-12-18T15:10:40+0000",
+      "media_id": "18047458850833057",
+      "timestamp": "2026-12-18T16:32:54+0000",
       "media_views": 0,
       "media_reach": 0,
       "media_like_count": 0,
@@ -13,54 +12,78 @@
       "media_saved": 0,
       "media_shares": 0,
       "media_reel_avg_watch_time": 0,
-      "media_reel_skip_rate": 0
+      "media_reel_skip_rate": 0,
+      "slug": "fichado-por-gambas"
     },
     {
-      "media_id": "17900574174683910",
-      "slug": "portero-en-la-niebla",
-      "timestamp": "2026-12-18T15:05:00+0000",
-      "media_views": 1,
-      "media_reach": 0,
-      "media_like_count": 0,
+      "media_id": "18001330923058786",
+      "timestamp": "2026-12-18T15:33:04+0000",
+      "media_views": 233,
+      "media_reach": 69,
+      "media_like_count": 5,
       "media_comments_count": 0,
       "media_saved": 0,
       "media_shares": 0,
-      "media_reel_avg_watch_time": 0,
-      "media_reel_skip_rate": 0
+      "media_reel_avg_watch_time": 19113,
+      "media_reel_skip_rate": 0.116,
+      "slug": "perder-149-0",
+      "retencion": 0.595
+    },
+    {
+      "media_id": "18116366132181894",
+      "timestamp": "2026-12-18T15:10:40+0000",
+      "media_views": 372,
+      "media_reach": 290,
+      "media_like_count": 8,
+      "media_comments_count": 0,
+      "media_saved": 0,
+      "media_shares": 0,
+      "media_reel_avg_watch_time": 16776,
+      "media_reel_skip_rate": 0.172,
+      "slug": "gol-en-propia-para-clasificar",
+      "retencion": 0.502
+    },
+    {
+      "media_id": "17900574174683910",
+      "timestamp": "2026-12-18T15:05:00+0000",
+      "media_views": 211,
+      "media_reach": 138,
+      "media_like_count": 7,
+      "media_comments_count": 0,
+      "media_saved": 0,
+      "media_shares": 0,
+      "media_reel_avg_watch_time": 14269,
+      "media_reel_skip_rate": 0.251,
+      "slug": "portero-en-la-niebla",
+      "retencion": 0.402
     },
     {
       "media_id": "17930633691206090",
-      "slug": "futbolista-sin-saber-jugar",
       "timestamp": "2026-12-18T11:33:37+0000",
-      "media_views": 1765,
-      "media_reach": 1269,
+      "media_views": 1784,
+      "media_reach": 1282,
       "media_like_count": 45,
       "media_comments_count": 0,
       "media_saved": 2,
       "media_shares": 2,
-      "media_reel_avg_watch_time": 17938,
-      "media_reel_skip_rate": 0.29
+      "media_reel_avg_watch_time": 17907,
+      "media_reel_skip_rate": 0.294,
+      "slug": "futbolista-sin-saber-jugar",
+      "retencion": 0.57
     },
     {
       "media_id": "17924266806524855",
-      "slug": "partido-de-una-semana",
       "timestamp": "2026-12-18T10:33:37+0000",
-      "media_views": 1290,
-      "media_reach": 1053,
+      "media_views": 1296,
+      "media_reach": 1054,
       "media_like_count": 46,
       "media_comments_count": 0,
       "media_saved": 3,
       "media_shares": 0,
-      "media_reel_avg_watch_time": 19250,
-      "media_reel_skip_rate": 0.24
-    },
-    {
-      "media_id": "18001330923058786",
-      "slug": "perder-149-0",
-      "timestamp": "2026-12-18T15:33:00+0000",
-      "media_views": null,
-      "nota": "recién publicado, sin datos"
+      "media_reel_avg_watch_time": 19241,
+      "media_reel_skip_rate": 0.242,
+      "slug": "partido-de-una-semana",
+      "retencion": 0.554
     }
-  ],
-  "nota": "Windsor get_data con date_from 2026-12-17 / date_to 2026-12-18 (cache_age vacío)."
+  ]
 }
