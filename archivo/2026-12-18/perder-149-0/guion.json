@@ -1,0 +1,15 @@
+{
+ "titulo": "El partido que acabó 149-0",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si tu equipo perdiera ciento cuarenta y nueve a cero?", "clave": ["ciento", "cuarenta", "nueve", "cero"], "cortes": {"ciento": "split"}},
+  {"id": "real", "texto": "Pasó en Madagascar, en dos mil dos. Y lo más loco: todos fueron goles en propia.", "clave": ["Madagascar", "propia"], "cortes": {"todos": "split"}},
+  {"id": "why", "texto": "El equipo estaba furioso con el árbitro por un penalti en el partido anterior.", "clave": ["furioso", "penalti"], "cortes": {"penalti": "split"}},
+  {"id": "plan", "texto": "Así que protestó a su manera: sacaba de centro... y chutaba a su propia portería.", "clave": ["protestó", "propia"], "cortes": {"sacaba": "a", "chutaba": "split"}},
+  {"id": "rival", "texto": "Los rivales ni tocaban el balón. Se quedaron mirando.", "clave": ["ni", "mirando"], "cortes": {"Se": "split"}},
+  {"id": "rate", "texto": "Un gol cada treinta y seis segundos, durante todo el partido.", "clave": ["treinta", "seis"], "cortes": {"durante": "split"}},
+  {"id": "fans", "texto": "Los aficionados fueron a la taquilla a pedir que les devolvieran el dinero.", "clave": ["taquilla", "dinero"], "cortes": {"pedir": "split"}},
+  {"id": "punish", "texto": "¿El castigo? El entrenador, suspendido tres años.", "clave": ["castigo", "tres"], "cortes": {"entrenador": "split"}},
+  {"id": "record", "texto": "Hoy es el récord Guinness de goles en propia.", "clave": ["récord", "propia"], "cortes": {"de": "split"}},
+  {"id": "loop", "texto": "¿Tú habrías protestado así? Sí o no.", "clave": ["Sí", "no"]}
+ ]
+}

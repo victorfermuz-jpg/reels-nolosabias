@@ -1,0 +1,587 @@
+{
+ "scenes": [
+  [
+   "s01",
+   "hook",
+   0,
+   2.73,
+   {
+    "split": 0.447
+   }
+  ],
+  [
+   "s02",
+   "real",
+   2.73,
+   4.31,
+   {
+    "split": 0.673
+   }
+  ],
+  [
+   "s03",
+   "why",
+   7.04,
+   3.39,
+   {
+    "split": 0.573
+   }
+  ],
+  [
+   "s04",
+   "plan",
+   10.43,
+   4.23,
+   {
+    "a": 0.337,
+    "split": 0.641
+   }
+  ],
+  [
+   "s05",
+   "rival",
+   14.66,
+   2.88,
+   {
+    "split": 0.628
+   }
+  ],
+  [
+   "s06",
+   "rate",
+   17.54,
+   2.89,
+   {
+    "split": 0.591
+   }
+  ],
+  [
+   "s07",
+   "fans",
+   20.43,
+   3.13,
+   {
+    "split": 0.499
+   }
+  ],
+  [
+   "s08",
+   "punish",
+   23.56,
+   3.19,
+   {
+    "split": 0.377
+   }
+  ],
+  [
+   "s09",
+   "record",
+   26.75,
+   2.04,
+   {
+    "split": 0.498
+   }
+  ],
+  [
+   "s10",
+   "loop",
+   28.79,
+   3.33,
+   {}
+  ]
+ ],
+ "caps": [
+  [
+   "¿Y si tu",
+   0.3,
+   0.585,
+   [
+    "ciento",
+    "cuarenta",
+    "nueve",
+    "cero"
+   ]
+  ],
+  [
+   "equipo perdiera",
+   0.585,
+   1.221,
+   [
+    "ciento",
+    "cuarenta",
+    "nueve",
+    "cero"
+   ]
+  ],
+  [
+   "ciento cuarenta",
+   1.221,
+   1.794,
+   [
+    "ciento",
+    "cuarenta",
+    "nueve",
+    "cero"
+   ]
+  ],
+  [
+   "y nueve a",
+   1.794,
+   2.117,
+   [
+    "ciento",
+    "cuarenta",
+    "nueve",
+    "cero"
+   ]
+  ],
+  [
+   "cero?",
+   2.117,
+   2.85,
+   [
+    "ciento",
+    "cuarenta",
+    "nueve",
+    "cero"
+   ]
+  ],
+  [
+   "Pasó en",
+   2.85,
+   3.12,
+   [
+    "Madagascar",
+    "propia"
+   ]
+  ],
+  [
+   "Madagascar,",
+   3.12,
+   3.85,
+   [
+    "Madagascar",
+    "propia"
+   ]
+  ],
+  [
+   "en dos mil",
+   3.85,
+   4.235,
+   [
+    "Madagascar",
+    "propia"
+   ]
+  ],
+  [
+   "dos.",
+   4.235,
+   4.83,
+   [
+    "Madagascar",
+    "propia"
+   ]
+  ],
+  [
+   "Y lo más",
+   4.83,
+   5.142,
+   [
+    "Madagascar",
+    "propia"
+   ]
+  ],
+  [
+   "loco:",
+   5.142,
+   5.632,
+   [
+    "Madagascar",
+    "propia"
+   ]
+  ],
+  [
+   "todos fueron",
+   5.632,
+   6.121,
+   [
+    "Madagascar",
+    "propia"
+   ]
+  ],
+  [
+   "goles en propia.",
+   6.121,
+   7.16,
+   [
+    "Madagascar",
+    "propia"
+   ]
+  ],
+  [
+   "El equipo estaba",
+   7.16,
+   7.785,
+   [
+    "furioso",
+    "penalti"
+   ]
+  ],
+  [
+   "furioso con el",
+   7.785,
+   8.399,
+   [
+    "furioso",
+    "penalti"
+   ]
+  ],
+  [
+   "árbitro por un",
+   8.399,
+   8.982,
+   [
+    "furioso",
+    "penalti"
+   ]
+  ],
+  [
+   "penalti en el",
+   8.982,
+   9.482,
+   [
+    "furioso",
+    "penalti"
+   ]
+  ],
+  [
+   "partido",
+   9.482,
+   9.805,
+   [
+    "furioso",
+    "penalti"
+   ]
+  ],
+  [
+   "anterior.",
+   9.805,
+   10.55,
+   [
+    "furioso",
+    "penalti"
+   ]
+  ],
+  [
+   "Así que protestó",
+   10.55,
+   11.221,
+   [
+    "protestó",
+    "propia"
+   ]
+  ],
+  [
+   "a su manera:",
+   11.221,
+   11.856,
+   [
+    "protestó",
+    "propia"
+   ]
+  ],
+  [
+   "sacaba de",
+   11.856,
+   12.262,
+   [
+    "protestó",
+    "propia"
+   ]
+  ],
+  [
+   "centro...",
+   12.262,
+   13.08,
+   [
+    "protestó",
+    "propia"
+   ]
+  ],
+  [
+   "y chutaba a",
+   13.08,
+   13.548,
+   [
+    "protestó",
+    "propia"
+   ]
+  ],
+  [
+   "su propia",
+   13.548,
+   13.955,
+   [
+    "protestó",
+    "propia"
+   ]
+  ],
+  [
+   "portería.",
+   13.955,
+   14.78,
+   [
+    "protestó",
+    "propia"
+   ]
+  ],
+  [
+   "Los rivales ni",
+   14.78,
+   15.39,
+   [
+    "ni",
+    "mirando"
+   ]
+  ],
+  [
+   "tocaban el",
+   15.39,
+   15.806,
+   [
+    "ni",
+    "mirando"
+   ]
+  ],
+  [
+   "balón.",
+   15.806,
+   16.47,
+   [
+    "ni",
+    "mirando"
+   ]
+  ],
+  [
+   "Se quedaron",
+   16.47,
+   16.913,
+   [
+    "ni",
+    "mirando"
+   ]
+  ],
+  [
+   "mirando.",
+   16.913,
+   17.66,
+   [
+    "ni",
+    "mirando"
+   ]
+  ],
+  [
+   "Un gol cada",
+   17.66,
+   18.143,
+   [
+    "treinta",
+    "seis"
+   ]
+  ],
+  [
+   "treinta y seis",
+   18.143,
+   18.643,
+   [
+    "treinta",
+    "seis"
+   ]
+  ],
+  [
+   "segundos,",
+   18.643,
+   19.248,
+   [
+    "treinta",
+    "seis"
+   ]
+  ],
+  [
+   "durante todo el",
+   19.248,
+   19.82,
+   [
+    "treinta",
+    "seis"
+   ]
+  ],
+  [
+   "partido.",
+   19.82,
+   20.55,
+   [
+    "treinta",
+    "seis"
+   ]
+  ],
+  [
+   "Los aficionados",
+   20.55,
+   21.243,
+   [
+    "taquilla",
+    "dinero"
+   ]
+  ],
+  [
+   "fueron a la",
+   21.243,
+   21.597,
+   [
+    "taquilla",
+    "dinero"
+   ]
+  ],
+  [
+   "taquilla a pedir",
+   21.597,
+   22.274,
+   [
+    "taquilla",
+    "dinero"
+   ]
+  ],
+  [
+   "que les",
+   22.274,
+   22.503,
+   [
+    "taquilla",
+    "dinero"
+   ]
+  ],
+  [
+   "devolvieran el",
+   22.503,
+   23.024,
+   [
+    "taquilla",
+    "dinero"
+   ]
+  ],
+  [
+   "dinero.",
+   23.024,
+   23.68,
+   [
+    "taquilla",
+    "dinero"
+   ]
+  ],
+  [
+   "¿El castigo?",
+   23.68,
+   24.68,
+   [
+    "castigo",
+    "tres"
+   ]
+  ],
+  [
+   "El entrenador,",
+   24.68,
+   25.44,
+   [
+    "castigo",
+    "tres"
+   ]
+  ],
+  [
+   "suspendido tres",
+   25.44,
+   26.19,
+   [
+    "castigo",
+    "tres"
+   ]
+  ],
+  [
+   "años.",
+   26.19,
+   26.87,
+   [
+    "castigo",
+    "tres"
+   ]
+  ],
+  [
+   "Hoy es el",
+   26.87,
+   27.255,
+   [
+    "récord",
+    "propia"
+   ]
+  ],
+  [
+   "récord Guinness",
+   27.255,
+   27.765,
+   [
+    "récord",
+    "propia"
+   ]
+  ],
+  [
+   "de goles en",
+   27.765,
+   28.224,
+   [
+    "récord",
+    "propia"
+   ]
+  ],
+  [
+   "propia.",
+   28.224,
+   28.91,
+   [
+    "récord",
+    "propia"
+   ]
+  ],
+  [
+   "¿Tú habrías",
+   28.91,
+   29.237,
+   [
+    "Sí",
+    "no"
+   ]
+  ],
+  [
+   "protestado así?",
+   29.237,
+   30.38,
+   [
+    "Sí",
+    "no"
+   ]
+  ],
+  [
+   "Sí o no.",
+   30.38,
+   30.996,
+   [
+    "Sí",
+    "no"
+   ]
+  ]
+ ],
+ "total": 32.12,
+ "voice": "assets/voice.wav",
+ "music": "assets/music.wav",
+ "music_vol": 0.12,
+ "voice_dur": 31.14
+}
