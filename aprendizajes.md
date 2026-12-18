@@ -79,55 +79,59 @@ Actualizado 18-dic-2026, 17:38 (Windsor con date_from/date_to, sin caché: cifra
 - (18-dic, uñas) Si giras `A.bg_spiral` (rotation), ponle `scale:1.7` en el from y el to: si no, salen esquinas negras.
 - (18-dic, uñas) Un objeto en la mano `"up"` de `A.character` queda pegado a la cara: usa la mano `"point"` (372,318) y, si sobresale del SVG, `style="overflow:visible"`.
 
-## Datos (actualizado 18-dic-2026, 17:10; cifras de las ~16:08 por caché de Windsor)
+## Datos (actualizado 18-dic-2026, 18:10; Windsor con date_from/date_to 17-18 dic, sin caché)
 
 ### Ranking Instagram (@nolosabias240)
 | # | reel | dur. | views | alcance | ver medio | retención | skip 3 s | likes/coment./guard./compart. |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ¿Y si nacieras noble en el Japón antiguo? (18-dic, 12:05) | 33,6 s | **527** | **398** | **19,7 s** | **59 %** | 34,1 % | 8 / 0 / 0 / **1** (4 h) |
-| 2 | La miel que no caduca (17-dic, 15:42) | 63,8 s | 319 | 239 | 21,5 s | 34 % | 37,2 % | 5 / 0 / 0 / 0 (24 h) |
-| 3 | ¿Y si te quedas encerrado en el ascensor? (18-dic, 11:05) | 34,5 s | 183 | 152 | 14,3 s | 41 % | 30,5 % | 2 / 0 / 0 / 0 (5 h) |
-| 4 | ¿Y si te pasas 2 meses en cama? (18-dic, 13:05) | 33,6 s | 170 | 138 | 16,3 s | 48 % | 33,1 % | 3 / 0 / 0 / 0 (3 h) |
-| 5 | ¿Qué pasa si nace un bebé en pleno vuelo? (18-dic, 16:04) | 34,1 s | 0 | – | – | – | – | sin datos aún (caché 1 h) |
-| 6 | ¿Y si te aguantas un estornudo? (18-dic, 17:06) | 32,9 s | – | – | – | – | – | recién publicado (iba a las 15:00) |
+| 1 | ¿Qué pasa si nace un bebé en pleno vuelo? (16:04) | 34,1 s | **895** | 451 | **20,4 s** | **60 %** | **22,5 %** | **20** / 0 / 0 / 0 (2 h) |
+| 2 | ¿Y si nacieras noble en el Japón antiguo? (12:05) | 33,6 s | 645 | **504** | 19,1 s | 57 % | 34,6 % | 13 / 0 / 0 / 1 (6 h) |
+| 3 | La miel que no caduca (17-dic, 15:42) | 63,8 s | 320 | 241 | 21,4 s | 34 % | 37,1 % | 5 / 0 / 0 / 0 (26 h) |
+| 4 | ¿Y si te aguantas un estornudo? (17:06) | 32,9 s | 197 | 64 | 10,3 s | 31 % | 15,2 % | 9 / 0 / 0 / **2** (1 h) |
+| 5 | ¿Y si te quedas encerrado en el ascensor? (11:05) | 34,5 s | 183 | 152 | 14,3 s | 41 % | 30,5 % | 2 / 0 / 0 / 0 (7 h) |
+| 6 | ¿Y si te pasas 2 meses en cama? (13:05) | 33,6 s | 180 | 148 | 16,1 s | 48 % | 33,8 % | 3 / 0 / 0 / 0 (5 h) |
+| 7 | ¿Y si tu paga empezara en 1 céntimo...? (18:05) | 42,1 s | 0 | – | – | – | – | recién publicado |
 
-**Japón es el mejor reel de la cuenta**: en 4 h supera a la miel en 24 h, y retiene el 59 % (la gente ve 20 de 34 s).
-Es el único con un compartido. Lo que tiene distinto: tema de «cómo era vivir en otra época», muy visual (cara sin
-cejas, dientes negros) y un dato raro nuevo cada 3 s.
-El skip de Japón ha subido de 17 % (con 48 personas) a 34 % (con 398): con poco alcance el skip no es fiable;
-juzga el gancho a partir de ~150 de alcance. Con alcance real, todos los «¿Y si...?» están en 30-34 % (miel 37 %).
-Windsor: `force_refresh` ya NO funciona (plan sin refresco: devuelve caché de ~4 h). Pedir con `date_from`/`date_to`
-explícitos (17-dic → hoy) sí trae datos frescos (`cache_age` vacío) e incluye el reel recién publicado.
+**Bebé en pleno vuelo es ya el mejor reel de la cuenta**: 895 views en 2 h (Japón tardó 6 h en llegar a 645),
+la mejor retención (60 %) y el mejor gancho con alcance real (skip 22,5 % con 451 personas; los «¿Y si tú...?» están
+en 30-35 %). Lo distinto: **desmiente un mito que todo el mundo cree** («no vuela gratis toda la vida») y lo dice en
+el gancho; además salió 3 h después del anterior (no compitió con otro reel).
+Estornudo: con 64 de alcance aún no es fiable, pero ya tiene 2 compartidos (el que más) y 9 likes: el tema «esto
+que haces cada día es peligroso» se comparte. Ver medio bajo (10,3 s) → mirar a las 19:10.
+Miel, ascensor y cama ya están parados (+1 a +10 views en 2 h): el alcance llega en las 2-4 primeras horas.
 
 ### YouTube (canal "En este pueblo")
-Sin datos a 18-dic 16:10 (0 filas en 14 días; la analítica de YouTube tarda 24-72 h). Revisar la curva en cuanto aparezca.
+Sin datos a 18-dic 18:10 (0 filas en 14 días, caché 1 h; la analítica de YouTube tarda 24-72 h).
 
 ### Dónde se va la gente
-- Miel (ver medio 21,5 s): justo al empezar la explicación; gancho de ~5 s hasta lo sorprendente.
+- Miel (21,4 s): justo al empezar la explicación; gancho de ~5 s hasta lo sorprendente.
 - Ascensor (14,3 s): a los 13-15 s «Pulsa la alarma. Grita. Nadie viene.»: acción de relleno sin dato nuevo.
-- Dos meses en cama (16,3 s): a los 14-17 s «Comes tumbado. Te duchas tumbado. Ni un segundo de pie. ¿Y tu cuerpo?»:
-  tres frases que repiten la misma idea y luego una pregunta que anuncia en vez de dar el dato.
-- Japón (19,7 s): a los 17-22 s «La receta: limaduras de hierro en remojo con vinagre...»: el «cómo se hacía» (proceso)
-  aburre más que el «qué» (rareza). Aun así es el que más aguanta.
+- Dos meses en cama (16,1 s): a los 14-17 s «Comes tumbado. Te duchas tumbado... ¿Y tu cuerpo?»: misma idea 3 veces.
+- Japón (19,1 s): a los 17-22 s «La receta: limaduras de hierro en remojo con vinagre...»: el proceso aburre.
+- Bebé (20,4 s): a los 18-22 s «Otros, como España, miran a los padres. Hijo de españoles, español.»: explicación
+  de normas país a país; el dato raro (2-3 nacionalidades) llega después. Adelantarlo.
+- Estornudo (10,3 s, provisional): a los 8-12 s «se tapó la nariz y la boca... Todo ese aire no tenía salida»:
+  se cuenta el mecanismo antes de la consecuencia; el chasquido/agujero debería ir antes.
 
 ## Reglas que salen de los datos
-1. (17-18 dic, skip 37 % miel vs 30-34 % «¿Y si...?») **El dato sorprendente en la primera frase, <2 s**, y algo raro
-   o visual antes de los 3 s. «¿Y si tú...?» en 2.ª persona; tras el gancho, nada de presentar al protagonista.
-2. (18-dic, retención 41-59 % con 34 s vs 34 % con 64 s) **Duración 30-40 s**. Mantener ~34 s.
-3. (18-dic, las 4 caídas a los 14-22 s) **Entre los 12 y 22 s, una rareza nueva cada 3 s**. Prohibido: acciones de
-   relleno («pulsa, grita»), repetir la misma idea en 3 frases («comes tumbado, te duchas tumbado...»), anuncios
-   («¿y tu cuerpo?», «falta lo mejor») y recetas/procesos paso a paso. Di el resultado raro, no cómo se llega.
-4. (18-dic, Japón 527 views y 59 %) **Temas de «vida en otra época/cultura» con algo que se ve** (cejas, dientes)
-   rinden el triple que las anécdotas de una persona (ascensor 183). Para los temas de mañana, priorízalos.
-5. (18-dic, Japón 1,3 views/persona) **Final que enlaza con el inicio**: mantener siempre.
-6. (17-18 dic, 0 comentarios en 4 reels con A/B en el caption) Haz la pregunta **dentro del vídeo** (voz + rótulo
-   en los 2 últimos segundos) en los guiones de mañana.
-7. Mantener: palabra clave en amarillo, plano nuevo cada 1,5-2 s, voz 1.2.
+1. (18-dic, bebé skip 22,5 % vs 30-35 % el resto) **Gancho = mito que todos creen + «falso»** en <2 s
+   («¿Nace en un avión? Vuela gratis toda la vida... mentira»). Mejor que «¿Y si tú...?». Probar en los temas de mañana.
+2. (17-18 dic, skip 37 % miel) El dato sorprendente en la primera frase, <2 s, y algo visual antes de los 3 s.
+3. (18-dic, retención 41-60 % con 33-34 s vs 34 % con 64 s) **Duración 30-40 s**. Mantener ~34 s (el céntimo,
+   42 s, dirá si pasarse de 40 s castiga).
+4. (18-dic, las 6 caídas a los 10-22 s) **Entre los 10 y 22 s, una rareza nueva cada 3 s**. Prohibido: relleno
+   («pulsa, grita»), repetir una idea en 3 frases, anuncios («¿y tu cuerpo?»), procesos/recetas y explicar reglas
+   caso por caso. Consecuencia rara primero, explicación después (si hace falta).
+5. (18-dic, bebé 895 y Japón 645 vs ascensor/cama ~180) Temas de **mito desmentido** y **vida en otra época** rinden
+   3-5 veces más que las anécdotas de una persona. Priorizarlos.
+6. (18-dic, bebé salió 3 h tras el anterior: 895 en 2 h) Dejar ≥ 1 h entre reels; nunca dos en < 45 min.
+7. (18-dic, estornudo 2 compartidos con 64 de alcance) «Algo que haces cada día puede ser peligroso» se comparte.
+8. (17-18 dic, 0 comentarios en 7 reels con A/B en el caption) Pregunta **dentro del vídeo** (voz + rótulo en los
+   2 últimos segundos); el céntimo y el de las 20 h ya la llevan: comparar comentarios.
+9. Mantener: final que enlaza con el inicio, palabra clave en amarillo, plano nuevo cada 1,5-2 s, voz 1.2.
 
 ## Qué mirar en el próximo análisis
-- 17:10: Windsor solo daba caché (1 h con date_from/date_to, 5 h con 14 días): ninguna cifra nueva desde las 16:08.
-  Quedan 5 «listo» atrasados (16-20 h) con una publicación por hora: el de las 20 h no saldrá hoy si no se recupera alguno.
-- Bebé en pleno vuelo (gancho «¿Qué pasa si...?», no 2.ª persona) frente a los «¿Y si tú...?».
-- ¿Algún otro reel pasa de 300 views en 4 h como Japón? Si los de hoy se quedan en ~180, el tema pesa más que el gancho.
-- Primer comentario o guardado.
+- Primera hora del céntimo (42 s, gancho «¿Y si...?» con cifra) frente a estornudo; ¿algún comentario por la A/B dentro del vídeo?
+- Estornudo con alcance >150: ¿se confirma skip bajo (15 %) y sube el ver medio?
+- Quedan 4 «listo» (17-20 h) y 2 huecos (19 h, 20 h): 2 pasarán a mañana si no se recupera alguno.
 - Primer dato de retención de YouTube y frase en el segundo de la caída más fuerte (cruzar con archivo/).
