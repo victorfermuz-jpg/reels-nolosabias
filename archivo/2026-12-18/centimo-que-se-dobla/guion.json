@@ -1,0 +1,16 @@
+{
+ "titulo": "¿Y si tu paga empezara en 1 céntimo y se doblara cada día?",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si tu paga empezara en un céntimo y se doblara cada día? Al final del mes, eres millonario.", "clave": ["céntimo", "doblara", "millonario"], "cortes": {"Al": "split"}},
+  {"id": "start", "texto": "Día uno: un céntimo. Día dos: dos céntimos. Día tres: cuatro. ¡Vaya ruina!", "clave": ["uno", "dos", "cuatro", "ruina"], "cortes": {"dos": "d2", "tres": "d3", "Vaya": "r"}},
+  {"id": "d10", "texto": "El día diez cobras cinco euros con doce. Ni para un bocadillo.", "clave": ["diez", "cinco", "bocadillo"], "cortes": {"Ni": "split"}},
+  {"id": "d15", "texto": "Día quince: ciento sesenta y tres euros. Vale, ya es algo.", "clave": ["quince", "ciento", "sesenta", "tres"], "cortes": {"Vale": "split"}},
+  {"id": "d20", "texto": "Día veinte: más de cinco mil euros. En un solo día.", "clave": ["veinte", "cinco", "mil"], "cortes": {"En": "split"}},
+  {"id": "d25", "texto": "Día veinticinco: ciento sesenta y siete mil euros. Ya tienes casa.", "clave": ["veinticinco", "siete", "mil", "casa"], "cortes": {"Ya": "split"}},
+  {"id": "d28", "texto": "Día veintiocho: más de un millón.", "clave": ["veintiocho", "millón"], "cortes": {"más": "split"}},
+  {"id": "d30", "texto": "Y el día treinta te pagan más de cinco millones de euros. Solo ese día.", "clave": ["treinta", "cinco", "millones"], "cortes": {"Solo": "split"}},
+  {"id": "total", "texto": "Si sumas todo el mes, son más de diez millones.", "clave": ["todo", "diez", "millones"], "cortes": {"son": "split"}},
+  {"id": "why", "texto": "Es el poder de doblar: cada día cobras más que todos los anteriores juntos.", "clave": ["doblar", "todos", "juntos"], "cortes": {"cada": "split"}},
+  {"id": "loop", "texto": "Entonces, ¿qué prefieres? ¿Un millón de golpe, o un céntimo que se dobla cada día?", "clave": ["millón", "céntimo", "dobla"], "cortes": {"Un": "a", "o": "b"}}
+ ]
+}
