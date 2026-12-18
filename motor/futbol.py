@@ -2,8 +2,8 @@
 Uso en build.py:  import art as A, futbol as F   (los dos están en motor/).
 Personajes (mismas ids que A.character: #<cid>-head, #<cid>-f<i>, .eyes): F.player(cid, shirt, n=dorsal, pelo="corto"|"rizos"|""),
 F.referee(cid), F.keeper(cid), F.police(cid) (policía de casco alto). Objetos: ball, goal, red_card, whistle, scoreboard, trophy, shrimp, scale_weigh, bandage, week_bar (días 1-7),
-crutch (muleta), foot (pie con ampollas), zzz (sueño), brick_phone (móvil ladrillo, toy=True con etiqueta JUGUETE), microphone.
-Fondos: bg_pitch (día/noche), bg_stadium, bg_moon, bg_xray, fog (capa encima). Si te falta algo, añádelo aquí (no en build.py).
+shrimp_pile (montón de gambas), money_bag, boat (barca de pesca), crutch (muleta), foot (pie con ampollas), zzz (sueño), brick_phone (móvil ladrillo, toy=True con etiqueta JUGUETE), microphone.
+Fondos: bg_pitch (día/noche), bg_stadium, bg_harbor (puerto de isla), bg_moon, bg_xray, fog (capa encima). Si te falta algo, añádelo aquí (no en build.py).
 """
 import math
 from art import svg, INK, SW, character
@@ -267,4 +267,55 @@ def bg_xray(cid="xr"):
     inner = (f'<rect width="1080" height="1920" fill="#0A1F33"/>'
              '<path d="M380 300 q160 -140 320 0 q60 160 -20 280 q-20 40 -40 60 V1400 H440 V640 q-20 -20 -40 -60 q-80 -120 -20 -280z" fill="#1E4A6E" opacity=".7"/>'
              f'{vert}{crack}')
+    return svg(inner, "0 0 1080 1920", 1080, 1920)
+
+
+def shrimp_pile(w=520, cid="sp"):
+    """Montón de gambas (para pagos/fichajes con comida). Anímalo entero (scale desde abajo)."""
+    import random
+    r = random.Random(7)
+    items = ""
+    for row, (n, y, x0, x1) in enumerate(((9, 250, 20, 470), (7, 190, 60, 420), (5, 130, 110, 370), (3, 75, 160, 320))):
+        for k in range(n):
+            x = x0 + (x1 - x0) * k / max(1, n - 1) + r.randint(-10, 10)
+            a = r.randint(-40, 40)
+            items += (f'<g transform="translate({x:.0f} {y + r.randint(-8, 8)}) rotate({a}) scale(.42)">'
+                      f'<path d="M40 90 q30 -70 120 -50 q50 14 40 60 q-10 30 -40 30 q20 -30 -10 -40 q-60 -20 -90 40 q-26 -10 -20 -40z" '
+                      f'fill="{["#FF8A65", "#FF7043", "#FFAB91"][(k + row) % 3]}" stroke="{INK}" stroke-width="12" stroke-linejoin="round"/>'
+                      f'<circle cx="70" cy="70" r="9" fill="{INK}"/></g>')
+    inner = f'<ellipse cx="260" cy="330" rx="250" ry="34" fill="#000" opacity=".2"/>{items}'
+    return svg(inner, "0 0 520 370", w, int(w * 370 / 520))
+
+
+def money_bag(w=220, label="$"):
+    """Saco de dinero con símbolo (label)."""
+    inner = (f'<path d="M80 60 q-20 -40 20 -44 q20 10 40 0 q40 4 20 44" fill="#C8A165" stroke="{INK}" stroke-width="8" stroke-linejoin="round"/>'
+             f'<path d="M80 60 q-80 60 -60 150 q20 50 100 50 q80 0 100 -50 q20 -90 -60 -150z" fill="#D4A95E" stroke="{INK}" stroke-width="{SW}" stroke-linejoin="round"/>'
+             f'<path d="M78 62 h84" stroke="{INK}" stroke-width="10" stroke-linecap="round"/>'
+             f'<text x="120" y="205" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="90" fill="#2E7D32" stroke="{INK}" stroke-width="5" paint-order="stroke">{label}</text>')
+    return svg(inner, "0 0 240 270", w, int(w * 270 / 240))
+
+
+def boat(w=420, cid="boat", color="#E53935"):
+    """Barca de pesca (anímala con un balanceo suave: rotation ±4)."""
+    inner = (f'<path d="M190 20 V190" stroke="{INK}" stroke-width="12"/><path d="M196 30 L320 170 H196z" fill="#fff" stroke="{INK}" stroke-width="8" stroke-linejoin="round"/>'
+             f'<path d="M20 190 H400 L350 280 H70z" fill="{color}" stroke="{INK}" stroke-width="{SW}" stroke-linejoin="round"/>'
+             f'<path d="M50 220 H372" stroke="#fff" stroke-width="10" opacity=".7"/>')
+    return svg(inner, "0 0 420 300", w, int(w * 300 / 420))
+
+
+def bg_harbor(cid="harbor", sunny=True):
+    """Puerto de pescadores en una isla: cielo, mar, islotes con casitas de madera y muelle."""
+    sky = "#8FD3FF" if sunny else "#5C7A99"
+    houses = "".join(f'<rect x="{x}" y="560" width="110" height="90" fill="{c}" stroke="{INK}" stroke-width="8"/>'
+                     f'<path d="M{x-10} 562 L{x+55} 500 L{x+120} 562z" fill="#5D4037" stroke="{INK}" stroke-width="8" stroke-linejoin="round"/>'
+                     for x, c in ((120, "#E53935"), (300, "#FFF3E0"), (480, "#FFD23F"), (760, "#E53935")))
+    waves = "".join(f'<path d="M{x} {y} q30 -18 60 0" fill="none" stroke="#fff" stroke-width="6" opacity=".5"/>'
+                    for y in range(760, 1900, 120) for x in range(((y // 120) % 2) * 70, 1080, 160))
+    inner = (f'<rect width="1080" height="1920" fill="{sky}"/>'
+             + ('<circle cx="880" cy="240" r="90" fill="#FFE57F"/>' if sunny else '')
+             + f'<path d="M0 650 q260 -170 560 -40 q300 -140 520 -10 V720 H0z" fill="#7CB342" stroke="{INK}" stroke-width="{SW}"/>{houses}'
+             f'<rect y="700" width="1080" height="1220" fill="#1E88E5"/>{waves}'
+             f'<rect x="-20" y="1180" width="540" height="40" fill="#8D6E63" stroke="{INK}" stroke-width="8"/>'
+             + "".join(f'<rect x="{x}" y="1210" width="26" height="160" fill="#6D4C41" stroke="{INK}" stroke-width="6"/>' for x in (40, 200, 360, 480)))
     return svg(inner, "0 0 1080 1920", 1080, 1920)

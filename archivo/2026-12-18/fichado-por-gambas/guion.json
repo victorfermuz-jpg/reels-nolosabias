@@ -1,0 +1,15 @@
+{
+ "titulo": "El fichaje pagado en gambas",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si te ficharan a cambio de tu peso en gambas?", "clave": ["peso", "gambas"], "cortes": {"peso": "split"}},
+  {"id": "real", "texto": "Le pasó a Kenneth Kristensen, un delantero noruego, en dos mil dos.", "clave": ["Kristensen", "noruego"], "cortes": {"delantero": "split"}},
+  {"id": "money", "texto": "Su club pedía dinero por él. Pero el equipo que lo quería no podía pagarlo.", "clave": ["dinero", "pagarlo"], "cortes": {"Pero": "split"}},
+  {"id": "idea", "texto": "Eso sí, era una isla de pescadores. Y ofreció otra cosa: gambas.", "clave": ["pescadores", "gambas"], "cortes": {"ofreció": "split"}},
+  {"id": "weigh", "texto": "¿Cuántas? Las que pesara él. Lo subieron a una báscula, como en el boxeo.", "clave": ["báscula", "boxeo"], "cortes": {"subieron": "split"}},
+  {"id": "result", "texto": "Setenta y cinco kilos. Pagaron setenta y cinco kilos de gambas crudas.", "clave": ["setenta", "cinco", "crudas"], "cortes": {"Pagaron": "split"}},
+  {"id": "goals", "texto": "Venía de meter catorce goles. Medio kilo de gambas por gol.", "clave": ["catorce", "Medio"], "cortes": {"Medio": "split"}},
+  {"id": "joke", "texto": "El presidente que lo fichó no sabía si era una broma o iba en serio.", "clave": ["broma", "serio"], "cortes": {"broma": "split"}},
+  {"id": "summer", "texto": "Y el del club que lo vendió se quejaba: se ha pasado el verano comiendo marisco.", "clave": ["verano", "marisco"], "cortes": {"quejaba": "split"}},
+  {"id": "loop", "texto": "¿Tú te dejarías fichar por gambas? Sí o no.", "clave": ["gambas", "Sí", "no"]}
+ ]
+}
