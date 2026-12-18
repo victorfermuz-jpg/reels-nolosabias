@@ -1,6 +1,6 @@
 {
   "cuenta": "17841478007310943",
-  "actualizado": "2026-12-18T16:15+01:00",
+  "actualizado": "2026-12-18 16:35 Madrid (caché Windsor 1346 s)",
   "reels": [
     {
       "media_id": "18116366132181894",
@@ -53,6 +53,13 @@
       "media_shares": 0,
       "media_reel_avg_watch_time": 19250,
       "media_reel_skip_rate": 0.24
+    },
+    {
+      "media_id": "18001330923058786",
+      "slug": "perder-149-0",
+      "timestamp": "2026-12-18T15:33:00+0000",
+      "media_views": null,
+      "nota": "recién publicado, sin datos"
     }
   ],
   "nota": "Windsor get_data con date_from 2026-12-17 / date_to 2026-12-18 (cache_age vacío)."

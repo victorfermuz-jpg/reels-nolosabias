@@ -7,15 +7,16 @@
 
 ## Fútbol (@minuto90.datos)
 
-Actualizado 18-dic-2026, 16:15.
+Actualizado 18-dic-2026, 16:35 (Windsor con caché de 22 min: cifras de las ~16:12).
 
 ### Ranking Instagram
 | # | reel | dur. | views | alcance | ver medio | retención | skip 3 s | likes/coment./guard./compart. |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Futbolista sin saber jugar (fut-22, 12:33) | 31,4 s | **1.765** | 1.269 | 17,9 s | **57 %** | 29 % | 45 / 0 / 2 / 2 (3,7 h) |
 | 2 | Partido de una semana (fut-21, 11:33) | 34,7 s | 1.290 | 1.053 | **19,3 s** | 55 % | **24 %** | 46 / 0 / 3 / 0 (4,7 h) |
-| 3 | Portero en la niebla (fut-23, 16:05) | 35,5 s | 1 | 0 | – | – | – | recién publicado (iba a las 13:00) |
-| 4 | Gol en propia para clasificar (fut-24, 16:10) | 33,4 s | 0 | 0 | – | – | – | recién publicado (iba a las 14:00) |
+| 3 | Portero en la niebla (fut-23, 16:05) | 35,5 s | 1 | 0 | – | – | – | sin datos aún (iba a las 13:00) |
+| 4 | Gol en propia para clasificar (fut-24, 16:10) | 33,4 s | 0 | 0 | – | – | – | sin datos aún (iba a las 14:00) |
+| 5 | Perder 149-0 (fut-25, 16:33) | 32,1 s | – | – | – | – | – | recién publicado (iba a las 15:00) |
 
 **La cuenta de fútbol arranca mucho mejor que la de datos**: 1.290-1.765 views (el mejor de @nolosabias240 tiene 527).
 - **Se estancan pronto**: fut-21 sigue en 1.290 y fut-22 solo +2 views desde las 16:10. El empujón de Instagram llega en
@@ -34,7 +35,9 @@ Actualizado 18-dic-2026, 16:15.
   ejecuciones; quedan 4 «listo» atrasados (15-18 h). Dos reels con 5 min de diferencia se pisan: no recuperar más de uno por hora.
 - Windsor: para cifras frescas usa `date_from`/`date_to` (sin `force_refresh`). Si `create_video_post` da «identical
   request still being processed», no lo repitas: mira `get_action_history`.
-- Próximo análisis: comparar fut-23 (niebla) y fut-24 (gol en propia) con fut-21/22 a las 2-3 h, y ver si sale algún comentario.
+- 16:33: fut-25 (149-0) salió 23 min después de fut-24; aún quedan 5 «listo» (16-20 h) y una publicación por hora: van al día desde las 17:30.
+- La caché de Windsor (date_from/date_to) a las 16:35 tenía 22 min: fut-23/24 siguen a 0. No sacar conclusiones de un reel con <1 h de datos.
+- Próximo análisis (17:30): primeras cifras de fut-23/24/25 frente a fut-21/22 (1.290-1.765 a las 3 h); ver si el gancho de cifra («149-0») baja el skip del 24 %.
 
 ### Fallos de montaje corregidos (no repetir)
 - (18-dic, partido de una semana) Los carteles fijos de arriba (z 20) tapaban el rótulo del 2.º plano: al cortar de plano, quita o funde los carteles del 1.º.
