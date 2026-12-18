@@ -1,0 +1,582 @@
+[
+{
+"text": "¿Y",
+"start": 0.3,
+"end": 0.336
+},
+{
+"text": "si",
+"start": 0.346,
+"end": 0.461
+},
+{
+"text": "chutaras",
+"start": 0.471,
+"end": 0.825
+},
+{
+"text": "un",
+"start": 0.836,
+"end": 0.919
+},
+{
+"text": "balón",
+"start": 0.93,
+"end": 1.159
+},
+{
+"text": "en",
+"start": 1.169,
+"end": 1.232
+},
+{
+"text": "la",
+"start": 1.242,
+"end": 1.305
+},
+{
+"text": "Luna?",
+"start": 1.315,
+"end": 1.68
+},
+{
+"text": "Allí",
+"start": 2.06,
+"end": 2.226
+},
+{
+"text": "la",
+"start": 2.236,
+"end": 2.309
+},
+{
+"text": "gravedad",
+"start": 2.32,
+"end": 2.705
+},
+{
+"text": "es",
+"start": 2.715,
+"end": 2.809
+},
+{
+"text": "seis",
+"start": 2.82,
+"end": 3.007
+},
+{
+"text": "veces",
+"start": 3.018,
+"end": 3.309
+},
+{
+"text": "más",
+"start": 3.32,
+"end": 3.476
+},
+{
+"text": "débil.",
+"start": 3.486,
+"end": 3.903
+},
+{
+"text": "Y",
+"start": 4.13,
+"end": 4.187
+},
+{
+"text": "no",
+"start": 4.198,
+"end": 4.312
+},
+{
+"text": "hay",
+"start": 4.322,
+"end": 4.427
+},
+{
+"text": "aire",
+"start": 4.437,
+"end": 4.614
+},
+{
+"text": "que",
+"start": 4.625,
+"end": 4.708
+},
+{
+"text": "lo",
+"start": 4.718,
+"end": 4.812
+},
+{
+"text": "frene.",
+"start": 4.822,
+"end": 5.26
+},
+{
+"text": "Chutas",
+"start": 5.49,
+"end": 5.765
+},
+{
+"text": "a",
+"start": 5.775,
+"end": 5.827
+},
+{
+"text": "cien",
+"start": 5.838,
+"end": 6.015
+},
+{
+"text": "kilómetros",
+"start": 6.025,
+"end": 6.452
+},
+{
+"text": "por",
+"start": 6.463,
+"end": 6.588
+},
+{
+"text": "hora,",
+"start": 6.598,
+"end": 6.786
+},
+{
+"text": "con",
+"start": 6.984,
+"end": 7.13
+},
+{
+"text": "un",
+"start": 7.14,
+"end": 7.234
+},
+{
+"text": "ángulo",
+"start": 7.244,
+"end": 7.484
+},
+{
+"text": "de",
+"start": 7.494,
+"end": 7.577
+},
+{
+"text": "cuarenta",
+"start": 7.588,
+"end": 7.88
+},
+{
+"text": "y",
+"start": 7.89,
+"end": 7.932
+},
+{
+"text": "cinco",
+"start": 7.942,
+"end": 8.202
+},
+{
+"text": "grados.",
+"start": 8.213,
+"end": 8.682
+},
+{
+"text": "En",
+"start": 8.93,
+"end": 8.992
+},
+{
+"text": "la",
+"start": 9.002,
+"end": 9.096
+},
+{
+"text": "Tierra,",
+"start": 9.107,
+"end": 9.43
+},
+{
+"text": "sin",
+"start": 9.638,
+"end": 9.794
+},
+{
+"text": "contar",
+"start": 9.805,
+"end": 10.065
+},
+{
+"text": "el",
+"start": 10.075,
+"end": 10.148
+},
+{
+"text": "aire,",
+"start": 10.159,
+"end": 10.419
+},
+{
+"text": "caería",
+"start": 10.638,
+"end": 10.961
+},
+{
+"text": "a",
+"start": 10.971,
+"end": 11.002
+},
+{
+"text": "unos",
+"start": 11.013,
+"end": 11.232
+},
+{
+"text": "ochenta",
+"start": 11.242,
+"end": 11.544
+},
+{
+"text": "metros.",
+"start": 11.555,
+"end": 12.044
+},
+{
+"text": "En",
+"start": 12.29,
+"end": 12.367
+},
+{
+"text": "la",
+"start": 12.378,
+"end": 12.44
+},
+{
+"text": "Luna",
+"start": 12.45,
+"end": 12.638
+},
+{
+"text": "sube",
+"start": 12.648,
+"end": 12.877
+},
+{
+"text": "a",
+"start": 12.888,
+"end": 12.93
+},
+{
+"text": "ciento",
+"start": 12.94,
+"end": 13.169
+},
+{
+"text": "veinte",
+"start": 13.18,
+"end": 13.419
+},
+{
+"text": "metros,",
+"start": 13.43,
+"end": 13.784
+},
+{
+"text": "más",
+"start": 13.982,
+"end": 14.159
+},
+{
+"text": "alto",
+"start": 14.169,
+"end": 14.388
+},
+{
+"text": "que",
+"start": 14.398,
+"end": 14.513
+},
+{
+"text": "un",
+"start": 14.523,
+"end": 14.617
+},
+{
+"text": "edificio",
+"start": 14.628,
+"end": 15.002
+},
+{
+"text": "de",
+"start": 15.013,
+"end": 15.086
+},
+{
+"text": "cuarenta",
+"start": 15.096,
+"end": 15.419
+},
+{
+"text": "pisos.",
+"start": 15.43,
+"end": 15.93
+},
+{
+"text": "Y",
+"start": 16.18,
+"end": 16.232
+},
+{
+"text": "se",
+"start": 16.242,
+"end": 16.357
+},
+{
+"text": "pasa",
+"start": 16.367,
+"end": 16.565
+},
+{
+"text": "veinticuatro",
+"start": 16.575,
+"end": 17.065
+},
+{
+"text": "segundos",
+"start": 17.075,
+"end": 17.482
+},
+{
+"text": "en",
+"start": 17.492,
+"end": 17.565
+},
+{
+"text": "el",
+"start": 17.575,
+"end": 17.659
+},
+{
+"text": "aire.",
+"start": 17.669,
+"end": 18.023
+},
+{
+"text": "Cae",
+"start": 18.26,
+"end": 18.411
+},
+{
+"text": "a",
+"start": 18.422,
+"end": 18.463
+},
+{
+"text": "unos",
+"start": 18.474,
+"end": 18.651
+},
+{
+"text": "cuatrocientos",
+"start": 18.661,
+"end": 19.172
+},
+{
+"text": "setenta",
+"start": 19.182,
+"end": 19.474
+},
+{
+"text": "y",
+"start": 19.484,
+"end": 19.526
+},
+{
+"text": "cinco",
+"start": 19.536,
+"end": 19.776
+},
+{
+"text": "metros:",
+"start": 19.786,
+"end": 20.172
+},
+{
+"text": "más",
+"start": 20.422,
+"end": 20.578
+},
+{
+"text": "de",
+"start": 20.588,
+"end": 20.661
+},
+{
+"text": "cuatro",
+"start": 20.672,
+"end": 20.932
+},
+{
+"text": "campos",
+"start": 20.943,
+"end": 21.255
+},
+{
+"text": "de",
+"start": 21.265,
+"end": 21.349
+},
+{
+"text": "fútbol",
+"start": 21.359,
+"end": 21.63
+},
+{
+"text": "seguidos.",
+"start": 21.64,
+"end": 22.182
+},
+{
+"text": "Y",
+"start": 22.43,
+"end": 22.471
+},
+{
+"text": "no",
+"start": 22.482,
+"end": 22.586
+},
+{
+"text": "es",
+"start": 22.596,
+"end": 22.69
+},
+{
+"text": "ciencia",
+"start": 22.7,
+"end": 22.982
+},
+{
+"text": "ficción:",
+"start": 22.992,
+"end": 23.409
+},
+{
+"text": "en",
+"start": 23.628,
+"end": 23.69
+},
+{
+"text": "mil",
+"start": 23.7,
+"end": 23.825
+},
+{
+"text": "novecientos",
+"start": 23.836,
+"end": 24.273
+},
+{
+"text": "setenta",
+"start": 24.284,
+"end": 24.565
+},
+{
+"text": "y",
+"start": 24.575,
+"end": 24.627
+},
+{
+"text": "uno,",
+"start": 24.638,
+"end": 24.836
+},
+{
+"text": "un",
+"start": 25.065,
+"end": 25.138
+},
+{
+"text": "astronauta",
+"start": 25.148,
+"end": 25.617
+},
+{
+"text": "ya",
+"start": 25.628,
+"end": 25.732
+},
+{
+"text": "jugó",
+"start": 25.742,
+"end": 25.982
+},
+{
+"text": "al",
+"start": 25.992,
+"end": 26.065
+},
+{
+"text": "golf",
+"start": 26.075,
+"end": 26.305
+},
+{
+"text": "allí.",
+"start": 26.315,
+"end": 26.607
+},
+{
+"text": "¿Tú",
+"start": 26.86,
+"end": 26.916
+},
+{
+"text": "jugarías",
+"start": 26.927,
+"end": 27.354
+},
+{
+"text": "un",
+"start": 27.364,
+"end": 27.447
+},
+{
+"text": "partido",
+"start": 27.458,
+"end": 27.76
+},
+{
+"text": "en",
+"start": 27.77,
+"end": 27.822
+},
+{
+"text": "la",
+"start": 27.833,
+"end": 27.895
+},
+{
+"text": "Luna?",
+"start": 27.906,
+"end": 28.239
+},
+{
+"text": "Sí",
+"start": 28.63,
+"end": 28.78
+},
+{
+"text": "o",
+"start": 28.791,
+"end": 28.853
+},
+{
+"text": "no.",
+"start": 28.864,
+"end": 29.166
+}
+]

@@ -1,0 +1,14 @@
+{
+ "titulo": "¿Y si chutaras un balón en la Luna?",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si chutaras un balón en la Luna?", "clave": ["balón", "Luna"], "cortes": {"balón": "split"}},
+  {"id": "grav", "texto": "Allí la gravedad es seis veces más débil. Y no hay aire que lo frene.", "clave": ["seis", "débil", "aire"], "cortes": {"hay": "split"}},
+  {"id": "kick", "texto": "Chutas a cien kilómetros por hora, con un ángulo de cuarenta y cinco grados.", "clave": ["cien", "cuarenta", "cinco"], "cortes": {"ángulo": "split"}},
+  {"id": "earth", "texto": "En la Tierra, sin contar el aire, caería a unos ochenta metros.", "clave": ["Tierra", "ochenta"], "cortes": {"caería": "split"}},
+  {"id": "up", "texto": "En la Luna sube a ciento veinte metros, más alto que un edificio de cuarenta pisos.", "clave": ["ciento", "veinte", "cuarenta"], "cortes": {"edificio": "split"}},
+  {"id": "air", "texto": "Y se pasa veinticuatro segundos en el aire.", "clave": ["veinticuatro", "segundos"], "cortes": {"segundos": "split"}},
+  {"id": "land", "texto": "Cae a unos cuatrocientos setenta y cinco metros: más de cuatro campos de fútbol seguidos.", "clave": ["cuatrocientos", "setenta", "cuatro", "campos"], "cortes": {"campos": "split"}},
+  {"id": "golf", "texto": "Y no es ciencia ficción: en mil novecientos setenta y uno, un astronauta ya jugó al golf allí.", "clave": ["astronauta", "golf"], "cortes": {"astronauta": "split"}},
+  {"id": "loop", "texto": "¿Tú jugarías un partido en la Luna? Sí o no.", "clave": ["Luna", "Sí", "no"]}
+ ]
+}

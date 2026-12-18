@@ -453,13 +453,13 @@
   "titulo": "¿Y si chutaras un balón en la Luna?",
   "idea": "¿Y si chutaras un balón en la Luna? A 100 km/h y con 45 grados volaría unos 475 metros, más de cuatro campos seguidos. (Cálculo: alcance = v²/g con g de la Luna 1,62 m/s² y 27,8 m/s → ~476 m; un campo mide ~105 m.)",
   "fuente": "",
-  "estado": "montando",
-  "video_url": "",
-  "caption": "",
+  "estado": "listo",
+  "video_url": "https://raw.githubusercontent.com/victorfermuz-jpg/reels-nolosabias/media/2026-12-18/fut-29-chutar-en-la-luna.mp4",
+  "caption": "¿Y si chutaras un balón en la Luna? ⚽🌕\nCon seis veces menos gravedad y sin aire que lo frene, un chut a 100 km/h subiría 120 metros, pasaría 24 segundos en el aire y caería a unos 475 metros: más de cuatro campos seguidos. En la Tierra se quedaría en unos 80.\n¿Tú jugarías un partido en la Luna? 🅰️ sí, ya / 🅱️ ni loco\n#futbol #football #curiosidadesdelfutbol #datoscuriosos #futboleros",
   "titulo_yt": "",
   "media_id": "",
   "youtube_id": "",
-  "nota": "recuperación 13:05"
+  "nota": "30,4 s; 9 escenas; voz Álvaro 1.2; recuperación 13:05. Cálculo sin aire: alcance v²/g (27,8 m/s, g Luna 1,62) ≈ 476 m; altura máx. ≈ 119 m; vuelo 2v·sen45/g ≈ 24 s; Tierra ≈ 79 m. Golf en la Luna: Apolo 14, 1971. Nuevos dibujos en futbol.py: astronaut, golf_club, building, angle_marker, mini_pitch."
  },
  {
   "n": 30,

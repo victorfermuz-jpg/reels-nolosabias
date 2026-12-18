@@ -2,7 +2,7 @@
 Uso en build.py:  import art as A, futbol as F   (los dos están en motor/).
 Personajes (mismas ids que A.character: #<cid>-head, #<cid>-f<i>, .eyes): F.player(cid, shirt, n=dorsal, pelo="corto"|"rizos"|""),
 F.referee(cid), F.keeper(cid), F.police(cid) (policía de casco alto). Brazos de art.ARMS: down, hips, point, up, hold, torch, chin, ears (tapándose los oídos). Objetos: ball, goal, red_card, held_card (tarjeta en la mano del árbitro, extra_front con arms="up"), whistle, scoreboard, trophy, shrimp, scale_weigh, bandage, week_bar (días 1-7),
-shrimp_pile (montón de gambas), money_bag, boat (barca de pesca), crutch (muleta), foot (pie con ampollas), zzz (sueño), brick_phone (móvil ladrillo, toy=True con etiqueta JUGUETE), microphone, sound_waves (ruido fuerte), stopwatch (cronómetro con cifra), speech_bubble (bocadillo de taco).
+shrimp_pile (montón de gambas), money_bag, boat (barca de pesca), crutch (muleta), foot (pie con ampollas), zzz (sueño), brick_phone (móvil ladrillo, toy=True con etiqueta JUGUETE), microphone, sound_waves (ruido fuerte), stopwatch (cronómetro con cifra), speech_bubble (bocadillo de taco), astronaut (traje + casco burbuja), golf_club, building (edificio alto), angle_marker (ángulo de tiro), mini_pitch (campo desde arriba con número).
 Fondos: bg_pitch (día/noche), bg_stadium, bg_harbor (puerto de isla), bg_moon, bg_xray, fog (capa encima). Si te falta algo, añádelo aquí (no en build.py).
 """
 import math
@@ -354,3 +354,61 @@ def speech_bubble(text="¡#@%&!", w=520, color="#fff", txt_color="#E53935"):
              f'fill="{color}" stroke="{INK}" stroke-width="{SW}" stroke-linejoin="round"/>'
              f'<text x="260" y="152" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="96" fill="{txt_color}" stroke="{INK}" stroke-width="4" paint-order="stroke">{text}</text>')
     return svg(inner, "0 0 520 290", w, int(w * 290 / 520))
+
+
+# ---------- espacio / física (18-dic, chutar en la Luna) ----------
+def astronaut(cid, exprs=("neutral",), arms="down", w=400, suit="#ECEFF1", extra_front=""):
+    """Astronauta genérico: traje blanco, mochila y casco de burbuja (la cara se ve a través). Mismas ids que A.character."""
+    pack = f'<rect x="110" y="330" width="180" height="200" rx="26" fill="#B0BEC5" stroke="{INK}" stroke-width="{SW}"/>'
+    bubble = (f'<g style="pointer-events:none"><circle cx="200" cy="195" r="168" fill="#B3E5FC" opacity=".22"/>'
+              f'<circle cx="200" cy="195" r="168" fill="none" stroke="{INK}" stroke-width="{SW}"/>'
+              f'<circle cx="200" cy="195" r="160" fill="none" stroke="#fff" stroke-width="6" opacity=".6"/>'
+              '<path d="M90 120 q40 -70 110 -80" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity=".75"/>'
+              f'<rect x="150" y="344" width="100" height="26" rx="10" fill="#90A4AE" stroke="{INK}" stroke-width="7"/></g>')
+    panel = (f'<rect x="168" y="400" width="64" height="44" rx="8" fill="#455A64" stroke="{INK}" stroke-width="6"/>'
+             '<circle cx="186" cy="422" r="7" fill="#E53935"/><circle cx="212" cy="422" r="7" fill="#43A047"/>')
+    return character(cid, hat_kind="", shirt=suit, exprs=exprs, arms=arms, w=w, extra_back=pack,
+                     extra_front=panel + bubble + extra_front)
+
+
+def golf_club(w=120):
+    """Palo de golf (para extra_front con arms="hold" o suelto)."""
+    inner = (f'<path d="M60 10 L60 300" stroke="{INK}" stroke-width="16" stroke-linecap="round"/>'
+             f'<path d="M60 10 L60 300" stroke="#B0BEC5" stroke-width="8" stroke-linecap="round"/>'
+             f'<path d="M52 296 h60 q14 0 10 16 l-4 10 h-66z" fill="#78909C" stroke="{INK}" stroke-width="7" stroke-linejoin="round"/>'
+             f'<rect x="50" y="6" width="20" height="70" rx="8" fill="#212121"/>')
+    return svg(inner, "0 0 140 330", w, int(w * 330 / 140))
+
+
+def building(cid="bld", w=300, floors=14, color="#5C6BC0"):
+    """Edificio alto con ventanas (para comparar alturas). Alto = w*3,2."""
+    h = 960
+    win = "".join(f'<rect x="{30+c*62}" y="{40+r*(h-80)//floors}" width="40" height="{max(14,(h-80)//floors-22)}" rx="4" fill="#FFF59D" stroke="{INK}" stroke-width="4"/>'
+                  for r in range(floors) for c in range(4))
+    inner = (f'<rect x="8" y="8" width="284" height="{h-16}" rx="10" fill="{color}" stroke="{INK}" stroke-width="{SW}"/>{win}'
+             f'<path d="M120 8 V-40 M180 8 V-60" stroke="{INK}" stroke-width="8"/>')
+    return svg(inner, "0 -70 300 1030", w, int(w * 1030 / 300))
+
+
+def angle_marker(deg=45, w=420, label="45°"):
+    """Ángulo de tiro: suelo + línea inclinada + arco y cifra. Línea inclinada = #ang-l (anímala con scaleX)."""
+    a = math.radians(deg)
+    x2, y2 = 40 + 340 * math.cos(a), 360 - 340 * math.sin(a)
+    ax, ay = 40 + 150 * math.cos(a), 360 - 150 * math.sin(a)
+    inner = (f'<path d="M40 360 H400" stroke="{INK}" stroke-width="22" stroke-linecap="round"/><path d="M40 360 H400" stroke="#fff" stroke-width="10" stroke-linecap="round"/>'
+             f'<path d="M40 360 L{x2:.0f} {y2:.0f}" stroke="{INK}" stroke-width="22" stroke-linecap="round"/>'
+             f'<path d="M40 360 L{x2:.0f} {y2:.0f}" stroke="#FFD23F" stroke-width="10" stroke-linecap="round" stroke-dasharray="26 16"/>'
+             f'<path d="M190 360 A150 150 0 0 0 {ax:.0f} {ay:.0f}" fill="none" stroke="#FF5A4E" stroke-width="10"/>'
+             f'<text x="250" y="320" font-family="Nunito" font-weight="900" font-size="64" fill="#fff" stroke="{INK}" stroke-width="10" paint-order="stroke">{label}</text>')
+    return svg(inner, "0 0 420 400", w, int(w * 400 / 420))
+
+
+def mini_pitch(n=1, w=760):
+    """Campo visto desde arriba, apaisado, con un número (para «N campos seguidos»)."""
+    inner = (f'<rect x="6" y="6" width="748" height="168" rx="10" fill="{GRASS2}" stroke="{INK}" stroke-width="{SW}"/>'
+             + "".join(f'<rect x="{12+k*92}" y="12" width="46" height="156" fill="{GRASS1}"/>' for k in range(8))
+             + '<rect x="20" y="20" width="720" height="140" fill="none" stroke="#fff" stroke-width="6"/>'
+             '<path d="M380 20 V160" stroke="#fff" stroke-width="6"/><circle cx="380" cy="90" r="34" fill="none" stroke="#fff" stroke-width="6"/>'
+             '<rect x="20" y="50" width="70" height="80" fill="none" stroke="#fff" stroke-width="6"/><rect x="670" y="50" width="70" height="80" fill="none" stroke="#fff" stroke-width="6"/>'
+             f'<text x="380" y="118" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="80" fill="#FFD23F" stroke="{INK}" stroke-width="10" paint-order="stroke">{n}</text>')
+    return svg(inner, "0 0 760 180", w, int(w * 180 / 760))

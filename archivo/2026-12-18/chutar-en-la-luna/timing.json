@@ -1,0 +1,567 @@
+{
+ "scenes": [
+  [
+   "s01",
+   "hook",
+   0,
+   1.94,
+   {
+    "split": 0.479
+   }
+  ],
+  [
+   "s02",
+   "grav",
+   1.94,
+   3.43,
+   {
+    "split": 0.694
+   }
+  ],
+  [
+   "s03",
+   "kick",
+   5.37,
+   3.44,
+   {
+    "split": 0.545
+   }
+  ],
+  [
+   "s04",
+   "earth",
+   8.81,
+   3.36,
+   {
+    "split": 0.544
+   }
+  ],
+  [
+   "s05",
+   "up",
+   12.17,
+   3.89,
+   {
+    "split": 0.632
+   }
+  ],
+  [
+   "s06",
+   "air",
+   16.06,
+   2.08,
+   {
+    "split": 0.488
+   }
+  ],
+  [
+   "s07",
+   "land",
+   18.14,
+   4.17,
+   {
+    "split": 0.672
+   }
+  ],
+  [
+   "s08",
+   "golf",
+   22.31,
+   4.43,
+   {
+    "split": 0.641
+   }
+  ],
+  [
+   "s09",
+   "loop",
+   26.74,
+   3.63,
+   {}
+  ]
+ ],
+ "caps": [
+  [
+   "¿Y si chutaras",
+   0.3,
+   0.836,
+   [
+    "balón",
+    "Luna"
+   ]
+  ],
+  [
+   "un balón en",
+   0.836,
+   1.242,
+   [
+    "balón",
+    "Luna"
+   ]
+  ],
+  [
+   "la Luna?",
+   1.242,
+   2.06,
+   [
+    "balón",
+    "Luna"
+   ]
+  ],
+  [
+   "Allí la gravedad",
+   2.06,
+   2.715,
+   [
+    "seis",
+    "débil",
+    "aire"
+   ]
+  ],
+  [
+   "es seis veces",
+   2.715,
+   3.32,
+   [
+    "seis",
+    "débil",
+    "aire"
+   ]
+  ],
+  [
+   "más débil.",
+   3.32,
+   4.13,
+   [
+    "seis",
+    "débil",
+    "aire"
+   ]
+  ],
+  [
+   "Y no hay",
+   4.13,
+   4.437,
+   [
+    "seis",
+    "débil",
+    "aire"
+   ]
+  ],
+  [
+   "aire que lo",
+   4.437,
+   4.822,
+   [
+    "seis",
+    "débil",
+    "aire"
+   ]
+  ],
+  [
+   "frene.",
+   4.822,
+   5.49,
+   [
+    "seis",
+    "débil",
+    "aire"
+   ]
+  ],
+  [
+   "Chutas a cien",
+   5.49,
+   6.025,
+   [
+    "cien",
+    "cuarenta",
+    "cinco"
+   ]
+  ],
+  [
+   "kilómetros por",
+   6.025,
+   6.598,
+   [
+    "cien",
+    "cuarenta",
+    "cinco"
+   ]
+  ],
+  [
+   "hora,",
+   6.598,
+   6.984,
+   [
+    "cien",
+    "cuarenta",
+    "cinco"
+   ]
+  ],
+  [
+   "con un ángulo",
+   6.984,
+   7.494,
+   [
+    "cien",
+    "cuarenta",
+    "cinco"
+   ]
+  ],
+  [
+   "de cuarenta y",
+   7.494,
+   7.942,
+   [
+    "cien",
+    "cuarenta",
+    "cinco"
+   ]
+  ],
+  [
+   "cinco grados.",
+   7.942,
+   8.93,
+   [
+    "cien",
+    "cuarenta",
+    "cinco"
+   ]
+  ],
+  [
+   "En la Tierra,",
+   8.93,
+   9.638,
+   [
+    "Tierra",
+    "ochenta"
+   ]
+  ],
+  [
+   "sin contar el",
+   9.638,
+   10.159,
+   [
+    "Tierra",
+    "ochenta"
+   ]
+  ],
+  [
+   "aire,",
+   10.159,
+   10.638,
+   [
+    "Tierra",
+    "ochenta"
+   ]
+  ],
+  [
+   "caería a unos",
+   10.638,
+   11.242,
+   [
+    "Tierra",
+    "ochenta"
+   ]
+  ],
+  [
+   "ochenta metros.",
+   11.242,
+   12.29,
+   [
+    "Tierra",
+    "ochenta"
+   ]
+  ],
+  [
+   "En la Luna",
+   12.29,
+   12.648,
+   [
+    "ciento",
+    "veinte",
+    "cuarenta"
+   ]
+  ],
+  [
+   "sube a ciento",
+   12.648,
+   13.18,
+   [
+    "ciento",
+    "veinte",
+    "cuarenta"
+   ]
+  ],
+  [
+   "veinte metros,",
+   13.18,
+   13.982,
+   [
+    "ciento",
+    "veinte",
+    "cuarenta"
+   ]
+  ],
+  [
+   "más alto que",
+   13.982,
+   14.523,
+   [
+    "ciento",
+    "veinte",
+    "cuarenta"
+   ]
+  ],
+  [
+   "un edificio de",
+   14.523,
+   15.096,
+   [
+    "ciento",
+    "veinte",
+    "cuarenta"
+   ]
+  ],
+  [
+   "cuarenta pisos.",
+   15.096,
+   16.18,
+   [
+    "ciento",
+    "veinte",
+    "cuarenta"
+   ]
+  ],
+  [
+   "Y se pasa",
+   16.18,
+   16.575,
+   [
+    "veinticuatro",
+    "segundos"
+   ]
+  ],
+  [
+   "veinticuatro",
+   16.575,
+   17.075,
+   [
+    "veinticuatro",
+    "segundos"
+   ]
+  ],
+  [
+   "segundos en el",
+   17.075,
+   17.669,
+   [
+    "veinticuatro",
+    "segundos"
+   ]
+  ],
+  [
+   "aire.",
+   17.669,
+   18.26,
+   [
+    "veinticuatro",
+    "segundos"
+   ]
+  ],
+  [
+   "Cae a unos",
+   18.26,
+   18.661,
+   [
+    "cuatrocientos",
+    "setenta",
+    "cuatro",
+    "campos"
+   ]
+  ],
+  [
+   "cuatrocientos",
+   18.661,
+   19.182,
+   [
+    "cuatrocientos",
+    "setenta",
+    "cuatro",
+    "campos"
+   ]
+  ],
+  [
+   "setenta y cinco",
+   19.182,
+   19.786,
+   [
+    "cuatrocientos",
+    "setenta",
+    "cuatro",
+    "campos"
+   ]
+  ],
+  [
+   "metros:",
+   19.786,
+   20.422,
+   [
+    "cuatrocientos",
+    "setenta",
+    "cuatro",
+    "campos"
+   ]
+  ],
+  [
+   "más de cuatro",
+   20.422,
+   20.943,
+   [
+    "cuatrocientos",
+    "setenta",
+    "cuatro",
+    "campos"
+   ]
+  ],
+  [
+   "campos de fútbol",
+   20.943,
+   21.64,
+   [
+    "cuatrocientos",
+    "setenta",
+    "cuatro",
+    "campos"
+   ]
+  ],
+  [
+   "seguidos.",
+   21.64,
+   22.43,
+   [
+    "cuatrocientos",
+    "setenta",
+    "cuatro",
+    "campos"
+   ]
+  ],
+  [
+   "Y no es",
+   22.43,
+   22.7,
+   [
+    "astronauta",
+    "golf"
+   ]
+  ],
+  [
+   "ciencia ficción:",
+   22.7,
+   23.628,
+   [
+    "astronauta",
+    "golf"
+   ]
+  ],
+  [
+   "en mil",
+   23.628,
+   23.836,
+   [
+    "astronauta",
+    "golf"
+   ]
+  ],
+  [
+   "novecientos",
+   23.836,
+   24.284,
+   [
+    "astronauta",
+    "golf"
+   ]
+  ],
+  [
+   "setenta y uno,",
+   24.284,
+   25.065,
+   [
+    "astronauta",
+    "golf"
+   ]
+  ],
+  [
+   "un astronauta ya",
+   25.065,
+   25.742,
+   [
+    "astronauta",
+    "golf"
+   ]
+  ],
+  [
+   "jugó al golf",
+   25.742,
+   26.315,
+   [
+    "astronauta",
+    "golf"
+   ]
+  ],
+  [
+   "allí.",
+   26.315,
+   26.86,
+   [
+    "astronauta",
+    "golf"
+   ]
+  ],
+  [
+   "¿Tú jugarías un",
+   26.86,
+   27.458,
+   [
+    "Luna",
+    "Sí",
+    "no"
+   ]
+  ],
+  [
+   "partido en la",
+   27.458,
+   27.906,
+   [
+    "Luna",
+    "Sí",
+    "no"
+   ]
+  ],
+  [
+   "Luna?",
+   27.906,
+   28.63,
+   [
+    "Luna",
+    "Sí",
+    "no"
+   ]
+  ],
+  [
+   "Sí o no.",
+   28.63,
+   29.246,
+   [
+    "Luna",
+    "Sí",
+    "no"
+   ]
+  ]
+ ],
+ "total": 30.37,
+ "voice": "assets/voice.wav",
+ "music": "assets/music.wav",
+ "music_vol": 0.12,
+ "voice_dur": 29.39
+}
