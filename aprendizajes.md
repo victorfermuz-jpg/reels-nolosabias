@@ -75,7 +75,7 @@ Actualizado 18-dic-2026, 16:35 (Windsor con caché de 22 min: cifras de las ~16:
 - (18-dic, uñas) Si giras `A.bg_spiral` (rotation), ponle `scale:1.7` en el from y el to: si no, salen esquinas negras.
 - (18-dic, uñas) Un objeto en la mano `"up"` de `A.character` queda pegado a la cara: usa la mano `"point"` (372,318) y, si sobresale del SVG, `style="overflow:visible"`.
 
-## Datos (actualizado 18-dic-2026, 16:10)
+## Datos (actualizado 18-dic-2026, 17:10; cifras de las ~16:08 por caché de Windsor)
 
 ### Ranking Instagram (@nolosabias240)
 | # | reel | dur. | views | alcance | ver medio | retención | skip 3 s | likes/coment./guard./compart. |
@@ -84,7 +84,8 @@ Actualizado 18-dic-2026, 16:35 (Windsor con caché de 22 min: cifras de las ~16:
 | 2 | La miel que no caduca (17-dic, 15:42) | 63,8 s | 319 | 239 | 21,5 s | 34 % | 37,2 % | 5 / 0 / 0 / 0 (24 h) |
 | 3 | ¿Y si te quedas encerrado en el ascensor? (18-dic, 11:05) | 34,5 s | 183 | 152 | 14,3 s | 41 % | 30,5 % | 2 / 0 / 0 / 0 (5 h) |
 | 4 | ¿Y si te pasas 2 meses en cama? (18-dic, 13:05) | 33,6 s | 170 | 138 | 16,3 s | 48 % | 33,1 % | 3 / 0 / 0 / 0 (3 h) |
-| 5 | ¿Qué pasa si nace un bebé en pleno vuelo? (18-dic, 16:04) | 34,1 s | 0 | – | – | – | – | recién publicado |
+| 5 | ¿Qué pasa si nace un bebé en pleno vuelo? (18-dic, 16:04) | 34,1 s | 0 | – | – | – | – | sin datos aún (caché 1 h) |
+| 6 | ¿Y si te aguantas un estornudo? (18-dic, 17:06) | 32,9 s | – | – | – | – | – | recién publicado (iba a las 15:00) |
 
 **Japón es el mejor reel de la cuenta**: en 4 h supera a la miel en 24 h, y retiene el 59 % (la gente ve 20 de 34 s).
 Es el único con un compartido. Lo que tiene distinto: tema de «cómo era vivir en otra época», muy visual (cara sin
@@ -120,6 +121,8 @@ Sin datos a 18-dic 16:10 (0 filas en 14 días; la analítica de YouTube tarda 24
 7. Mantener: palabra clave en amarillo, plano nuevo cada 1,5-2 s, voz 1.2.
 
 ## Qué mirar en el próximo análisis
+- 17:10: Windsor solo daba caché (1 h con date_from/date_to, 5 h con 14 días): ninguna cifra nueva desde las 16:08.
+  Quedan 5 «listo» atrasados (16-20 h) con una publicación por hora: el de las 20 h no saldrá hoy si no se recupera alguno.
 - Bebé en pleno vuelo (gancho «¿Qué pasa si...?», no 2.ª persona) frente a los «¿Y si tú...?».
 - ¿Algún otro reel pasa de 300 views en 4 h como Japón? Si los de hoy se quedan en ~180, el tema pesa más que el gancho.
 - Primer comentario o guardado.
