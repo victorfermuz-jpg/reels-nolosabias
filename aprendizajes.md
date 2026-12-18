@@ -58,46 +58,47 @@ pregunta fácil A/B al final. En el próximo análisis compara skip y ver medio 
 - (18-dic) `confetti()` con `opacity:1` en el «from» se pinta desde el primer fotograma de la escena: añade `immediateRender:false` al fromTo.
 - (18-dic) El reloj de `F.scoreboard` a w 560 no se lee: marcador con reloj siempre a w 860.
 
-## Datos (actualizado 18-dic-2026, 12:08)
+## Datos (actualizado 18-dic-2026, 13:10)
 
 ### Ranking Instagram (@nolosabias240)
 | # | reel | dur. | views | alcance | ver medio | retención | skip 3 s | likes/coment./guard./compart. |
 |---|---|---|---|---|---|---|---|---|
-| 1 | La miel que no caduca (17-dic, 15:42) | 63,8 s | 287 | 216 | 21,6 s | 34 % | 36,5 % | 5 / 0 / 0 / 0 |
-| 2 | ¿Y si te quedas encerrado en el ascensor? (18-dic, 11:05) | 34,5 s | 2 | 1 | – | – | – | 0 / 0 / 0 / 0 (1 h) |
-| 3 | ¿Y si nacieras noble en el Japón antiguo? (18-dic, 12:05) | 33,6 s | 0 | 0 | – | – | – | recién publicado |
+| 1 | La miel que no caduca (17-dic, 15:42) | 63,8 s | 291 | 220 | 21,4 s | 34 % | 37,0 % | 5 / 0 / 0 / 0 |
+| 2 | ¿Y si te quedas encerrado en el ascensor? (18-dic, 11:05) | 34,5 s | 160 | 132 | 14,1 s | **41 %** | 29,5 % | 2 / 0 / 0 / 0 (2 h) |
+| 3 | ¿Y si nacieras noble en el Japón antiguo? (18-dic, 12:05) | 33,6 s | 143 | 48 | 14,4 s | **43 %** | **17,4 %** | 2 / 0 / 0 / 0 (1 h) |
+| 4 | ¿Y si te pagan por estar 2 meses en cama? (18-dic, 13:05) | 33,6 s | 0 | 0 | – | – | – | recién publicado |
 
-Solo hay 1 reel con datos: conclusiones provisionales. Evolución miel: 17-dic 17:10 → 79 views, skip 39,7 %;
-19:05 → 204, skip 34,5 %; 20:05 → 213, skip 37,0 %; 18-dic 11:08 → 283 views, skip 37,3 %, ver medio 21,4 s.
-De noche sumó +70 views (≈ +4/h); 12:08 → 287, skip 36,5 %. El reel ya vive de la cola larga. El skip se ha asentado en ~37 %:
-1 de cada 3 se va en 3 s. Es la referencia que deben batir los «¿Y si...?» de hoy. Windsor: con force_refresh devuelve caché vieja; pide con date_from/date_to sin force_refresh.
-Ojo (12:08): el ascensor lleva solo 2 views y 1 de alcance tras 1 h (la miel tenía 79 a las 1,5 h). Puede ser retraso de
-Instagram al contar; si a las 15:00 sigue <20 views, revisar si los reels se están repartiendo (cuenta nueva, 3 reels/día).
+**Los «¿Y si...?» cortos funcionan mejor que la miel**: skip de 37 % → 29,5 % y 17,4 %; retención de 34 % → 41-43 %.
+Japón: 143 views con solo 48 de alcance (≈3 views por persona) → la gente lo **vuelve a ver**: el bucle final funciona.
+Ascensor: en 2 h ya tiene el 55 % de las views que la miel en 21 h. (A las 12:08 Windsor daba 2 views: era caché.)
+Windsor: ahora **force_refresh sí trae datos frescos** (incluye el reel recién publicado); sin él, caché de ~1 h.
 
 ### YouTube (canal "En este pueblo")
-Sin datos todavía a 18-dic 12:08 (0 filas en 14 días; la analítica de YouTube tarda 24-72 h). Revisar la curva de retención del vídeo de las casas
-en cuanto aparezca.
+Sin datos a 18-dic 13:10 (0 filas en 14 días; la analítica de YouTube tarda 24-72 h). Revisar la curva de retención en cuanto aparezca.
 
 ### Dónde se va la gente
-- Miel: 1 de cada 3 se va en los 3 primeros segundos (skip 37,3 % el 18-dic; 34,5-39,7 % antes). El gancho empezaba con una escena
-  ("Abres una tumba egipcia de hace tres mil años...") y tardaba ~5 s en llegar a lo sorprendente
-  ("te la podrías comer").
-- De media se ve 21 s: la gente se va entre el "¿Cómo es posible?" / "Primero: casi no tiene agua",
-  es decir, cuando empieza la explicación.
+- Miel: skip 37 %; el gancho tardaba ~5 s en llegar a lo sorprendente. Ver medio 21 s = justo al empezar la explicación.
+- Ascensor (ver medio 14,1 s): a los 13-15 s dice «Pulsa la alarma. Grita. Nadie viene.» Es la parte de
+  «contar lo que hace» después del tirón (11-13 s): tres frases de relleno seguidas sin dato nuevo.
+- Japón (ver medio 14,4 s): a los 12-15 s dice «Pero falta lo mejor: sonríe. Tus dientes tenían que ser negros.»
+  El «falta lo mejor» anuncia en vez de dar el dato (como el «¿Cómo es posible?» de la miel).
+- Japón tiene la mitad de skip que el ascensor: su gancho pone al espectador dentro («¿Y si nacieras...?»)
+  y a los 3 s ya hay algo raro («fuera cejas»). El ascensor gasta 2-4 s en «A Nicholas White le pasó de verdad».
 
 ## Reglas que salen de los datos
-1. (17-dic, skip 34,5-39,7 %, 37,3 % el 18-dic) **El dato sorprendente va en la primera frase, en <2 s**: "Esta miel tiene 3.000 años
-   y te la podrías comer". Nada de ambientación antes del gancho. Los temas "¿Y si...?" del 18-dic ya cumplen esto:
-   dilo literal y en el primer plano.
-2. (17-dic, ver medio 21,4 s de 63,8 s) **Duración 30-45 s**, como pidió Victor: con 64 s solo se ve un 33 %.
-   A 16-20 s ya tiene que haber salido el dato más fuerte, no solo la pregunta.
-3. (17-dic) **No anuncies la explicación** ("¿Cómo es posible? Primero..."): es justo donde se va la gente.
-   Encadena los datos como sorpresas sueltas ("Casi no tiene agua. Es tan ácida como un zumo...").
-4. (17-dic, 0 comentarios, 0 guardados, 0 compartidos con 211 de alcance) La pregunta para comentarios debe ser fácil y de opinión rápida
-   (sí/no, A o B), no abierta.
-5. Mantener: final que enlaza con el inicio (bucle) y palabra clave en amarillo; aún sin datos que lo contradigan.
+1. (17-18 dic, skip 37 % miel vs 17,4 % Japón) **El dato sorprendente en la primera frase, <2 s**, y algo raro
+   o visual antes de los 3 s. «¿Y si tú...?» en 2.ª persona funciona; tras el gancho, nada de presentar al protagonista.
+2. (18-dic, retención 41-43 % con 34 s vs 34 % con 64 s) **Duración 30-40 s**: los cortos retienen más. Mantener ~34 s.
+3. (17-18 dic, abandono a los 14 s en los dos) **A los 12-16 s mete el segundo dato más fuerte**, no acción de relleno
+   («pulsa, grita, nadie viene») ni anuncios («falta lo mejor», «¿cómo es posible?»). Di el dato directo: «Y además,
+   dientes negros.» Cada 3-4 s una cifra o rareza nueva.
+4. (18-dic, Japón 3 views/persona) **Final que enlaza con el inicio**: provoca que lo vuelvan a ver. Mantener siempre.
+5. (17-18 dic, 0 comentarios en 3 reels, también con A/B) La pregunta A/B del caption no basta: prueba a hacer la
+   pregunta **dentro del vídeo** (voz + rótulo en los 2 últimos segundos) y a fijar un comentario con ella.
+6. Mantener: palabra clave en amarillo, plano nuevo cada 1,5-2 s, voz 1.2.
 
 ## Qué mirar en el próximo análisis
-- Comparar el skip rate de los reels del 18-dic (gancho "¿Y si...?", 30-45 s; ascensor 34,5 s, Japón 33,6 s) con el 37 % de la miel y el ver medio con sus 21 s (objetivo: skip <30 %, ver medio >60 % de la duración).
-- ¿La pregunta A/B (🅰️/🅱️) del ascensor saca algún comentario? La miel lleva 0 con pregunta abierta.
+- Skip y ver medio de «dos meses en cama» (gancho «¿Y si te pagan...?», 2.ª persona) frente a Japón (17,4 %) y ascensor (29,5 %).
+- ¿Siguen los reels de hoy por encima del 40 % de retención? Objetivo: >50 % y skip <25 %.
+- Primeros comentarios o compartidos; si siguen a 0 con 5 reels, aplicar la regla 5 en los guiones de mañana.
 - Primer dato de retención de YouTube y frase en el segundo de la caída más fuerte (cruzar con archivo/).
