@@ -86,6 +86,9 @@ Actualizado 18-dic-2026, 21:05. Cifras de las 18:36: a las 21:05 Windsor solo di
 - (18-dic, uñas) Un objeto en la mano `"up"` de `A.character` queda pegado a la cara: usa la mano `"point"` (372,318) y, si sobresale del SVG, `style="overflow:visible"`.
 - (19-dic, perro y la Copa) Un perro (F.dog, más bajo que ancho) a top ≥740 queda cruzado por el subtítulo de 1080 px por el cuerpo, no por las patas: perros a top ≤700 (w 420-520).
 - (19-dic) `A.sign` con más de ~14 letras a w 960 se corta por la derecha: para frases largas usa `big` a 92 px con placa.
+- (19-dic, guerra del fútbol) Balón entre dos jugadores a top 1100 queda encima del subtítulo: balón a top ≈930 (por encima de 1080).
+- (19-dic) No voltees un personaje con `transform:scaleX(-1)`: el dorsal sale al revés («01»). Cambia los brazos en vez de voltearlo.
+- (19-dic) Si el corte de plano cae en la última palabra («prórroga»), el marcador del 2.º plano dura <1 s: corta en la cifra («tres») y deja el rótulo final para un 2.º momento (`cortes` con "b").
 
 ## Datos (actualizado 18-dic-2026, 21:10; Windsor date_from=date_to=hoy, sin caché)
 

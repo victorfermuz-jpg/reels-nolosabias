@@ -1,0 +1,546 @@
+{
+ "scenes": [
+  [
+   "s01",
+   "hook",
+   0,
+   2.81,
+   {
+    "split": 0.47
+   }
+  ],
+  [
+   "s02",
+   "real",
+   2.81,
+   3.22,
+   {
+    "split": 0.618
+   }
+  ],
+  [
+   "s03",
+   "ida",
+   6.03,
+   3.51,
+   {
+    "split": 0.575
+   }
+  ],
+  [
+   "s04",
+   "vuelta",
+   9.54,
+   2.17,
+   {}
+  ],
+  [
+   "s05",
+   "desempate",
+   11.71,
+   3.34,
+   {
+    "split": 0.394,
+    "b": 0.812
+   }
+  ],
+  [
+   "s06",
+   "tension",
+   15.05,
+   2.53,
+   {}
+  ],
+  [
+   "s07",
+   "war",
+   17.58,
+   2.81,
+   {
+    "split": 0.673
+   }
+  ],
+  [
+   "s08",
+   "name",
+   20.39,
+   2.36,
+   {
+    "split": 0.315
+   }
+  ],
+  [
+   "s09",
+   "twist",
+   22.75,
+   3.88,
+   {
+    "split": 0.443
+   }
+  ],
+  [
+   "s10",
+   "loop",
+   26.63,
+   3.98,
+   {}
+  ]
+ ],
+ "caps": [
+  [
+   "¿Y si un",
+   0.3,
+   0.581,
+   [
+    "guerra",
+    "verdad"
+   ]
+  ],
+  [
+   "partido de",
+   0.581,
+   1.018,
+   [
+    "guerra",
+    "verdad"
+   ]
+  ],
+  [
+   "fútbol acabara",
+   1.018,
+   1.654,
+   [
+    "guerra",
+    "verdad"
+   ]
+  ],
+  [
+   "en una guerra",
+   1.654,
+   2.112,
+   [
+    "guerra",
+    "verdad"
+   ]
+  ],
+  [
+   "de verdad?",
+   2.112,
+   2.93,
+   [
+    "guerra",
+    "verdad"
+   ]
+  ],
+  [
+   "Pasó en mil",
+   2.93,
+   3.361,
+   [
+    "Salvador",
+    "Honduras"
+   ]
+  ],
+  [
+   "novecientos",
+   3.361,
+   3.83,
+   [
+    "Salvador",
+    "Honduras"
+   ]
+  ],
+  [
+   "sesenta y nueve:",
+   3.83,
+   4.726,
+   [
+    "Salvador",
+    "Honduras"
+   ]
+  ],
+  [
+   "El Salvador",
+   4.726,
+   5.163,
+   [
+    "Salvador",
+    "Honduras"
+   ]
+  ],
+  [
+   "contra Honduras.",
+   5.163,
+   6.15,
+   [
+    "Salvador",
+    "Honduras"
+   ]
+  ],
+  [
+   "Eliminatoria",
+   6.15,
+   6.702,
+   [
+    "Mundial",
+    "uno",
+    "cero"
+   ]
+  ],
+  [
+   "para el Mundial.",
+   6.702,
+   7.69,
+   [
+    "Mundial",
+    "uno",
+    "cero"
+   ]
+  ],
+  [
+   "Honduras gana la",
+   7.69,
+   8.371,
+   [
+    "Mundial",
+    "uno",
+    "cero"
+   ]
+  ],
+  [
+   "ida,",
+   8.371,
+   8.809,
+   [
+    "Mundial",
+    "uno",
+    "cero"
+   ]
+  ],
+  [
+   "uno a cero.",
+   8.809,
+   9.66,
+   [
+    "Mundial",
+    "uno",
+    "cero"
+   ]
+  ],
+  [
+   "El Salvador gana",
+   9.66,
+   10.305,
+   [
+    "tres",
+    "cero"
+   ]
+  ],
+  [
+   "la vuelta,",
+   10.305,
+   10.941,
+   [
+    "tres",
+    "cero"
+   ]
+  ],
+  [
+   "tres a cero.",
+   10.941,
+   11.83,
+   [
+    "tres",
+    "cero"
+   ]
+  ],
+  [
+   "Desempate en",
+   11.83,
+   12.392,
+   [
+    "México",
+    "tres",
+    "dos"
+   ]
+  ],
+  [
+   "México:",
+   12.392,
+   13.027,
+   [
+    "México",
+    "tres",
+    "dos"
+   ]
+  ],
+  [
+   "tres a dos",
+   13.027,
+   13.465,
+   [
+    "México",
+    "tres",
+    "dos"
+   ]
+  ],
+  [
+   "para El",
+   13.465,
+   13.694,
+   [
+    "México",
+    "tres",
+    "dos"
+   ]
+  ],
+  [
+   "Salvador,",
+   13.694,
+   14.267,
+   [
+    "México",
+    "tres",
+    "dos"
+   ]
+  ],
+  [
+   "en la prórroga.",
+   14.267,
+   15.17,
+   [
+    "México",
+    "tres",
+    "dos"
+   ]
+  ],
+  [
+   "Pero los dos",
+   15.17,
+   15.565,
+   [
+    "enfrentados",
+    "antes"
+   ]
+  ],
+  [
+   "países ya",
+   15.565,
+   16.044,
+   [
+    "enfrentados",
+    "antes"
+   ]
+  ],
+  [
+   "estaban",
+   16.044,
+   16.346,
+   [
+    "enfrentados",
+    "antes"
+   ]
+  ],
+  [
+   "enfrentados",
+   16.346,
+   16.857,
+   [
+    "enfrentados",
+    "antes"
+   ]
+  ],
+  [
+   "desde antes.",
+   16.857,
+   17.7,
+   [
+    "enfrentados",
+    "antes"
+   ]
+  ],
+  [
+   "Semanas después",
+   17.7,
+   18.455,
+   [
+    "guerra",
+    "cien",
+    "horas"
+   ]
+  ],
+  [
+   "estalló la",
+   18.455,
+   18.84,
+   [
+    "guerra",
+    "cien",
+    "horas"
+   ]
+  ],
+  [
+   "guerra.",
+   18.84,
+   19.47,
+   [
+    "guerra",
+    "cien",
+    "horas"
+   ]
+  ],
+  [
+   "Duró cien horas.",
+   19.47,
+   20.51,
+   [
+    "guerra",
+    "cien",
+    "horas"
+   ]
+  ],
+  [
+   "Un periodista la",
+   20.51,
+   21.134,
+   [
+    "guerra",
+    "fútbol"
+   ]
+  ],
+  [
+   "bautizó como la",
+   21.134,
+   21.79,
+   [
+    "guerra",
+    "fútbol"
+   ]
+  ],
+  [
+   "guerra del",
+   21.79,
+   22.155,
+   [
+    "guerra",
+    "fútbol"
+   ]
+  ],
+  [
+   "fútbol.",
+   22.155,
+   22.87,
+   [
+    "guerra",
+    "fútbol"
+   ]
+  ],
+  [
+   "¿Y en el",
+   22.87,
+   23.099,
+   [
+    "tres",
+    "ni",
+    "gol"
+   ]
+  ],
+  [
+   "Mundial?",
+   23.099,
+   23.99,
+   [
+    "tres",
+    "ni",
+    "gol"
+   ]
+  ],
+  [
+   "El Salvador",
+   23.99,
+   24.469,
+   [
+    "tres",
+    "ni",
+    "gol"
+   ]
+  ],
+  [
+   "perdió los tres",
+   24.469,
+   25.073,
+   [
+    "tres",
+    "ni",
+    "gol"
+   ]
+  ],
+  [
+   "partidos sin",
+   25.073,
+   25.604,
+   [
+    "tres",
+    "ni",
+    "gol"
+   ]
+  ],
+  [
+   "marcar ni un",
+   25.604,
+   26.177,
+   [
+    "tres",
+    "ni",
+    "gol"
+   ]
+  ],
+  [
+   "gol.",
+   26.177,
+   26.75,
+   [
+    "tres",
+    "ni",
+    "gol"
+   ]
+  ],
+  [
+   "Para mí,",
+   26.75,
+   27.327,
+   [
+    "chispa"
+   ]
+  ],
+  [
+   "el fútbol solo",
+   27.327,
+   27.952,
+   [
+    "chispa"
+   ]
+  ],
+  [
+   "fue la chispa.",
+   27.952,
+   28.89,
+   [
+    "chispa"
+   ]
+  ],
+  [
+   "¿Y para ti?",
+   28.89,
+   29.49,
+   [
+    "chispa"
+   ]
+  ]
+ ],
+ "total": 30.61,
+ "voice": "assets/voice.wav",
+ "music": "assets/music.wav",
+ "music_vol": 0.12,
+ "voice_dur": 29.82
+}

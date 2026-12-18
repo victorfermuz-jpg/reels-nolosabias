@@ -1,0 +1,15 @@
+{
+ "titulo": "La guerra del fútbol",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si un partido de fútbol acabara en una guerra de verdad?", "clave": ["guerra", "verdad"], "cortes": {"acabara": "split"}},
+  {"id": "real", "texto": "Pasó en mil novecientos sesenta y nueve: El Salvador contra Honduras.", "clave": ["Salvador", "Honduras"], "cortes": {"Salvador": "split"}},
+  {"id": "ida", "texto": "Eliminatoria para el Mundial. Honduras gana la ida, uno a cero.", "clave": ["Mundial", "uno", "cero"], "cortes": {"gana": "split"}},
+  {"id": "vuelta", "texto": "El Salvador gana la vuelta, tres a cero.", "clave": ["tres", "cero"]},
+  {"id": "desempate", "texto": "Desempate en México: tres a dos para El Salvador, en la prórroga.", "clave": ["México", "tres", "dos"], "cortes": {"tres": "split", "prórroga": "b"}},
+  {"id": "tension", "texto": "Pero los dos países ya estaban enfrentados desde antes.", "clave": ["enfrentados", "antes"]},
+  {"id": "war", "texto": "Semanas después estalló la guerra. Duró cien horas.", "clave": ["guerra", "cien", "horas"], "cortes": {"Duró": "split"}},
+  {"id": "name", "texto": "Un periodista la bautizó como la guerra del fútbol.", "clave": ["guerra", "fútbol"], "cortes": {"bautizó": "split"}},
+  {"id": "twist", "texto": "¿Y en el Mundial? El Salvador perdió los tres partidos sin marcar ni un gol.", "clave": ["tres", "ni", "gol"], "cortes": {"perdió": "split"}},
+  {"id": "loop", "texto": "Para mí, el fútbol solo fue la chispa. ¿Y para ti?", "clave": ["chispa"]}
+ ]
+}
