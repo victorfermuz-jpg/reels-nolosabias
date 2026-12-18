@@ -7,10 +7,22 @@
 
 ## Fútbol (@minuto90.datos)
 
-Actualizado 18-dic-2026, 11:35. Primer reel publicado (fut-21 «partido de una semana», 34,7 s, 11:33):
-a los 2 min Windsor da 0 vistas, 0 alcance; aún no hay cifras útiles (Instagram tarda horas en contarlas).
-Mientras no haya datos, aplica las reglas de Datos de abajo (dato fuerte en <2 s, 30-40 s, sin anunciar la
-explicación, pregunta fácil A/B). En el próximo análisis mira skip rate y tiempo medio de fut-21 y fut-22.
+Actualizado 18-dic-2026, 12:37.
+
+### Ranking Instagram
+| # | reel | dur. | views | alcance | ver medio | retención | skip 3 s | likes/coment./guard./compart. |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Partido de una semana (fut-21, 11:33) | 34,7 s | 21 | 8 | 10,8 s | 31 % | 38,5 % | 0 / 0 / 0 / 0 (2 h) |
+| 2 | Futbolista sin saber jugar (fut-22, 12:33) | 31,4 s | 0 | 0 | – | – | – | recién publicado |
+
+Solo 1 reel con cifras y muy pocas (8 personas): conclusiones provisionales.
+- Skip 38,5 % ≈ el de la miel en @nolosabias240 (~37 %): el gancho «168 horas seguidas» está en la media, no la bate.
+- Retención 31 % (10,8 s de 34,7 s): se van hacia el día 2-3 de la historia «día a día». Si se repite en
+  los siguientes, acortar los tramos repetitivos (≤2 s por día) y meter la cifra final (1.797-1.830) antes.
+- Arranque lento de cuenta nueva: 21 views en 2 h (la miel tenía 79 a las 1,5 h). Vigilar a las 15:00; si
+  fut-21 y fut-22 siguen <50 views, la cuenta no se está repartiendo (no es culpa del vídeo).
+Mientras tanto aplica las reglas de Datos: dato fuerte en <2 s, 30-40 s, sin anunciar la explicación,
+pregunta fácil A/B al final. En el próximo análisis compara skip y ver medio de fut-21, fut-22 y fut-23.
 
 ### Fallos de montaje corregidos (no repetir)
 - (18-dic, partido de una semana) Los carteles fijos de arriba (z 20) tapaban el rótulo del 2.º plano: al cortar de plano, quita o funde los carteles del 1.º.
