@@ -1,0 +1,532 @@
+[
+{
+"text": "¿Y",
+"start": 0.3,
+"end": 0.336
+},
+{
+"text": "si",
+"start": 0.346,
+"end": 0.471
+},
+{
+"text": "pagaras",
+"start": 0.482,
+"end": 0.815
+},
+{
+"text": "con",
+"start": 0.825,
+"end": 0.95
+},
+{
+"text": "chocolate?",
+"start": 0.961,
+"end": 1.555
+},
+{
+"text": "Los",
+"start": 1.93,
+"end": 2.065
+},
+{
+"text": "aztecas",
+"start": 2.076,
+"end": 2.44
+},
+{
+"text": "lo",
+"start": 2.451,
+"end": 2.524
+},
+{
+"text": "hacían:",
+"start": 2.534,
+"end": 2.878
+},
+{
+"text": "el",
+"start": 3.076,
+"end": 3.138
+},
+{
+"text": "cacao",
+"start": 3.149,
+"end": 3.492
+},
+{
+"text": "era",
+"start": 3.503,
+"end": 3.628
+},
+{
+"text": "su",
+"start": 3.638,
+"end": 3.753
+},
+{
+"text": "dinero.",
+"start": 3.763,
+"end": 4.222
+},
+{
+"text": "Pero",
+"start": 4.45,
+"end": 4.579
+},
+{
+"text": "nada",
+"start": 4.59,
+"end": 4.777
+},
+{
+"text": "de",
+"start": 4.788,
+"end": 4.871
+},
+{
+"text": "tabletas.",
+"start": 4.881,
+"end": 5.465
+},
+{
+"text": "Pagabas",
+"start": 5.69,
+"end": 5.996
+},
+{
+"text": "con",
+"start": 6.007,
+"end": 6.152
+},
+{
+"text": "granos",
+"start": 6.163,
+"end": 6.423
+},
+{
+"text": "de",
+"start": 6.434,
+"end": 6.496
+},
+{
+"text": "cacao,",
+"start": 6.507,
+"end": 6.861
+},
+{
+"text": "contados",
+"start": 7.028,
+"end": 7.444
+},
+{
+"text": "uno",
+"start": 7.455,
+"end": 7.6
+},
+{
+"text": "a",
+"start": 7.611,
+"end": 7.632
+},
+{
+"text": "uno.",
+"start": 7.642,
+"end": 8.027
+},
+{
+"text": "¿Un",
+"start": 8.22,
+"end": 8.318
+},
+{
+"text": "tomate",
+"start": 8.329,
+"end": 8.62
+},
+{
+"text": "grande?",
+"start": 8.631,
+"end": 9.027
+},
+{
+"text": "Te",
+"start": 9.41,
+"end": 9.467
+},
+{
+"text": "costaba",
+"start": 9.477,
+"end": 9.8
+},
+{
+"text": "un",
+"start": 9.81,
+"end": 9.925
+},
+{
+"text": "solo",
+"start": 9.935,
+"end": 10.133
+},
+{
+"text": "grano.",
+"start": 10.144,
+"end": 10.55
+},
+{
+"text": "¿Un",
+"start": 10.79,
+"end": 10.909
+},
+{
+"text": "pavo",
+"start": 10.92,
+"end": 11.138
+},
+{
+"text": "entero?",
+"start": 11.149,
+"end": 11.576
+},
+{
+"text": "Unos",
+"start": 11.98,
+"end": 12.203
+},
+{
+"text": "cien",
+"start": 12.213,
+"end": 12.37
+},
+{
+"text": "granos.",
+"start": 12.38,
+"end": 12.838
+},
+{
+"text": "Ser",
+"start": 13.1,
+"end": 13.277
+},
+{
+"text": "rico",
+"start": 13.287,
+"end": 13.558
+},
+{
+"text": "era",
+"start": 13.569,
+"end": 13.683
+},
+{
+"text": "tener",
+"start": 13.694,
+"end": 13.954
+},
+{
+"text": "sacos",
+"start": 13.965,
+"end": 14.277
+},
+{
+"text": "y",
+"start": 14.287,
+"end": 14.34
+},
+{
+"text": "sacos",
+"start": 14.35,
+"end": 14.642
+},
+{
+"text": "de",
+"start": 14.652,
+"end": 14.715
+},
+{
+"text": "cacao",
+"start": 14.725,
+"end": 15.048
+},
+{
+"text": "en",
+"start": 15.058,
+"end": 15.142
+},
+{
+"text": "casa.",
+"start": 15.152,
+"end": 15.6
+},
+{
+"text": "Y",
+"start": 15.82,
+"end": 15.871
+},
+{
+"text": "claro,",
+"start": 15.882,
+"end": 16.215
+},
+{
+"text": "con",
+"start": 16.434,
+"end": 16.58
+},
+{
+"text": "dinero",
+"start": 16.59,
+"end": 16.871
+},
+{
+"text": "que",
+"start": 16.882,
+"end": 16.986
+},
+{
+"text": "crece",
+"start": 16.996,
+"end": 17.257
+},
+{
+"text": "en",
+"start": 17.267,
+"end": 17.319
+},
+{
+"text": "los",
+"start": 17.33,
+"end": 17.475
+},
+{
+"text": "árboles,",
+"start": 17.486,
+"end": 17.923
+},
+{
+"text": "aparecieron",
+"start": 18.111,
+"end": 18.569
+},
+{
+"text": "los",
+"start": 18.58,
+"end": 18.705
+},
+{
+"text": "falsificadores.",
+"start": 18.715,
+"end": 19.569
+},
+{
+"text": "Vaciaban",
+"start": 19.82,
+"end": 20.185
+},
+{
+"text": "el",
+"start": 20.195,
+"end": 20.278
+},
+{
+"text": "grano",
+"start": 20.289,
+"end": 20.56
+},
+{
+"text": "por",
+"start": 20.57,
+"end": 20.716
+},
+{
+"text": "dentro",
+"start": 20.726,
+"end": 20.976
+},
+{
+"text": "y",
+"start": 20.987,
+"end": 21.018
+},
+{
+"text": "lo",
+"start": 21.028,
+"end": 21.112
+},
+{
+"text": "rellenaban",
+"start": 21.122,
+"end": 21.528
+},
+{
+"text": "de",
+"start": 21.539,
+"end": 21.601
+},
+{
+"text": "barro.",
+"start": 21.612,
+"end": 22.028
+},
+{
+"text": "Por",
+"start": 22.25,
+"end": 22.353
+},
+{
+"text": "fuera",
+"start": 22.364,
+"end": 22.582
+},
+{
+"text": "parecía",
+"start": 22.593,
+"end": 22.937
+},
+{
+"text": "cacao",
+"start": 22.947,
+"end": 23.197
+},
+{
+"text": "bueno.",
+"start": 23.207,
+"end": 23.624
+},
+{
+"text": "Por",
+"start": 23.84,
+"end": 23.938
+},
+{
+"text": "dentro,",
+"start": 23.948,
+"end": 24.282
+},
+{
+"text": "pura",
+"start": 24.5,
+"end": 24.688
+},
+{
+"text": "tierra.",
+"start": 24.698,
+"end": 25.105
+},
+{
+"text": "¿Y",
+"start": 25.33,
+"end": 25.382
+},
+{
+"text": "el",
+"start": 25.392,
+"end": 25.475
+},
+{
+"text": "cacao",
+"start": 25.486,
+"end": 25.757
+},
+{
+"text": "bueno?",
+"start": 25.767,
+"end": 26.173
+},
+{
+"text": "Los",
+"start": 26.55,
+"end": 26.68
+},
+{
+"text": "nobles",
+"start": 26.691,
+"end": 26.941
+},
+{
+"text": "se",
+"start": 26.951,
+"end": 27.024
+},
+{
+"text": "lo",
+"start": 27.035,
+"end": 27.097
+},
+{
+"text": "bebían:",
+"start": 27.108,
+"end": 27.462
+},
+{
+"text": "literalmente,",
+"start": 27.66,
+"end": 28.285
+},
+{
+"text": "se",
+"start": 28.441,
+"end": 28.545
+},
+{
+"text": "bebían",
+"start": 28.555,
+"end": 28.837
+},
+{
+"text": "su",
+"start": 28.847,
+"end": 28.941
+},
+{
+"text": "dinero.",
+"start": 28.951,
+"end": 29.399
+},
+{
+"text": "Ahora",
+"start": 29.61,
+"end": 29.802
+},
+{
+"text": "dime:",
+"start": 29.812,
+"end": 30.093
+},
+{
+"text": "¿tú",
+"start": 30.302,
+"end": 30.375
+},
+{
+"text": "aceptarías",
+"start": 30.385,
+"end": 30.864
+},
+{
+"text": "que",
+"start": 30.875,
+"end": 30.947
+},
+{
+"text": "te",
+"start": 30.958,
+"end": 31.041
+},
+{
+"text": "pagaran",
+"start": 31.052,
+"end": 31.354
+},
+{
+"text": "con",
+"start": 31.364,
+"end": 31.5
+},
+{
+"text": "chocolate?",
+"start": 31.51,
+"end": 32.041
+}
+]

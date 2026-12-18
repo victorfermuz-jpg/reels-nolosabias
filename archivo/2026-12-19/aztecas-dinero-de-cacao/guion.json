@@ -1,0 +1,15 @@
+{
+ "titulo": "¿Y si pagaras con chocolate?",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si pagaras con chocolate? Los aztecas lo hacían: el cacao era su dinero.", "clave": ["chocolate", "cacao", "dinero"], "cortes": {"aztecas": "split"}},
+  {"id": "beans", "texto": "Pero nada de tabletas. Pagabas con granos de cacao, contados uno a uno.", "clave": ["granos", "uno"], "cortes": {"Pagabas": "split"}},
+  {"id": "tomato", "texto": "¿Un tomate grande? Te costaba un solo grano.", "clave": ["tomate", "grano"], "cortes": {"costaba": "split"}},
+  {"id": "turkey", "texto": "¿Un pavo entero? Unos cien granos.", "clave": ["pavo", "cien"], "cortes": {"Unos": "split"}},
+  {"id": "rich", "texto": "Ser rico era tener sacos y sacos de cacao en casa.", "clave": ["rico", "sacos"], "cortes": {"tener": "split"}},
+  {"id": "fake", "texto": "Y claro, con dinero que crece en los árboles, aparecieron los falsificadores.", "clave": ["árboles", "falsificadores"], "cortes": {"aparecieron": "split"}},
+  {"id": "mud", "texto": "Vaciaban el grano por dentro y lo rellenaban de barro.", "clave": ["Vaciaban", "barro"], "cortes": {"rellenaban": "split"}},
+  {"id": "trick", "texto": "Por fuera parecía cacao bueno. Por dentro, pura tierra.", "clave": ["bueno", "tierra"], "cortes": {"dentro": "split"}},
+  {"id": "drink", "texto": "¿Y el cacao bueno? Los nobles se lo bebían: literalmente, se bebían su dinero.", "clave": ["nobles", "bebían", "dinero"], "cortes": {"literalmente": "split"}},
+  {"id": "loop", "texto": "Ahora dime: ¿tú aceptarías que te pagaran con chocolate?", "clave": ["aceptarías", "chocolate"], "cortes": {"aceptarías": "split"}}
+ ]
+}

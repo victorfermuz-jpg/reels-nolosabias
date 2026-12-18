@@ -1,0 +1,555 @@
+{
+ "scenes": [
+  [
+   "s01",
+   "hook",
+   0,
+   4.33,
+   {
+    "split": 0.479
+   }
+  ],
+  [
+   "s02",
+   "beans",
+   4.33,
+   3.77,
+   {
+    "split": 0.361
+   }
+  ],
+  [
+   "s03",
+   "tomato",
+   8.1,
+   2.57,
+   {
+    "split": 0.536
+   }
+  ],
+  [
+   "s04",
+   "turkey",
+   10.67,
+   2.31,
+   {
+    "split": 0.567
+   }
+  ],
+  [
+   "s05",
+   "rich",
+   12.98,
+   2.72,
+   {
+    "split": 0.263
+   }
+  ],
+  [
+   "s06",
+   "fake",
+   15.7,
+   4.0,
+   {
+    "split": 0.603
+   }
+  ],
+  [
+   "s07",
+   "mud",
+   19.7,
+   2.43,
+   {
+    "split": 0.585
+   }
+  ],
+  [
+   "s08",
+   "trick",
+   22.13,
+   3.08,
+   {
+    "split": 0.59
+   }
+  ],
+  [
+   "s09",
+   "drink",
+   25.21,
+   4.28,
+   {
+    "split": 0.572
+   }
+  ],
+  [
+   "s10",
+   "loop",
+   29.49,
+   3.75,
+   {
+    "split": 0.239
+   }
+  ]
+ ],
+ "caps": [
+  [
+   "¿Y si pagaras",
+   0.3,
+   0.825,
+   [
+    "chocolate",
+    "cacao",
+    "dinero"
+   ]
+  ],
+  [
+   "con chocolate?",
+   0.825,
+   1.93,
+   [
+    "chocolate",
+    "cacao",
+    "dinero"
+   ]
+  ],
+  [
+   "Los aztecas lo",
+   1.93,
+   2.534,
+   [
+    "chocolate",
+    "cacao",
+    "dinero"
+   ]
+  ],
+  [
+   "hacían:",
+   2.534,
+   3.076,
+   [
+    "chocolate",
+    "cacao",
+    "dinero"
+   ]
+  ],
+  [
+   "el cacao era",
+   3.076,
+   3.638,
+   [
+    "chocolate",
+    "cacao",
+    "dinero"
+   ]
+  ],
+  [
+   "su dinero.",
+   3.638,
+   4.45,
+   [
+    "chocolate",
+    "cacao",
+    "dinero"
+   ]
+  ],
+  [
+   "Pero nada de",
+   4.45,
+   4.881,
+   [
+    "granos",
+    "uno"
+   ]
+  ],
+  [
+   "tabletas.",
+   4.881,
+   5.69,
+   [
+    "granos",
+    "uno"
+   ]
+  ],
+  [
+   "Pagabas con",
+   5.69,
+   6.163,
+   [
+    "granos",
+    "uno"
+   ]
+  ],
+  [
+   "granos de cacao,",
+   6.163,
+   7.028,
+   [
+    "granos",
+    "uno"
+   ]
+  ],
+  [
+   "contados uno a",
+   7.028,
+   7.642,
+   [
+    "granos",
+    "uno"
+   ]
+  ],
+  [
+   "uno.",
+   7.642,
+   8.22,
+   [
+    "granos",
+    "uno"
+   ]
+  ],
+  [
+   "¿Un tomate",
+   8.22,
+   8.631,
+   [
+    "tomate",
+    "grano"
+   ]
+  ],
+  [
+   "grande?",
+   8.631,
+   9.41,
+   [
+    "tomate",
+    "grano"
+   ]
+  ],
+  [
+   "Te costaba un",
+   9.41,
+   9.935,
+   [
+    "tomate",
+    "grano"
+   ]
+  ],
+  [
+   "solo grano.",
+   9.935,
+   10.79,
+   [
+    "tomate",
+    "grano"
+   ]
+  ],
+  [
+   "¿Un pavo entero?",
+   10.79,
+   11.98,
+   [
+    "pavo",
+    "cien"
+   ]
+  ],
+  [
+   "Unos cien",
+   11.98,
+   12.38,
+   [
+    "pavo",
+    "cien"
+   ]
+  ],
+  [
+   "granos.",
+   12.38,
+   13.1,
+   [
+    "pavo",
+    "cien"
+   ]
+  ],
+  [
+   "Ser rico era",
+   13.1,
+   13.694,
+   [
+    "rico",
+    "sacos"
+   ]
+  ],
+  [
+   "tener sacos y",
+   13.694,
+   14.35,
+   [
+    "rico",
+    "sacos"
+   ]
+  ],
+  [
+   "sacos de cacao",
+   14.35,
+   15.058,
+   [
+    "rico",
+    "sacos"
+   ]
+  ],
+  [
+   "en casa.",
+   15.058,
+   15.82,
+   [
+    "rico",
+    "sacos"
+   ]
+  ],
+  [
+   "Y claro,",
+   15.82,
+   16.434,
+   [
+    "árboles",
+    "falsificadores"
+   ]
+  ],
+  [
+   "con dinero que",
+   16.434,
+   16.996,
+   [
+    "árboles",
+    "falsificadores"
+   ]
+  ],
+  [
+   "crece en los",
+   16.996,
+   17.486,
+   [
+    "árboles",
+    "falsificadores"
+   ]
+  ],
+  [
+   "árboles,",
+   17.486,
+   18.111,
+   [
+    "árboles",
+    "falsificadores"
+   ]
+  ],
+  [
+   "aparecieron los",
+   18.111,
+   18.715,
+   [
+    "árboles",
+    "falsificadores"
+   ]
+  ],
+  [
+   "falsificadores.",
+   18.715,
+   19.82,
+   [
+    "árboles",
+    "falsificadores"
+   ]
+  ],
+  [
+   "Vaciaban el",
+   19.82,
+   20.289,
+   [
+    "Vaciaban",
+    "barro"
+   ]
+  ],
+  [
+   "grano por dentro",
+   20.289,
+   20.987,
+   [
+    "Vaciaban",
+    "barro"
+   ]
+  ],
+  [
+   "y lo rellenaban",
+   20.987,
+   21.539,
+   [
+    "Vaciaban",
+    "barro"
+   ]
+  ],
+  [
+   "de barro.",
+   21.539,
+   22.25,
+   [
+    "Vaciaban",
+    "barro"
+   ]
+  ],
+  [
+   "Por fuera",
+   22.25,
+   22.593,
+   [
+    "bueno",
+    "tierra"
+   ]
+  ],
+  [
+   "parecía cacao",
+   22.593,
+   23.207,
+   [
+    "bueno",
+    "tierra"
+   ]
+  ],
+  [
+   "bueno.",
+   23.207,
+   23.84,
+   [
+    "bueno",
+    "tierra"
+   ]
+  ],
+  [
+   "Por dentro,",
+   23.84,
+   24.5,
+   [
+    "bueno",
+    "tierra"
+   ]
+  ],
+  [
+   "pura tierra.",
+   24.5,
+   25.33,
+   [
+    "bueno",
+    "tierra"
+   ]
+  ],
+  [
+   "¿Y el cacao",
+   25.33,
+   25.767,
+   [
+    "nobles",
+    "bebían",
+    "dinero"
+   ]
+  ],
+  [
+   "bueno?",
+   25.767,
+   26.55,
+   [
+    "nobles",
+    "bebían",
+    "dinero"
+   ]
+  ],
+  [
+   "Los nobles se",
+   26.55,
+   27.035,
+   [
+    "nobles",
+    "bebían",
+    "dinero"
+   ]
+  ],
+  [
+   "lo bebían:",
+   27.035,
+   27.66,
+   [
+    "nobles",
+    "bebían",
+    "dinero"
+   ]
+  ],
+  [
+   "literalmente,",
+   27.66,
+   28.441,
+   [
+    "nobles",
+    "bebían",
+    "dinero"
+   ]
+  ],
+  [
+   "se bebían su",
+   28.441,
+   28.951,
+   [
+    "nobles",
+    "bebían",
+    "dinero"
+   ]
+  ],
+  [
+   "dinero.",
+   28.951,
+   29.61,
+   [
+    "nobles",
+    "bebían",
+    "dinero"
+   ]
+  ],
+  [
+   "Ahora dime:",
+   29.61,
+   30.302,
+   [
+    "aceptarías",
+    "chocolate"
+   ]
+  ],
+  [
+   "¿tú aceptarías",
+   30.302,
+   30.875,
+   [
+    "aceptarías",
+    "chocolate"
+   ]
+  ],
+  [
+   "que te pagaran",
+   30.875,
+   31.364,
+   [
+    "aceptarías",
+    "chocolate"
+   ]
+  ],
+  [
+   "con chocolate?",
+   31.364,
+   32.120999999999995,
+   [
+    "aceptarías",
+    "chocolate"
+   ]
+  ]
+ ],
+ "total": 33.24,
+ "voice": "assets/voice.wav",
+ "music": "assets/music.wav",
+ "music_vol": 0.12,
+ "voice_dur": 32.42
+}
