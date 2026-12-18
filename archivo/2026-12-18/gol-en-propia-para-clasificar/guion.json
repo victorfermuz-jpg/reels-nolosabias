@@ -1,0 +1,15 @@
+{
+ "titulo": "El gol en propia que clasificó a Barbados",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si para clasificarte tuvieras que meterte un gol en propia?", "clave": ["clasificarte", "gol", "propia"], "cortes": {"tuvieras": "split"}},
+  {"id": "real", "texto": "Le pasó a Barbados en mil novecientos noventa y cuatro, contra la isla de Granada.", "clave": ["Barbados", "Granada"], "cortes": {"contra": "split"}},
+  {"id": "rule", "texto": "Había una norma rara: en la prórroga, el gol de oro valía doble.", "clave": ["oro", "doble"], "cortes": {"valía": "split"}},
+  {"id": "need", "texto": "Barbados necesitaba ganar por dos. Iba dos a cero, pero Granada marcó: dos a uno.", "clave": ["dos", "uno"], "cortes": {"Iba": "b", "pero": "split"}},
+  {"id": "own", "texto": "Minuto ochenta y siete. Barbados se mete un gol en propia, a propósito.", "clave": ["ochenta", "siete", "propia", "propósito"], "cortes": {"mete": "split"}},
+  {"id": "tie", "texto": "Dos a dos: prórroga, y un gol valdría por dos.", "clave": ["prórroga", "dos"], "cortes": {"prórroga": "split"}},
+  {"id": "crazy", "texto": "Entonces Granada intentó marcar en cualquiera de las dos porterías.", "clave": ["cualquiera", "porterías"], "cortes": {"cualquiera": "split"}},
+  {"id": "defend", "texto": "Y Barbados defendió las dos a la vez.", "clave": ["las", "dos", "vez"]},
+  {"id": "win", "texto": "En la prórroga, Barbados marcó el gol de oro. Cuatro a dos. ¡Clasificados!", "clave": ["oro", "Cuatro", "Clasificados"], "cortes": {"Cuatro": "split"}},
+  {"id": "loop", "texto": "¿Tú te habrías metido el gol en propia? Sí o no.", "clave": ["propia", "Sí", "no"]}
+ ]
+}
