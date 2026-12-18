@@ -7,7 +7,7 @@
 
 ## Fútbol (@minuto90.datos)
 
-Actualizado 18-dic-2026, 18:36 (Windsor con date_from=date_to=hoy, sin caché: cifras de las 18:36).
+Actualizado 18-dic-2026, 21:05. Cifras de las 18:36: a las 21:05 Windsor solo dio caché (2,5-5 h) con los 3 rangos probados.
 
 ### Ranking Instagram
 | # | reel | dur. | views | alcance | ver medio | retención | skip 3 s | likes/coment./guard./compart. |
@@ -43,8 +43,11 @@ Actualizado 18-dic-2026, 18:36 (Windsor con date_from=date_to=hoy, sin caché: c
 - Temas que más tiran: personajes caraduras/imposibles y marcadores absurdos (149-0, 1.797-1.830). Más de eso.
 - Windsor: cifras frescas con `date_from`/`date_to` = solo hoy (18:36 sin caché). `create_video_post` respondió
   esta vez en <60 s con media id; si da timeout, mira `get_action_history` antes de repetir.
-- Próximo análisis (19:30): fut-26 a 2 h (¿pasa de 400?), fut-27 (32,9 s) a 1 h frente a gambas (35,1 s).
-  Quedan 3 «listo» (18, 19, 20 h) y 2 huecos (19:30, 20:30): el de las 20 h pasará a mañana.
+- (21:05) Windsor de noche: `date_from=date_to=hoy` → caché 2,5 h; `17-18 dic` → 5 h; `force_refresh` → «no incluido
+  en el plan». Sin cifras nuevas no se puede juzgar fut-26/27/28: el análisis de mañana a las 11:30 los medirá.
+- (21:05) fut-28 dura 35,3 s, por encima de la regla de 30-33 s: comprobar mañana si repite la retención ~44 %.
+- Ejecución de 19:30 no publicó y la de 20:30 se cortó; fut-28 salió a las 21:01. Fut-19 (chutar en la luna) y
+  fut-20 (cuello roto) se quedan «listo» en la cola de hoy sin publicar: pasarlos a primera hora de mañana.
 
 ### Fallos de montaje corregidos (no repetir)
 - (18-dic, partido de una semana) Los carteles fijos de arriba (z 20) tapaban el rótulo del 2.º plano: al cortar de plano, quita o funde los carteles del 1.º.
