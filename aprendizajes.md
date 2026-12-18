@@ -12,23 +12,25 @@ Actualizado 18-dic-2026, 16:10.
 ### Ranking Instagram
 | # | reel | dur. | views | alcance | ver medio | retención | skip 3 s | likes/coment./guard./compart. |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Futbolista sin saber jugar (fut-22, 12:33) | 31,4 s | **1.762** | 1.269 | 17,9 s | **57 %** | 29,1 % | 45 / 0 / 2 / 2 (4,5 h) |
-| 2 | Partido de una semana (fut-21, 11:33) | 34,7 s | 1.290 | 1.053 | **19,3 s** | 55 % | **24,0 %** | 46 / 0 / 3 / 0 (5,5 h) |
-| 3 | Portero en la niebla (fut-23, 16:05) | 35,5 s | 0 | 0 | – | – | – | recién publicado |
+| 1 | Futbolista sin saber jugar (fut-22, 12:33) | 31,4 s | **1.763** | 1.269 | 17,9 s | **57 %** | 29,1 % | 45 / 0 / 2 / 2 (3,5 h) |
+| 2 | Partido de una semana (fut-21, 11:33) | 34,7 s | 1.290 | 1.053 | **19,3 s** | 55 % | **24,0 %** | 46 / 0 / 3 / 0 (4,5 h) |
+| 3 | Portero en la niebla (fut-23, 16:05) | 35,5 s | 0 | 0 | – | – | – | recién publicado (iba a las 13:00) |
 
-**La cuenta sí se reparte**: de 21 views a las 2 h (12:37) a 1.290-1.762 a las 4,5-5,5 h. El arranque lento era solo retraso.
-- **Fútbol retiene más que Datos**: 55-57 % de retención frente a 41-43 % de los mejores «¿Y si...?» de @nolosabias240.
-  El nicho funciona: mantener 30-35 s e historias de un personaje o un partido.
-- Gancho: skip 24 % (cifra imposible «168 horas seguidas») y 29 % (pregunta «¿Y si fueras futbolista sin saber jugar?»).
-  La cifra concreta en el primer segundo gana a la pregunta por 5 puntos: empezar con el número o récord en pantalla.
-- Historia de personaje (Kaiser) = más views por persona (1,39 vs 1,22) y 2 compartidos: los engaños/pillerías
-  se comparten. Priorizar temas de «tramposos» y «locuras de un jugador».
-- Interacción baja: 0 comentarios en los dos pese a la pregunta A/B. Probar una pregunta más polémica
-  y que se conteste con una palabra (p. ej. «¿Expulsión justa? Sí o no») y decirla en voz, no solo en el texto.
-- Likes ~3 % de las views: normal para cuenta nueva. Guardados bajos (2-3): un dato «para presumir» al final
-  (cifra que repetir a los amigos) puede subirlos.
-- Horario: las 4 horas de retraso de hoy (13:30-15:30 sin publicar) cortaron el ritmo; fut-23 sale a las 16:05.
-Próximo análisis: comparar fut-23 (gancho «se quedó solo») con fut-21/22 en skip y ver medio.
+**La cuenta de fútbol arranca mucho mejor que la de datos**: 1.290-1.763 views en 3-4 h (el mejor de @nolosabias240
+tiene 291). El «arranque lento» de las 12:37 era caché de Windsor, no la cuenta.
+- Retención 55-57 %: la gente ve más de media historia (en datos, 34-43 %). El formato historia de fútbol + 30-35 s funciona.
+- Skip 24-29 %: gancho bueno. El de cifra rara («168 horas seguidas», 24 %) retiene algo mejor en los 3 primeros
+  segundos que el de personaje («sin saber jugar», 29 %), pero el de personaje se reparte más (1.763 views).
+- Likes ~4 % del alcance (45-46), 0 comentarios: la pregunta A/B del final no está provocando respuestas.
+  Probar una pregunta más polémica o con nombre propio («¿Lo ficharías tú?»).
+- Compartidos: solo fut-22 (2). Historias de «pillo/engaño» se comparten más que récords.
+
+### Reglas (18-dic)
+- Mantener 30-36 s y un plano nuevo cada ~3 s (los dos que funcionan lo cumplen).
+- Gancho = cifra absurda o personaje imposible dicho en <2 s; los dos tipos funcionan (skip <30 %).
+- Publicar a su hora: fut-23 salió a las 16:05 en vez de las 13:00 porque se cortaron ejecuciones; hoy hay 6 «listo» atrasados.
+- Windsor: para cifras frescas usa `date_from`/`date_to` (sin `force_refresh`); `force_refresh` + `last_14dT` dio caché de 4,5 h con ceros.
+- Próximo análisis: comparar fut-23 (niebla, gancho visual) con fut-21/22 y mirar si sube algún comentario.
 
 ### Fallos de montaje corregidos (no repetir)
 - (18-dic, partido de una semana) Los carteles fijos de arriba (z 20) tapaban el rótulo del 2.º plano: al cortar de plano, quita o funde los carteles del 1.º.

@@ -19,7 +19,7 @@
    "media_id": "17930633691206090",
    "slug": "futbolista-sin-saber-jugar",
    "timestamp": "2026-12-18T11:33:37+0000",
-   "media_views": 1762,
+   "media_views": 1763,
    "media_reach": 1269,
    "media_like_count": 45,
    "media_comments_count": 0,
@@ -42,5 +42,5 @@
    "media_reel_skip_rate": 0
   }
  ],
- "nota": "16:10: fut-21 1.290 views (5,5 h), fut-22 1.762 (4,5 h); retención 55 % y 57 %. force_refresh devolvió caché de 4,5 h; sin él y con date_from/date_to, datos frescos."
+ "nota": "Datos sin caché (date_from/date_to, sin force_refresh). force_refresh=true con last_14dT devolvió caché de 4,5 h con ceros."
 }
