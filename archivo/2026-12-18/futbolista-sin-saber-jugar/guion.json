@@ -1,0 +1,14 @@
+{
+ "titulo": "El futbolista que no sabía jugar",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si fueras futbolista profesional sin saber jugar?", "clave": ["sin", "saber", "jugar"], "cortes": {"sin": "split"}},
+  {"id": "real", "texto": "Le pasó al brasileño Carlos Kaiser, durante más de diez años.", "clave": ["Carlos", "Kaiser", "diez", "años"], "cortes": {"Carlos": "split", "durante": "b"}},
+  {"id": "clubs", "texto": "Fichó por clubes como Botafogo y Fluminense.", "clave": ["Botafogo", "Fluminense"], "cortes": {"y": "split"}},
+  {"id": "trick", "texto": "Su truco: en el primer entrenamiento corría un poco... y se agarraba la pierna.", "clave": ["truco", "pierna"], "cortes": {"y": "split", "en": "b"}},
+  {"id": "injury", "texto": "¡Lesión! Y a pasar semanas en la enfermería sin tocar un balón.", "clave": ["Lesión", "semanas", "balón"], "cortes": {"semanas": "split"}},
+  {"id": "phone", "texto": "Para parecer una estrella, hablaba por un móvil enorme... que era de juguete.", "clave": ["estrella", "juguete"], "cortes": {"hablaba": "b", "que": "split"}},
+  {"id": "bangu", "texto": "Un día, su entrenador lo sacó a calentar. Él saltó a la grada a pelearse con los aficionados... y el árbitro le expulsó antes de jugar.", "clave": ["calentar", "grada", "pelearse", "expulsó"], "cortes": {"Él": "split", "árbitro": "b"}},
+  {"id": "dilo", "texto": "Ojo: buena parte de esta historia la cuenta él mismo.", "clave": ["Ojo", "él", "mismo"], "cortes": {"la": "split"}},
+  {"id": "loop", "texto": "Así que dime: ¿genio o caradura?", "clave": ["genio", "caradura"]}
+ ]
+}

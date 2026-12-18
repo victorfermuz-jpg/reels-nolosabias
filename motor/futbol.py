@@ -2,7 +2,7 @@
 Uso en build.py:  import art as A, futbol as F   (los dos están en motor/).
 Personajes (mismas ids que A.character: #<cid>-head, #<cid>-f<i>, .eyes): F.player(cid, shirt, n=dorsal, pelo="corto"|"rizos"|""),
 F.referee(cid), F.keeper(cid). Objetos: ball, goal, red_card, whistle, scoreboard, trophy, shrimp, scale_weigh, bandage, week_bar (días 1-7),
-crutch (muleta), foot (pie con ampollas), zzz (sueño).
+crutch (muleta), foot (pie con ampollas), zzz (sueño), brick_phone (móvil ladrillo, toy=True con etiqueta JUGUETE), microphone.
 Fondos: bg_pitch (día/noche), bg_stadium, bg_moon, bg_xray, fog (capa encima). Si te falta algo, añádelo aquí (no en build.py).
 """
 import math
@@ -149,6 +149,25 @@ def zzz(cid="zz", w=220):
     inner = "".join(f'<text id="{cid}-z{k}" x="{20+k*60}" y="{200-k*60}" font-family="Nunito" font-weight="900" font-size="{60+k*20}" '
                     f'fill="#fff" stroke="{INK}" stroke-width="7" paint-order="stroke">Z</text>' for k in range(3))
     return svg(inner, "0 0 240 220", w, int(w * 220 / 240))
+
+
+def brick_phone(cid="ph", w=130, toy=False):
+    """Móvil ladrillo de los 80 (antena + teclas). toy=True le pone una etiqueta «JUGUETE» (#<cid>-tag, anímala)."""
+    keys = "".join(f'<rect x="{34+c*34}" y="{150+r*30}" width="24" height="18" rx="5" fill="#CFD8DC" stroke="{INK}" stroke-width="3"/>'
+                   for r in range(4) for c in range(3))
+    tag = (f'<g id="{cid}-tag" style="transform-origin:70px 250px"><path d="M10 222 h120 l14 26 l-14 26 h-120z" fill="#FFD23F" stroke="{INK}" stroke-width="6"/>'
+           f'<text x="70" y="258" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="28" fill="{INK}">JUGUETE</text></g>') if toy else ""
+    inner = (f'<rect x="88" y="0" width="16" height="70" rx="8" fill="#37474F" stroke="{INK}" stroke-width="5"/>'
+             f'<rect x="20" y="50" width="110" height="250" rx="20" fill="#455A64" stroke="{INK}" stroke-width="{SW}"/>'
+             f'<rect x="34" y="72" width="82" height="58" rx="8" fill="#AED581" stroke="{INK}" stroke-width="5"/>{keys}{tag}')
+    return svg(inner, "0 -6 150 312", w, int(w * 312 / 150))
+
+
+def microphone(w=110):
+    inner = (f'<rect x="44" y="90" width="32" height="170" rx="14" fill="#37474F" stroke="{INK}" stroke-width="8"/>'
+             f'<circle cx="60" cy="58" r="50" fill="#B0BEC5" stroke="{INK}" stroke-width="{SW}"/>'
+             '<path d="M24 50 h72 M22 70 h76 M34 30 h52" stroke="#78909C" stroke-width="5"/>')
+    return svg(inner, "0 0 120 270", w, int(w * 270 / 120))
 
 
 # ---------- personajes ----------

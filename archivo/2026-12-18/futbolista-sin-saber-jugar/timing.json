@@ -1,0 +1,560 @@
+{
+ "scenes": [
+  [
+   "s01",
+   "hook",
+   0,
+   2.73,
+   {
+    "split": 0.617
+   }
+  ],
+  [
+   "s02",
+   "real",
+   2.73,
+   3.01,
+   {
+    "split": 0.308,
+    "b": 0.585
+   }
+  ],
+  [
+   "s03",
+   "clubs",
+   5.74,
+   2.13,
+   {
+    "split": 0.636
+   }
+  ],
+  [
+   "s04",
+   "trick",
+   7.87,
+   4.18,
+   {
+    "split": 0.708,
+    "b": 0.197
+   }
+  ],
+  [
+   "s05",
+   "injury",
+   12.05,
+   3.31,
+   {
+    "split": 0.37
+   }
+  ],
+  [
+   "s06",
+   "phone",
+   15.36,
+   3.82,
+   {
+    "b": 0.341,
+    "split": 0.751
+   }
+  ],
+  [
+   "s07",
+   "bangu",
+   19.18,
+   6.63,
+   {
+    "split": 0.348,
+    "b": 0.743
+   }
+  ],
+  [
+   "s08",
+   "dilo",
+   25.81,
+   2.61,
+   {
+    "split": 0.634
+   }
+  ],
+  [
+   "s09",
+   "loop",
+   28.42,
+   2.92,
+   {}
+  ]
+ ],
+ "caps": [
+  [
+   "¿Y si fueras",
+   0.3,
+   0.737,
+   [
+    "sin",
+    "saber",
+    "jugar"
+   ]
+  ],
+  [
+   "futbolista",
+   0.737,
+   1.185,
+   [
+    "sin",
+    "saber",
+    "jugar"
+   ]
+  ],
+  [
+   "profesional sin",
+   1.185,
+   1.841,
+   [
+    "sin",
+    "saber",
+    "jugar"
+   ]
+  ],
+  [
+   "saber jugar?",
+   1.841,
+   2.85,
+   [
+    "sin",
+    "saber",
+    "jugar"
+   ]
+  ],
+  [
+   "Le pasó al",
+   2.85,
+   3.23,
+   [
+    "Carlos",
+    "Kaiser",
+    "diez",
+    "años"
+   ]
+  ],
+  [
+   "brasileño Carlos",
+   3.23,
+   3.949,
+   [
+    "Carlos",
+    "Kaiser",
+    "diez",
+    "años"
+   ]
+  ],
+  [
+   "Kaiser,",
+   3.949,
+   4.49,
+   [
+    "Carlos",
+    "Kaiser",
+    "diez",
+    "años"
+   ]
+  ],
+  [
+   "durante más de",
+   4.49,
+   5.032,
+   [
+    "Carlos",
+    "Kaiser",
+    "diez",
+    "años"
+   ]
+  ],
+  [
+   "diez años.",
+   5.032,
+   5.86,
+   [
+    "Carlos",
+    "Kaiser",
+    "diez",
+    "años"
+   ]
+  ],
+  [
+   "Fichó por clubes",
+   5.86,
+   6.512,
+   [
+    "Botafogo",
+    "Fluminense"
+   ]
+  ],
+  [
+   "como Botafogo y",
+   6.512,
+   7.147,
+   [
+    "Botafogo",
+    "Fluminense"
+   ]
+  ],
+  [
+   "Fluminense.",
+   7.147,
+   7.99,
+   [
+    "Botafogo",
+    "Fluminense"
+   ]
+  ],
+  [
+   "Su truco:",
+   7.99,
+   8.692,
+   [
+    "truco",
+    "pierna"
+   ]
+  ],
+  [
+   "en el primer",
+   8.692,
+   9.12,
+   [
+    "truco",
+    "pierna"
+   ]
+  ],
+  [
+   "entrenamiento",
+   9.12,
+   9.63,
+   [
+    "truco",
+    "pierna"
+   ]
+  ],
+  [
+   "corría un",
+   9.63,
+   10.047,
+   [
+    "truco",
+    "pierna"
+   ]
+  ],
+  [
+   "poco...",
+   10.047,
+   10.83,
+   [
+    "truco",
+    "pierna"
+   ]
+  ],
+  [
+   "y se agarraba",
+   10.83,
+   11.35,
+   [
+    "truco",
+    "pierna"
+   ]
+  ],
+  [
+   "la pierna.",
+   11.35,
+   12.17,
+   [
+    "truco",
+    "pierna"
+   ]
+  ],
+  [
+   "¡Lesión!",
+   12.17,
+   12.9,
+   [
+    "Lesión",
+    "semanas",
+    "balón"
+   ]
+  ],
+  [
+   "Y a pasar",
+   12.9,
+   13.275,
+   [
+    "Lesión",
+    "semanas",
+    "balón"
+   ]
+  ],
+  [
+   "semanas en la",
+   13.275,
+   13.816,
+   [
+    "Lesión",
+    "semanas",
+    "balón"
+   ]
+  ],
+  [
+   "enfermería sin",
+   13.816,
+   14.483,
+   [
+    "Lesión",
+    "semanas",
+    "balón"
+   ]
+  ],
+  [
+   "tocar un balón.",
+   14.483,
+   15.48,
+   [
+    "Lesión",
+    "semanas",
+    "balón"
+   ]
+  ],
+  [
+   "Para parecer una",
+   15.48,
+   16.047,
+   [
+    "estrella",
+    "juguete"
+   ]
+  ],
+  [
+   "estrella,",
+   16.047,
+   16.661,
+   [
+    "estrella",
+    "juguete"
+   ]
+  ],
+  [
+   "hablaba por un",
+   16.661,
+   17.182,
+   [
+    "estrella",
+    "juguete"
+   ]
+  ],
+  [
+   "móvil enorme...",
+   17.182,
+   18.23,
+   [
+    "estrella",
+    "juguete"
+   ]
+  ],
+  [
+   "que era de",
+   18.23,
+   18.542,
+   [
+    "estrella",
+    "juguete"
+   ]
+  ],
+  [
+   "juguete.",
+   18.542,
+   19.3,
+   [
+    "estrella",
+    "juguete"
+   ]
+  ],
+  [
+   "Un día,",
+   19.3,
+   19.878,
+   [
+    "calentar",
+    "grada",
+    "pelearse",
+    "expulsó"
+   ]
+  ],
+  [
+   "su entrenador lo",
+   19.878,
+   20.471,
+   [
+    "calentar",
+    "grada",
+    "pelearse",
+    "expulsó"
+   ]
+  ],
+  [
+   "sacó a calentar.",
+   20.471,
+   21.49,
+   [
+    "calentar",
+    "grada",
+    "pelearse",
+    "expulsó"
+   ]
+  ],
+  [
+   "Él saltó a",
+   21.49,
+   21.896,
+   [
+    "calentar",
+    "grada",
+    "pelearse",
+    "expulsó"
+   ]
+  ],
+  [
+   "la grada a",
+   21.896,
+   22.24,
+   [
+    "calentar",
+    "grada",
+    "pelearse",
+    "expulsó"
+   ]
+  ],
+  [
+   "pelearse con los",
+   22.24,
+   22.875,
+   [
+    "calentar",
+    "grada",
+    "pelearse",
+    "expulsó"
+   ]
+  ],
+  [
+   "aficionados...",
+   22.875,
+   23.94,
+   [
+    "calentar",
+    "grada",
+    "pelearse",
+    "expulsó"
+   ]
+  ],
+  [
+   "y el árbitro",
+   23.94,
+   24.45,
+   [
+    "calentar",
+    "grada",
+    "pelearse",
+    "expulsó"
+   ]
+  ],
+  [
+   "le expulsó antes",
+   24.45,
+   25.21,
+   [
+    "calentar",
+    "grada",
+    "pelearse",
+    "expulsó"
+   ]
+  ],
+  [
+   "de jugar.",
+   25.21,
+   25.93,
+   [
+    "calentar",
+    "grada",
+    "pelearse",
+    "expulsó"
+   ]
+  ],
+  [
+   "Ojo:",
+   25.93,
+   26.434,
+   [
+    "Ojo",
+    "él",
+    "mismo"
+   ]
+  ],
+  [
+   "buena parte de",
+   26.434,
+   26.976,
+   [
+    "Ojo",
+    "él",
+    "mismo"
+   ]
+  ],
+  [
+   "esta historia la",
+   26.976,
+   27.559,
+   [
+    "Ojo",
+    "él",
+    "mismo"
+   ]
+  ],
+  [
+   "cuenta él mismo.",
+   27.559,
+   28.54,
+   [
+    "Ojo",
+    "él",
+    "mismo"
+   ]
+  ],
+  [
+   "Así que dime:",
+   28.54,
+   29.342,
+   [
+    "genio",
+    "caradura"
+   ]
+  ],
+  [
+   "¿genio o",
+   29.342,
+   29.644,
+   [
+    "genio",
+    "caradura"
+   ]
+  ],
+  [
+   "caradura?",
+   29.644,
+   30.223999999999997,
+   [
+    "genio",
+    "caradura"
+   ]
+  ]
+ ],
+ "total": 31.34,
+ "voice": "assets/voice.wav",
+ "music": "assets/music.wav",
+ "music_vol": 0.12,
+ "voice_dur": 30.54
+}
