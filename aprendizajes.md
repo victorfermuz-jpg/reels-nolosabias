@@ -35,7 +35,7 @@ Actualizado 18-dic-2026, 17:38 (Windsor con date_from/date_to, sin caché: cifra
 - Gancho = **cifra absurda dicha en <2 s y visible en pantalla** (149-0: skip 12 %; 168 h: 24 %). Personaje imposible
   también vale (29 %) y se comparte más. Evitar arrancar con contexto («Navidad de 1937...»).
 - **Un reel por hora, nunca dos en menos de 45 min**: los tres seguidos de las 16:05-16:33 se pisaron.
-  Desde las 17:33 se va al día (fut-26), quedan 4 «listo» (18, 19, 20 h... y el de las 17 h a las 18:30).
+  Desde las 17:33 se va al día (fut-26); quedan 4 «listo» (17-20 h) y solo 3 huecos (18:30, 19:30, 20:30): el de las 20 h pasará a mañana si no hay hueco.
 - Probar en el caption una pregunta con postura («Para mí, un genio. ¿Y tú?») o «Etiqueta a quien...» para sacar comentarios.
 - Windsor: para cifras frescas usa `date_from`/`date_to` con solo el día de hoy (a las 17:38 el rango 17-18 dic venía
   con caché de 82 min y sin fut-25; solo hoy vino sin caché). `create_video_post` dio timeout a 60 s pero publicó:
