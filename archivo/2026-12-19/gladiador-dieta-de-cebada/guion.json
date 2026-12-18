@@ -1,0 +1,15 @@
+{
+ "titulo": "¿Y si fueras gladiador en Roma?",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si fueras gladiador en Roma? Tu comida: cebada. Muchísima cebada.", "clave": ["gladiador", "Roma", "cebada"], "cortes": {"comida": "split"}},
+  {"id": "nick", "texto": "Tanta, que os llamaban los comedores de cebada.", "clave": ["comedores", "cebada"], "cortes": {"llamaban": "split"}},
+  {"id": "meat", "texto": "¿Carne? Casi nada. Eras casi vegetariano.", "clave": ["Carne", "vegetariano"], "cortes": {"Eras": "split"}},
+  {"id": "fat", "texto": "Querían que engordaras: una capa de grasa encima de los músculos.", "clave": ["engordaras", "grasa"], "cortes": {"capa": "split"}},
+  {"id": "cut", "texto": "Así, un tajo sangraba un montón, pero no llegaba a nada importante.", "clave": ["sangraba", "importante"], "cortes": {"pero": "split"}},
+  {"id": "show", "texto": "Más sangre, más espectáculo. Y tú, a seguir luchando.", "clave": ["sangre", "espectáculo", "luchando"], "cortes": {"Y": "split"}},
+  {"id": "ash", "texto": "¿Y para beber? Ceniza de plantas disuelta en agua.", "clave": ["Ceniza", "agua"], "cortes": {"Ceniza": "split"}},
+  {"id": "bones", "texto": "Era su batido de calcio, para que los huesos aguantaran los golpes.", "clave": ["calcio", "huesos", "golpes"], "cortes": {"para": "split"}},
+  {"id": "proof", "texto": "Lo sabemos por sus esqueletos, de un cementerio de gladiadores en Turquía.", "clave": ["esqueletos", "cementerio", "Turquía"], "cortes": {"cementerio": "split"}},
+  {"id": "loop", "texto": "Ahora dime: ¿tú aguantarías a cebada y ceniza siendo gladiador en Roma?", "clave": ["cebada", "ceniza", "gladiador", "Roma"], "cortes": {"cebada": "split"}}
+ ]
+}

@@ -1,0 +1,512 @@
+[
+{
+"text": "¿Y",
+"start": 0.3,
+"end": 0.356
+},
+{
+"text": "si",
+"start": 0.367,
+"end": 0.492
+},
+{
+"text": "fueras",
+"start": 0.502,
+"end": 0.752
+},
+{
+"text": "gladiador",
+"start": 0.762,
+"end": 1.127
+},
+{
+"text": "en",
+"start": 1.138,
+"end": 1.231
+},
+{
+"text": "Roma?",
+"start": 1.242,
+"end": 1.606
+},
+{
+"text": "Tu",
+"start": 1.98,
+"end": 2.047
+},
+{
+"text": "comida:",
+"start": 2.057,
+"end": 2.411
+},
+{
+"text": "cebada.",
+"start": 2.62,
+"end": 3.047
+},
+{
+"text": "Muchísima",
+"start": 3.3,
+"end": 3.752
+},
+{
+"text": "cebada.",
+"start": 3.762,
+"end": 4.221
+},
+{
+"text": "Tanta,",
+"start": 4.47,
+"end": 4.73
+},
+{
+"text": "que",
+"start": 4.917,
+"end": 5.011
+},
+{
+"text": "os",
+"start": 5.022,
+"end": 5.115
+},
+{
+"text": "llamaban",
+"start": 5.126,
+"end": 5.417
+},
+{
+"text": "los",
+"start": 5.428,
+"end": 5.553
+},
+{
+"text": "comedores",
+"start": 5.563,
+"end": 5.959
+},
+{
+"text": "de",
+"start": 5.97,
+"end": 6.042
+},
+{
+"text": "cebada.",
+"start": 6.053,
+"end": 6.542
+},
+{
+"text": "¿Carne?",
+"start": 6.76,
+"end": 7.129
+},
+{
+"text": "Casi",
+"start": 7.52,
+"end": 7.707
+},
+{
+"text": "nada.",
+"start": 7.717,
+"end": 8.061
+},
+{
+"text": "Eras",
+"start": 8.31,
+"end": 8.512
+},
+{
+"text": "casi",
+"start": 8.522,
+"end": 8.741
+},
+{
+"text": "vegetariano.",
+"start": 8.752,
+"end": 9.439
+},
+{
+"text": "Querían",
+"start": 9.66,
+"end": 9.935
+},
+{
+"text": "que",
+"start": 9.945,
+"end": 10.029
+},
+{
+"text": "engordaras:",
+"start": 10.039,
+"end": 10.55
+},
+{
+"text": "una",
+"start": 10.737,
+"end": 10.841
+},
+{
+"text": "capa",
+"start": 10.852,
+"end": 11.07
+},
+{
+"text": "de",
+"start": 11.081,
+"end": 11.154
+},
+{
+"text": "grasa",
+"start": 11.164,
+"end": 11.404
+},
+{
+"text": "encima",
+"start": 11.414,
+"end": 11.716
+},
+{
+"text": "de",
+"start": 11.727,
+"end": 11.789
+},
+{
+"text": "los",
+"start": 11.8,
+"end": 11.925
+},
+{
+"text": "músculos.",
+"start": 11.935,
+"end": 12.497
+},
+{
+"text": "Así,",
+"start": 12.75,
+"end": 13.031
+},
+{
+"text": "un",
+"start": 13.302,
+"end": 13.395
+},
+{
+"text": "tajo",
+"start": 13.406,
+"end": 13.635
+},
+{
+"text": "sangraba",
+"start": 13.645,
+"end": 13.989
+},
+{
+"text": "un",
+"start": 14.0,
+"end": 14.072
+},
+{
+"text": "montón,",
+"start": 14.083,
+"end": 14.479
+},
+{
+"text": "pero",
+"start": 14.666,
+"end": 14.812
+},
+{
+"text": "no",
+"start": 14.822,
+"end": 14.916
+},
+{
+"text": "llegaba",
+"start": 14.927,
+"end": 15.197
+},
+{
+"text": "a",
+"start": 15.208,
+"end": 15.239
+},
+{
+"text": "nada",
+"start": 15.25,
+"end": 15.427
+},
+{
+"text": "importante.",
+"start": 15.437,
+"end": 16.083
+},
+{
+"text": "Más",
+"start": 16.3,
+"end": 16.471
+},
+{
+"text": "sangre,",
+"start": 16.482,
+"end": 16.794
+},
+{
+"text": "más",
+"start": 17.044,
+"end": 17.211
+},
+{
+"text": "espectáculo.",
+"start": 17.221,
+"end": 17.888
+},
+{
+"text": "Y",
+"start": 18.12,
+"end": 18.172
+},
+{
+"text": "tú,",
+"start": 18.182,
+"end": 18.37
+},
+{
+"text": "a",
+"start": 18.568,
+"end": 18.62
+},
+{
+"text": "seguir",
+"start": 18.63,
+"end": 18.901
+},
+{
+"text": "luchando.",
+"start": 18.911,
+"end": 19.463
+},
+{
+"text": "¿Y",
+"start": 19.7,
+"end": 19.741
+},
+{
+"text": "para",
+"start": 19.752,
+"end": 19.908
+},
+{
+"text": "beber?",
+"start": 19.918,
+"end": 20.325
+},
+{
+"text": "Ceniza",
+"start": 20.69,
+"end": 20.967
+},
+{
+"text": "de",
+"start": 20.977,
+"end": 21.06
+},
+{
+"text": "plantas",
+"start": 21.071,
+"end": 21.383
+},
+{
+"text": "disuelta",
+"start": 21.394,
+"end": 21.748
+},
+{
+"text": "en",
+"start": 21.758,
+"end": 21.842
+},
+{
+"text": "agua.",
+"start": 21.852,
+"end": 22.248
+},
+{
+"text": "Era",
+"start": 22.46,
+"end": 22.595
+},
+{
+"text": "su",
+"start": 22.605,
+"end": 22.709
+},
+{
+"text": "batido",
+"start": 22.72,
+"end": 22.99
+},
+{
+"text": "de",
+"start": 23.001,
+"end": 23.074
+},
+{
+"text": "calcio,",
+"start": 23.084,
+"end": 23.522
+},
+{
+"text": "para",
+"start": 23.72,
+"end": 23.876
+},
+{
+"text": "que",
+"start": 23.886,
+"end": 23.97
+},
+{
+"text": "los",
+"start": 23.98,
+"end": 24.115
+},
+{
+"text": "huesos",
+"start": 24.126,
+"end": 24.397
+},
+{
+"text": "aguantaran",
+"start": 24.407,
+"end": 24.813
+},
+{
+"text": "los",
+"start": 24.824,
+"end": 24.959
+},
+{
+"text": "golpes.",
+"start": 24.97,
+"end": 25.48
+},
+{
+"text": "Lo",
+"start": 25.69,
+"end": 25.789
+},
+{
+"text": "sabemos",
+"start": 25.8,
+"end": 26.133
+},
+{
+"text": "por",
+"start": 26.143,
+"end": 26.268
+},
+{
+"text": "sus",
+"start": 26.279,
+"end": 26.414
+},
+{
+"text": "esqueletos,",
+"start": 26.425,
+"end": 26.945
+},
+{
+"text": "de",
+"start": 27.143,
+"end": 27.237
+},
+{
+"text": "un",
+"start": 27.248,
+"end": 27.362
+},
+{
+"text": "cementerio",
+"start": 27.373,
+"end": 27.82
+},
+{
+"text": "de",
+"start": 27.831,
+"end": 27.893
+},
+{
+"text": "gladiadores",
+"start": 27.904,
+"end": 28.352
+},
+{
+"text": "en",
+"start": 28.362,
+"end": 28.445
+},
+{
+"text": "Turquía.",
+"start": 28.456,
+"end": 28.945
+},
+{
+"text": "Ahora",
+"start": 29.18,
+"end": 29.372
+},
+{
+"text": "dime:",
+"start": 29.382,
+"end": 29.663
+},
+{
+"text": "¿tú",
+"start": 29.872,
+"end": 29.976
+},
+{
+"text": "aguantarías",
+"start": 29.986,
+"end": 30.497
+},
+{
+"text": "a",
+"start": 30.507,
+"end": 30.559
+},
+{
+"text": "cebada",
+"start": 30.57,
+"end": 30.872
+},
+{
+"text": "y",
+"start": 30.882,
+"end": 30.934
+},
+{
+"text": "ceniza",
+"start": 30.945,
+"end": 31.288
+},
+{
+"text": "siendo",
+"start": 31.299,
+"end": 31.559
+},
+{
+"text": "gladiador",
+"start": 31.57,
+"end": 31.955
+},
+{
+"text": "en",
+"start": 31.965,
+"end": 32.059
+},
+{
+"text": "Roma?",
+"start": 32.07,
+"end": 32.434
+}
+]
