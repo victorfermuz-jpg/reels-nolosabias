@@ -1,0 +1,592 @@
+[
+{
+"text": "¿Y",
+"start": 0.3,
+"end": 0.336
+},
+{
+"text": "si",
+"start": 0.346,
+"end": 0.45
+},
+{
+"text": "te",
+"start": 0.461,
+"end": 0.544
+},
+{
+"text": "quedas",
+"start": 0.555,
+"end": 0.794
+},
+{
+"text": "encerrado",
+"start": 0.805,
+"end": 1.232
+},
+{
+"text": "en",
+"start": 1.242,
+"end": 1.294
+},
+{
+"text": "el",
+"start": 1.305,
+"end": 1.377
+},
+{
+"text": "ascensor",
+"start": 1.388,
+"end": 1.794
+},
+{
+"text": "todo",
+"start": 1.805,
+"end": 1.971
+},
+{
+"text": "el",
+"start": 1.982,
+"end": 2.055
+},
+{
+"text": "finde?",
+"start": 2.065,
+"end": 2.471
+},
+{
+"text": "A",
+"start": 2.86,
+"end": 2.88
+},
+{
+"text": "Nicholas",
+"start": 2.891,
+"end": 3.287
+},
+{
+"text": "White",
+"start": 3.297,
+"end": 3.526
+},
+{
+"text": "le",
+"start": 3.537,
+"end": 3.62
+},
+{
+"text": "pasó",
+"start": 3.63,
+"end": 3.849
+},
+{
+"text": "de",
+"start": 3.86,
+"end": 3.932
+},
+{
+"text": "verdad.",
+"start": 3.943,
+"end": 4.287
+},
+{
+"text": "Cuarenta",
+"start": 4.56,
+"end": 4.856
+},
+{
+"text": "y",
+"start": 4.867,
+"end": 4.929
+},
+{
+"text": "una",
+"start": 4.94,
+"end": 5.085
+},
+{
+"text": "horas.",
+"start": 5.096,
+"end": 5.554
+},
+{
+"text": "Nueva",
+"start": 5.77,
+"end": 5.993
+},
+{
+"text": "York,",
+"start": 6.004,
+"end": 6.222
+},
+{
+"text": "mil",
+"start": 6.389,
+"end": 6.535
+},
+{
+"text": "novecientos",
+"start": 6.545,
+"end": 7.035
+},
+{
+"text": "noventa",
+"start": 7.045,
+"end": 7.316
+},
+{
+"text": "y",
+"start": 7.327,
+"end": 7.347
+},
+{
+"text": "nueve.",
+"start": 7.358,
+"end": 7.775
+},
+{
+"text": "Viernes,",
+"start": 7.99,
+"end": 8.385
+},
+{
+"text": "once",
+"start": 8.583,
+"end": 8.781
+},
+{
+"text": "de",
+"start": 8.792,
+"end": 8.854
+},
+{
+"text": "la",
+"start": 8.865,
+"end": 8.927
+},
+{
+"text": "noche.",
+"start": 8.938,
+"end": 9.354
+},
+{
+"text": "Baja",
+"start": 9.61,
+"end": 9.844
+},
+{
+"text": "a",
+"start": 9.854,
+"end": 9.896
+},
+{
+"text": "fumar",
+"start": 9.906,
+"end": 10.146
+},
+{
+"text": "un",
+"start": 10.156,
+"end": 10.25
+},
+{
+"text": "cigarro.",
+"start": 10.26,
+"end": 10.781
+},
+{
+"text": "El",
+"start": 10.98,
+"end": 11.052
+},
+{
+"text": "ascensor",
+"start": 11.062,
+"end": 11.479
+},
+{
+"text": "pega",
+"start": 11.49,
+"end": 11.687
+},
+{
+"text": "un",
+"start": 11.698,
+"end": 11.792
+},
+{
+"text": "tirón...",
+"start": 11.802,
+"end": 12.219
+},
+{
+"text": "y",
+"start": 12.6,
+"end": 12.641
+},
+{
+"text": "se",
+"start": 12.652,
+"end": 12.777
+},
+{
+"text": "para.",
+"start": 12.787,
+"end": 13.11
+},
+{
+"text": "Pulsa",
+"start": 13.37,
+"end": 13.603
+},
+{
+"text": "la",
+"start": 13.614,
+"end": 13.676
+},
+{
+"text": "alarma.",
+"start": 13.687,
+"end": 14.135
+},
+{
+"text": "Grita.",
+"start": 14.37,
+"end": 14.738
+},
+{
+"text": "Nadie",
+"start": 15.02,
+"end": 15.28
+},
+{
+"text": "viene.",
+"start": 15.29,
+"end": 15.665
+},
+{
+"text": "Y",
+"start": 15.92,
+"end": 15.987
+},
+{
+"text": "una",
+"start": 15.997,
+"end": 16.133
+},
+{
+"text": "cámara",
+"start": 16.143,
+"end": 16.425
+},
+{
+"text": "de",
+"start": 16.435,
+"end": 16.529
+},
+{
+"text": "seguridad",
+"start": 16.539,
+"end": 16.987
+},
+{
+"text": "lo",
+"start": 16.997,
+"end": 17.102
+},
+{
+"text": "graba",
+"start": 17.112,
+"end": 17.331
+},
+{
+"text": "todo.",
+"start": 17.341,
+"end": 17.706
+},
+{
+"text": "Sin",
+"start": 17.95,
+"end": 18.142
+},
+{
+"text": "comida.",
+"start": 18.153,
+"end": 18.611
+},
+{
+"text": "Sin",
+"start": 18.84,
+"end": 19.022
+},
+{
+"text": "agua.",
+"start": 19.032,
+"end": 19.387
+},
+{
+"text": "Duerme",
+"start": 19.63,
+"end": 19.879
+},
+{
+"text": "en",
+"start": 19.89,
+"end": 19.952
+},
+{
+"text": "el",
+"start": 19.962,
+"end": 20.056
+},
+{
+"text": "suelo.",
+"start": 20.067,
+"end": 20.473
+},
+{
+"text": "Pasa",
+"start": 20.71,
+"end": 20.907
+},
+{
+"text": "todo",
+"start": 20.918,
+"end": 21.116
+},
+{
+"text": "el",
+"start": 21.126,
+"end": 21.21
+},
+{
+"text": "sábado",
+"start": 21.22,
+"end": 21.522
+},
+{
+"text": "ahí",
+"start": 21.533,
+"end": 21.647
+},
+{
+"text": "dentro.",
+"start": 21.658,
+"end": 22.126
+},
+{
+"text": "Y",
+"start": 22.36,
+"end": 22.391
+},
+{
+"text": "la",
+"start": 22.401,
+"end": 22.495
+},
+{
+"text": "noche",
+"start": 22.505,
+"end": 22.766
+},
+{
+"text": "del",
+"start": 22.776,
+"end": 22.912
+},
+{
+"text": "sábado.",
+"start": 22.922,
+"end": 23.422
+},
+{
+"text": "Hasta",
+"start": 23.65,
+"end": 23.847
+},
+{
+"text": "que",
+"start": 23.858,
+"end": 23.952
+},
+{
+"text": "el",
+"start": 23.962,
+"end": 24.025
+},
+{
+"text": "domingo",
+"start": 24.035,
+"end": 24.368
+},
+{
+"text": "por",
+"start": 24.379,
+"end": 24.504
+},
+{
+"text": "la",
+"start": 24.514,
+"end": 24.597
+},
+{
+"text": "tarde,",
+"start": 24.608,
+"end": 24.952
+},
+{
+"text": "por",
+"start": 25.129,
+"end": 25.275
+},
+{
+"text": "fin,",
+"start": 25.285,
+"end": 25.525
+},
+{
+"text": "las",
+"start": 25.702,
+"end": 25.847
+},
+{
+"text": "puertas",
+"start": 25.858,
+"end": 26.15
+},
+{
+"text": "se",
+"start": 26.16,
+"end": 26.254
+},
+{
+"text": "abren.",
+"start": 26.264,
+"end": 26.67
+},
+{
+"text": "Si",
+"start": 26.9,
+"end": 27.009
+},
+{
+"text": "algún",
+"start": 27.02,
+"end": 27.217
+},
+{
+"text": "día",
+"start": 27.228,
+"end": 27.374
+},
+{
+"text": "te",
+"start": 27.384,
+"end": 27.478
+},
+{
+"text": "pasa,",
+"start": 27.488,
+"end": 27.78
+},
+{
+"text": "no",
+"start": 28.009,
+"end": 28.092
+},
+{
+"text": "intentes",
+"start": 28.103,
+"end": 28.447
+},
+{
+"text": "salir:",
+"start": 28.457,
+"end": 28.738
+},
+{
+"text": "lo",
+"start": 28.947,
+"end": 29.02
+},
+{
+"text": "más",
+"start": 29.03,
+"end": 29.176
+},
+{
+"text": "seguro",
+"start": 29.186,
+"end": 29.468
+},
+{
+"text": "es",
+"start": 29.478,
+"end": 29.582
+},
+{
+"text": "quedarte",
+"start": 29.593,
+"end": 29.895
+},
+{
+"text": "dentro.",
+"start": 29.905,
+"end": 30.332
+},
+{
+"text": "Y",
+"start": 30.57,
+"end": 30.637
+},
+{
+"text": "ahora",
+"start": 30.648,
+"end": 30.835
+},
+{
+"text": "dime...",
+"start": 30.845,
+"end": 31.179
+},
+{
+"text": "¿te",
+"start": 31.57,
+"end": 31.616
+},
+{
+"text": "atreves",
+"start": 31.626,
+"end": 31.97
+},
+{
+"text": "a",
+"start": 31.98,
+"end": 32.022
+},
+{
+"text": "coger",
+"start": 32.033,
+"end": 32.283
+},
+{
+"text": "el",
+"start": 32.293,
+"end": 32.355
+},
+{
+"text": "ascensor",
+"start": 32.366,
+"end": 32.762
+},
+{
+"text": "este",
+"start": 32.772,
+"end": 32.939
+},
+{
+"text": "finde?",
+"start": 32.949,
+"end": 33.324
+}
+]

@@ -1,0 +1,16 @@
+{
+ "titulo": "¿Y si te quedas encerrado en el ascensor todo el finde?",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si te quedas encerrado en el ascensor todo el finde?", "clave": ["encerrado", "finde"], "cortes": {"ascensor": "split"}},
+  {"id": "hours", "texto": "A Nicholas White le pasó de verdad. Cuarenta y una horas.", "clave": ["verdad", "Cuarenta", "una", "horas"]},
+  {"id": "city", "texto": "Nueva York, mil novecientos noventa y nueve. Viernes, once de la noche.", "clave": ["Nueva", "York", "Viernes", "once"], "cortes": {"Viernes": "split"}},
+  {"id": "stuck", "texto": "Baja a fumar un cigarro. El ascensor pega un tirón... y se para.", "clave": ["fumar", "tirón", "para"], "cortes": {"El": "split"}},
+  {"id": "alarm", "texto": "Pulsa la alarma. Grita. Nadie viene.", "clave": ["alarma", "Grita", "Nadie"], "cortes": {"Nadie": "split"}},
+  {"id": "cam", "texto": "Y una cámara de seguridad lo graba todo.", "clave": ["cámara", "todo"]},
+  {"id": "nofood", "texto": "Sin comida. Sin agua. Duerme en el suelo.", "clave": ["comida", "agua", "suelo"], "cortes": {"Duerme": "split"}},
+  {"id": "days", "texto": "Pasa todo el sábado ahí dentro. Y la noche del sábado.", "clave": ["sábado", "noche"], "cortes": {"Y": "split"}},
+  {"id": "rescue", "texto": "Hasta que el domingo por la tarde, por fin, las puertas se abren.", "clave": ["domingo", "abren"], "cortes": {"las": "split"}},
+  {"id": "safe", "texto": "Si algún día te pasa, no intentes salir: lo más seguro es quedarte dentro.", "clave": ["salir", "seguro", "dentro"], "cortes": {"lo": "split"}},
+  {"id": "loop", "texto": "Y ahora dime... ¿te atreves a coger el ascensor este finde?", "clave": ["atreves", "ascensor", "finde"]}
+ ]
+}
