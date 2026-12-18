@@ -80,1394 +80,1380 @@
 {
 "text": "en",
 "start": 2.575,
-"end": 2.679,
+"end": 2.69,
 "line": 1,
 "sp": "N"
 },
 {
 "text": "punto",
-"start": 2.69,
-"end": 3.033,
+"start": 2.7,
+"end": 3.044,
 "line": 1,
 "sp": "N"
 },
 {
 "text": "todo",
-"start": 3.2,
-"end": 3.377,
+"start": 3.221,
+"end": 3.408,
 "line": 1,
 "sp": "N"
 },
 {
-"text": "el",
-"start": 3.388,
-"end": 3.46,
+"text": "se",
+"start": 3.419,
+"end": 3.523,
 "line": 1,
 "sp": "N"
 },
 {
-"text": "pueblo",
-"start": 3.471,
-"end": 3.7,
+"text": "da",
+"start": 3.533,
+"end": 3.606,
 "line": 1,
 "sp": "N"
 },
 {
-"text": "camina",
-"start": 3.71,
-"end": 4.002,
+"text": "la",
+"start": 3.617,
+"end": 3.69,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "vuelta",
+"start": 3.7,
+"end": 3.96,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 3.971,
+"end": 4.023,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "andamos",
+"start": 4.033,
+"end": 4.367,
 "line": 1,
 "sp": "N"
 },
 {
 "text": "por",
-"start": 4.012,
-"end": 4.127,
+"start": 4.377,
+"end": 4.492,
 "line": 1,
 "sp": "N"
 },
 {
 "text": "el",
-"start": 4.138,
-"end": 4.21,
+"start": 4.502,
+"end": 4.575,
 "line": 1,
 "sp": "N"
 },
 {
 "text": "techo",
-"start": 4.221,
-"end": 4.648,
+"start": 4.585,
+"end": 5.012,
 "line": 1,
 "sp": "N"
 },
 {
-"text": "Los",
-"start": 4.58,
-"end": 4.83,
-"line": 2,
-"sp": "N"
-},
-{
-"text": "niños",
-"start": 4.84,
-"end": 5.07,
-"line": 2,
-"sp": "N"
-},
-{
-"text": "vamos",
-"start": 5.08,
-"end": 5.32,
-"line": 2,
-"sp": "N"
-},
-{
-"text": "atados",
-"start": 5.33,
-"end": 5.663,
-"line": 2,
-"sp": "N"
-},
-{
-"text": "con",
-"start": 5.674,
-"end": 5.799,
-"line": 2,
-"sp": "N"
-},
-{
-"text": "una",
-"start": 5.809,
-"end": 5.934,
-"line": 2,
-"sp": "N"
-},
-{
-"text": "cuerda",
-"start": 5.945,
-"end": 6.267,
-"line": 2,
-"sp": "N"
-},
-{
-"text": "como",
-"start": 6.465,
-"end": 6.653,
-"line": 2,
-"sp": "N"
-},
-{
-"text": "globos",
-"start": 6.663,
-"end": 7.142,
-"line": 2,
-"sp": "N"
-},
-{
 "text": "El",
-"start": 7.126,
-"end": 7.313,
-"line": 3,
+"start": 4.966,
+"end": 5.153,
+"line": 2,
 "sp": "N"
 },
 {
 "text": "panadero",
-"start": 7.324,
-"end": 7.709,
-"line": 3,
+"start": 5.164,
+"end": 5.539,
+"line": 2,
 "sp": "N"
 },
 {
-"text": "pega",
-"start": 7.72,
-"end": 7.938,
-"line": 3,
+"text": "amasa",
+"start": 5.549,
+"end": 5.83,
+"line": 2,
 "sp": "N"
 },
 {
-"text": "las",
-"start": 7.949,
-"end": 8.105,
-"line": 3,
+"text": "boca",
+"start": 5.841,
+"end": 6.039,
+"line": 2,
 "sp": "N"
 },
 {
-"text": "barras",
-"start": 8.115,
-"end": 8.386,
-"line": 3,
+"text": "abajo",
+"start": 6.049,
+"end": 6.518,
+"line": 2,
 "sp": "N"
 },
 {
-"text": "de",
-"start": 8.397,
-"end": 8.47,
-"line": 3,
-"sp": "N"
-},
-{
-"text": "pan",
-"start": 8.48,
-"end": 8.636,
-"line": 3,
-"sp": "N"
-},
-{
-"text": "con",
-"start": 8.647,
-"end": 8.813,
-"line": 3,
-"sp": "N"
-},
-{
-"text": "celo",
-"start": 8.824,
-"end": 9.22,
-"line": 3,
-"sp": "N"
-},
-{
-"text": "Y",
-"start": 9.166,
-"end": 9.291,
-"line": 4,
-"sp": "N"
-},
-{
-"text": "los",
-"start": 9.301,
-"end": 9.457,
-"line": 4,
+"text": "Los",
+"start": 7.228,
+"end": 7.478,
+"line": 2,
 "sp": "N"
 },
 {
 "text": "perros",
-"start": 9.468,
-"end": 9.76,
-"line": 4,
+"start": 7.489,
+"end": 7.749,
+"line": 2,
 "sp": "N"
 },
 {
-"text": "salen",
-"start": 9.77,
-"end": 10.02,
-"line": 4,
+"text": "llevan",
+"start": 7.76,
+"end": 7.999,
+"line": 2,
 "sp": "N"
 },
 {
-"text": "a",
-"start": 10.03,
-"end": 10.072,
-"line": 4,
+"text": "botas",
+"start": 8.01,
+"end": 8.26,
+"line": 2,
 "sp": "N"
 },
 {
-"text": "pasear",
-"start": 10.082,
-"end": 10.405,
-"line": 4,
+"text": "de",
+"start": 8.27,
+"end": 8.332,
+"line": 2,
 "sp": "N"
 },
 {
-"text": "con",
-"start": 10.416,
-"end": 10.551,
-"line": 4,
-"sp": "N"
-},
-{
-"text": "casco",
-"start": 10.562,
-"end": 11.02,
-"line": 4,
+"text": "imán",
+"start": 8.343,
+"end": 8.728,
+"line": 2,
 "sp": "N"
 },
 {
 "text": "Y",
-"start": 10.986,
-"end": 11.132,
-"line": 5,
+"start": 8.69,
+"end": 8.846,
+"line": 3,
 "sp": "N"
 },
 {
-"text": "mi",
-"start": 11.142,
-"end": 11.246,
-"line": 5,
-"sp": "N"
-},
-{
-"text": "abuela",
-"start": 11.257,
-"end": 11.538,
-"line": 5,
-"sp": "N"
-},
-{
-"text": "tiende",
-"start": 11.548,
-"end": 11.788,
-"line": 5,
-"sp": "N"
-},
-{
-"text": "la",
-"start": 11.798,
-"end": 11.882,
-"line": 5,
-"sp": "N"
-},
-{
-"text": "ropa",
-"start": 11.892,
-"end": 12.121,
-"line": 5,
-"sp": "N"
-},
-{
-"text": "en",
-"start": 12.132,
-"end": 12.194,
-"line": 5,
-"sp": "N"
-},
-{
-"text": "el",
-"start": 12.205,
-"end": 12.298,
-"line": 5,
-"sp": "N"
-},
-{
-"text": "suelo",
-"start": 12.309,
-"end": 12.736,
-"line": 5,
-"sp": "N"
-},
-{
-"text": "Yo",
-"start": 12.666,
-"end": 12.874,
-"line": 6,
-"sp": "N"
-},
-{
-"text": "nunca",
-"start": 12.885,
-"end": 13.114,
-"line": 6,
-"sp": "N"
-},
-{
-"text": "me",
-"start": 13.124,
-"end": 13.218,
-"line": 6,
-"sp": "N"
-},
-{
-"text": "suelto",
-"start": 13.228,
-"end": 13.687,
-"line": 6,
-"sp": "N"
-},
-{
-"text": "Mi",
-"start": 14.397,
-"end": 14.585,
-"line": 6,
-"sp": "N"
-},
-{
-"text": "madre",
-"start": 14.595,
-"end": 14.814,
-"line": 6,
-"sp": "N"
-},
-{
-"text": "dice",
-"start": 14.824,
-"end": 15.053,
-"line": 6,
-"sp": "N"
-},
-{
-"text": "que",
-"start": 15.064,
-"end": 15.137,
-"line": 6,
+"text": "a",
+"start": 8.857,
+"end": 8.898,
+"line": 3,
 "sp": "N"
 },
 {
 "text": "los",
-"start": 15.147,
-"end": 15.272,
-"line": 6,
+"start": 8.909,
+"end": 9.023,
+"line": 3,
 "sp": "N"
 },
 {
 "text": "niños",
-"start": 15.282,
-"end": 15.543,
-"line": 6,
+"start": 9.034,
+"end": 9.284,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "nos",
+"start": 9.294,
+"end": 9.461,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "atan",
+"start": 9.471,
+"end": 9.659,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 9.669,
+"end": 9.7,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "una",
+"start": 9.711,
+"end": 9.857,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "farola",
+"start": 9.867,
+"end": 10.211,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "como",
+"start": 10.388,
+"end": 10.586,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "globos",
+"start": 10.596,
+"end": 11.117,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "No",
+"start": 11.115,
+"end": 11.293,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "te",
+"start": 11.293,
+"end": 11.416,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "sueltes",
+"start": 11.438,
+"end": 11.84,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "nunca",
+"start": 11.84,
+"end": 12.197,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "Mi",
+"start": 12.346,
+"end": 12.544,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "madre",
+"start": 12.554,
+"end": 12.773,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "lo",
+"start": 12.783,
+"end": 12.867,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "repite",
+"start": 12.877,
+"end": 13.19,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "cada",
+"start": 13.2,
+"end": 13.387,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "día",
+"start": 13.398,
+"end": 13.752,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "Porque",
+"start": 14.467,
+"end": 14.727,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 14.737,
+"end": 14.862,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "niños",
+"start": 14.873,
+"end": 15.112,
+"line": 5,
 "sp": "N"
 },
 {
 "text": "que",
-"start": 15.553,
-"end": 15.626,
-"line": 6,
+"start": 15.123,
+"end": 15.196,
+"line": 5,
 "sp": "N"
 },
 {
 "text": "se",
-"start": 15.637,
-"end": 15.73,
-"line": 6,
+"start": 15.206,
+"end": 15.3,
+"line": 5,
 "sp": "N"
 },
 {
 "text": "sueltan",
-"start": 15.741,
-"end": 16.053,
-"line": 6,
+"start": 15.31,
+"end": 15.654,
+"line": 5,
 "sp": "N"
 },
 {
 "text": "no",
-"start": 16.064,
-"end": 16.157,
-"line": 6,
+"start": 15.873,
+"end": 15.967,
+"line": 5,
 "sp": "N"
 },
 {
 "text": "vuelven",
-"start": 16.168,
-"end": 16.647,
+"start": 15.977,
+"end": 16.446,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "Un",
+"start": 16.426,
+"end": 16.624,
 "line": 6,
 "sp": "N"
 },
 {
-"text": "Agárrate",
-"start": 16.665,
-"end": 17.156,
-"line": 7,
-"sp": "B"
-},
-{
-"text": "fuerte",
-"start": 17.156,
-"end": 17.535,
-"line": 7,
-"sp": "B"
-},
-{
-"text": "cariño",
-"start": 17.546,
-"end": 17.959,
-"line": 7,
-"sp": "B"
-},
-{
-"text": "Pero",
-"start": 18.1,
-"end": 18.329,
-"line": 8,
-"sp": "N"
-},
-{
-"text": "ayer",
-"start": 18.34,
-"end": 18.59,
-"line": 8,
+"text": "martes",
+"start": 16.634,
+"end": 17.04,
+"line": 6,
 "sp": "N"
 },
 {
 "text": "a",
-"start": 18.788,
-"end": 18.819,
-"line": 8,
+"start": 17.207,
+"end": 17.238,
+"line": 6,
 "sp": "N"
 },
 {
 "text": "las",
-"start": 18.829,
-"end": 18.975,
-"line": 8,
+"start": 17.249,
+"end": 17.395,
+"line": 6,
 "sp": "N"
 },
 {
 "text": "tres",
-"start": 18.985,
-"end": 19.277,
-"line": 8,
+"start": 17.405,
+"end": 17.686,
+"line": 6,
 "sp": "N"
 },
 {
 "text": "mi",
-"start": 19.496,
-"end": 19.6,
-"line": 8,
+"start": 17.905,
+"end": 18.009,
+"line": 6,
 "sp": "N"
 },
 {
 "text": "cuerda",
-"start": 19.61,
-"end": 19.85,
-"line": 8,
+"start": 18.02,
+"end": 18.28,
+"line": 6,
 "sp": "N"
 },
 {
-"text": "se",
-"start": 19.86,
-"end": 19.965,
-"line": 8,
+"text": "hizo",
+"start": 18.29,
+"end": 18.467,
+"line": 6,
 "sp": "N"
 },
 {
-"text": "rompió",
-"start": 19.975,
-"end": 20.465,
-"line": 8,
+"text": "crac",
+"start": 18.478,
+"end": 18.832,
+"line": 6,
 "sp": "N"
 },
 {
 "text": "Y",
-"start": 20.416,
-"end": 20.572,
-"line": 9,
+"start": 18.782,
+"end": 18.887,
+"line": 7,
 "sp": "N"
 },
 {
-"text": "empecé",
-"start": 20.582,
-"end": 20.895,
-"line": 9,
-"sp": "N"
-},
-{
-"text": "a",
-"start": 20.905,
-"end": 20.957,
-"line": 9,
-"sp": "N"
-},
-{
-"text": "caer",
-"start": 20.968,
-"end": 21.249,
-"line": 9,
+"text": "caí",
+"start": 18.897,
+"end": 19.147,
+"line": 7,
 "sp": "N"
 },
 {
 "text": "hacia",
-"start": 21.437,
-"end": 21.593,
-"line": 9,
+"start": 19.158,
+"end": 19.355,
+"line": 7,
 "sp": "N"
 },
 {
-"text": "el",
-"start": 21.603,
-"end": 21.676,
-"line": 9,
-"sp": "N"
-},
-{
-"text": "cielo",
-"start": 21.687,
-"end": 22.114,
-"line": 9,
+"text": "arriba",
+"start": 19.366,
+"end": 19.782,
+"line": 7,
 "sp": "N"
 },
 {
 "text": "Pasé",
-"start": 22.076,
-"end": 22.336,
-"line": 10,
+"start": 20.497,
+"end": 20.757,
+"line": 7,
 "sp": "N"
 },
 {
 "text": "las",
-"start": 22.347,
-"end": 22.492,
-"line": 10,
+"start": 20.768,
+"end": 20.914,
+"line": 7,
 "sp": "N"
 },
 {
 "text": "nubes",
-"start": 22.503,
-"end": 22.992,
-"line": 10,
+"start": 20.924,
+"end": 21.414,
+"line": 7,
 "sp": "N"
 },
 {
 "text": "Pasé",
-"start": 23.703,
-"end": 23.953,
-"line": 10,
+"start": 22.132,
+"end": 22.393,
+"line": 7,
 "sp": "N"
 },
 {
-"text": "a",
-"start": 23.963,
-"end": 23.995,
-"line": 10,
+"text": "los",
+"start": 22.403,
+"end": 22.539,
+"line": 7,
 "sp": "N"
 },
 {
-"text": "un",
-"start": 24.005,
-"end": 24.088,
-"line": 10,
-"sp": "N"
-},
-{
-"text": "pájaro",
-"start": 24.099,
-"end": 24.39,
-"line": 10,
-"sp": "N"
-},
-{
-"text": "muy",
-"start": 24.401,
-"end": 24.526,
-"line": 10,
-"sp": "N"
-},
-{
-"text": "confundido",
-"start": 24.536,
-"end": 25.224,
-"line": 10,
+"text": "aviones",
+"start": 22.549,
+"end": 23.091,
+"line": 7,
 "sp": "N"
 },
 {
 "text": "Y",
-"start": 25.19,
-"end": 25.336,
-"line": 11,
+"start": 23.066,
+"end": 23.201,
+"line": 8,
 "sp": "N"
 },
 {
-"text": "cuando",
-"start": 25.346,
-"end": 25.575,
-"line": 11,
+"text": "me",
+"start": 23.212,
+"end": 23.285,
+"line": 8,
 "sp": "N"
 },
 {
-"text": "pensaba",
-"start": 25.586,
-"end": 25.961,
-"line": 11,
-"sp": "N"
-},
-{
-"text": "que",
-"start": 25.971,
-"end": 26.065,
-"line": 11,
-"sp": "N"
-},
-{
-"text": "acabaría",
-"start": 26.075,
-"end": 26.43,
-"line": 11,
-"sp": "N"
-},
-{
-"text": "en",
-"start": 26.44,
-"end": 26.502,
-"line": 11,
-"sp": "N"
-},
-{
-"text": "el",
-"start": 26.513,
-"end": 26.586,
-"line": 11,
-"sp": "N"
-},
-{
-"text": "espacio",
-"start": 26.596,
-"end": 27.065,
-"line": 11,
-"sp": "N"
-},
-{
-"text": "choqué",
-"start": 27.284,
-"end": 27.513,
-"line": 11,
+"text": "estampé",
+"start": 23.295,
+"end": 23.628,
+"line": 8,
 "sp": "N"
 },
 {
 "text": "contra",
-"start": 27.523,
-"end": 27.794,
-"line": 11,
-"sp": "N"
-},
-{
-"text": "algo",
-"start": 27.805,
-"end": 28.002,
-"line": 11,
-"sp": "N"
-},
-{
-"text": "duro",
-"start": 28.013,
-"end": 28.377,
-"line": 11,
-"sp": "N"
-},
-{
-"text": "Era",
-"start": 28.36,
-"end": 28.6,
-"line": 12,
+"start": 23.639,
+"end": 23.878,
+"line": 8,
 "sp": "N"
 },
 {
 "text": "un",
-"start": 28.61,
-"end": 28.714,
-"line": 12,
+"start": 23.889,
+"end": 23.982,
+"line": 8,
 "sp": "N"
 },
 {
 "text": "suelo",
-"start": 28.725,
-"end": 29.141,
-"line": 12,
+"start": 23.993,
+"end": 24.43,
+"line": 8,
 "sp": "N"
 },
 {
-"text": "Encima",
-"start": 29.848,
-"end": 30.243,
-"line": 12,
+"text": "Arriba",
+"start": 25.145,
+"end": 25.624,
+"line": 8,
 "sp": "N"
 },
 {
-"text": "del",
-"start": 30.254,
-"end": 30.4,
-"line": 12,
+"text": "Del",
+"start": 26.355,
+"end": 26.564,
+"line": 8,
 "sp": "N"
 },
 {
-"text": "cielo",
-"start": 30.41,
-"end": 30.66,
-"line": 12,
+"text": "revés",
+"start": 26.574,
+"end": 27.074,
+"line": 8,
 "sp": "N"
 },
 {
-"text": "hay",
-"start": 30.67,
-"end": 30.764,
-"line": 12,
+"text": "Había",
+"start": 27.046,
+"end": 27.379,
+"line": 9,
 "sp": "N"
 },
 {
 "text": "otro",
-"start": 30.775,
-"end": 30.931,
-"line": 12,
+"start": 27.39,
+"end": 27.577,
+"line": 9,
 "sp": "N"
 },
 {
 "text": "pueblo",
-"start": 30.941,
-"end": 31.254,
+"start": 27.588,
+"end": 27.827,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "colgado",
+"start": 27.838,
+"end": 28.15,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "del",
+"start": 28.16,
+"end": 28.317,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "cielo",
+"start": 28.327,
+"end": 28.754,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "Lleno",
+"start": 29.465,
+"end": 29.777,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 29.788,
+"end": 29.86,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "niños",
+"start": 29.871,
+"end": 30.319,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "Tú",
+"start": 30.3,
+"end": 30.474,
+"line": 10,
+"sp": "C"
+},
+{
+"text": "también",
+"start": 30.485,
+"end": 30.767,
+"line": 10,
+"sp": "C"
+},
+{
+"text": "te",
+"start": 30.778,
+"end": 30.854,
+"line": 10,
+"sp": "C"
+},
+{
+"text": "soltaste",
+"start": 30.865,
+"end": 31.43,
+"line": 10,
+"sp": "C"
+},
+{
+"text": "Eran",
+"start": 31.42,
+"end": 31.701,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "todos",
+"start": 31.712,
+"end": 31.941,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 31.951,
+"end": 32.066,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "niños",
+"start": 32.076,
+"end": 32.305,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "perdidos",
+"start": 32.316,
+"end": 32.889,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "Algunos",
+"start": 33.595,
+"end": 34.012,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "llevaban",
+"start": 34.022,
+"end": 34.324,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "aquí",
+"start": 34.335,
+"end": 34.501,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "diez",
+"start": 34.512,
+"end": 34.71,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "años",
+"start": 34.72,
+"end": 35.168,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "Aquí",
+"start": 35.146,
+"end": 35.448,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "arriba",
+"start": 35.458,
+"end": 35.719,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 35.729,
+"end": 35.812,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "gravedad",
+"start": 35.823,
+"end": 36.187,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "solo",
+"start": 36.198,
+"end": 36.417,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "cambia",
+"start": 36.427,
+"end": 36.75,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "una",
+"start": 36.76,
+"end": 36.896,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "vez",
+"start": 36.906,
+"end": 37.073,
 "line": 12,
 "sp": "N"
 },
 {
 "text": "al",
-"start": 31.42,
-"end": 31.525,
+"start": 37.083,
+"end": 37.156,
 "line": 12,
 "sp": "N"
 },
 {
-"text": "revés",
-"start": 31.535,
-"end": 32.025,
+"text": "año",
+"start": 37.167,
+"end": 37.531,
 "line": 12,
 "sp": "N"
 },
 {
 "text": "Y",
-"start": 31.986,
-"end": 32.152,
+"start": 37.496,
+"end": 37.652,
 "line": 13,
 "sp": "N"
 },
 {
-"text": "estaba",
-"start": 32.163,
-"end": 32.455,
+"text": "estaban",
+"start": 37.662,
+"end": 37.996,
 "line": 13,
-"sp": "N"
-},
-{
-"text": "lleno",
-"start": 32.465,
-"end": 32.673,
-"line": 13,
-"sp": "N"
-},
-{
-"text": "de",
-"start": 32.684,
-"end": 32.757,
-"line": 13,
-"sp": "N"
-},
-{
-"text": "niños",
-"start": 32.767,
-"end": 33.257,
-"line": 13,
-"sp": "N"
-},
-{
-"text": "Todos",
-"start": 33.971,
-"end": 34.273,
-"line": 13,
-"sp": "N"
-},
-{
-"text": "los",
-"start": 34.284,
-"end": 34.398,
-"line": 13,
-"sp": "N"
-},
-{
-"text": "niños",
-"start": 34.409,
-"end": 34.648,
-"line": 13,
-"sp": "N"
-},
-{
-"text": "perdidos",
-"start": 34.659,
-"end": 35.2,
-"line": 13,
-"sp": "N"
-},
-{
-"text": "Por",
-"start": 35.18,
-"end": 35.397,
-"line": 14,
-"sp": "C"
-},
-{
-"text": "fin",
-"start": 35.408,
-"end": 35.626,
-"line": 14,
-"sp": "C"
-},
-{
-"text": "uno",
-"start": 35.81,
-"end": 35.93,
-"line": 14,
-"sp": "C"
-},
-{
-"text": "nuevo",
-"start": 35.941,
-"end": 36.376,
-"line": 14,
-"sp": "C"
-},
-{
-"text": "Traes",
-"start": 37.119,
-"end": 37.467,
-"line": 14,
-"sp": "C"
-},
-{
-"text": "cuerda",
-"start": 37.478,
-"end": 37.858,
-"line": 14,
-"sp": "C"
-},
-{
-"text": "Llevaban",
-"start": 37.866,
-"end": 38.293,
-"line": 15,
-"sp": "N"
-},
-{
-"text": "años",
-"start": 38.303,
-"end": 38.512,
-"line": 15,
-"sp": "N"
-},
-{
-"text": "allí",
-"start": 38.522,
-"end": 38.782,
-"line": 15,
-"sp": "N"
-},
-{
-"text": "comiendo",
-"start": 38.991,
-"end": 39.345,
-"line": 15,
-"sp": "N"
-},
-{
-"text": "nubes",
-"start": 39.355,
-"end": 39.616,
-"line": 15,
-"sp": "N"
-},
-{
-"text": "y",
-"start": 39.626,
-"end": 39.647,
-"line": 15,
 "sp": "N"
 },
 {
 "text": "esperando",
-"start": 39.658,
-"end": 40.053,
+"start": 38.006,
+"end": 38.402,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 38.412,
+"end": 38.506,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "hora",
+"start": 38.517,
+"end": 38.673,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "correcta",
+"start": 38.683,
+"end": 39.048,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "para",
+"start": 39.058,
+"end": 39.204,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "volver",
+"start": 39.215,
+"end": 39.621,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "Es",
+"start": 39.577,
+"end": 39.794,
+"line": 14,
+"sp": "C"
+},
+{
+"text": "hoy",
+"start": 39.805,
+"end": 40.066,
+"line": 14,
+"sp": "C"
+},
+{
+"text": "A",
+"start": 40.85,
+"end": 40.904,
+"line": 14,
+"sp": "C"
+},
+{
+"text": "las",
+"start": 40.915,
+"end": 41.078,
+"line": 14,
+"sp": "C"
+},
+{
+"text": "tres",
+"start": 41.089,
+"end": 41.328,
+"line": 14,
+"sp": "C"
+},
+{
+"text": "y",
+"start": 41.339,
+"end": 41.393,
+"line": 14,
+"sp": "C"
+},
+{
+"text": "un",
+"start": 41.404,
+"end": 41.491,
+"line": 14,
+"sp": "C"
+},
+{
+"text": "minuto",
+"start": 41.502,
+"end": 41.969,
+"line": 14,
+"sp": "C"
+},
+{
+"text": "Nos",
+"start": 41.966,
+"end": 42.205,
 "line": 15,
 "sp": "N"
 },
 {
-"text": "a",
-"start": 40.064,
-"end": 40.105,
+"text": "cogimos",
+"start": 42.216,
+"end": 42.591,
 "line": 15,
 "sp": "N"
 },
 {
-"text": "que",
-"start": 40.116,
-"end": 40.23,
+"text": "todos",
+"start": 42.601,
+"end": 42.841,
 "line": 15,
 "sp": "N"
 },
 {
-"text": "alguien",
-"start": 40.241,
-"end": 40.449,
+"text": "de",
+"start": 42.851,
+"end": 42.903,
 "line": 15,
 "sp": "N"
 },
 {
-"text": "los",
-"start": 40.46,
-"end": 40.574,
+"text": "la",
+"start": 42.914,
+"end": 42.987,
 "line": 15,
 "sp": "N"
 },
 {
-"text": "bajara",
-"start": 40.585,
-"end": 41.043,
+"text": "mano",
+"start": 42.997,
+"end": 43.403,
 "line": 15,
 "sp": "N"
 },
 {
-"text": "Así",
-"start": 41.01,
-"end": 41.302,
-"line": 16,
+"text": "El",
+"start": 44.114,
+"end": 44.312,
+"line": 15,
 "sp": "N"
 },
 {
-"text": "que",
-"start": 41.312,
-"end": 41.395,
-"line": 16,
+"text": "suelo",
+"start": 44.322,
+"end": 44.541,
+"line": 15,
 "sp": "N"
 },
 {
-"text": "atamos",
-"start": 41.406,
-"end": 41.718,
-"line": 16,
+"text": "dejó",
+"start": 44.551,
+"end": 44.801,
+"line": 15,
 "sp": "N"
 },
 {
-"text": "todas",
-"start": 41.729,
-"end": 41.968,
-"line": 16,
+"text": "de",
+"start": 44.812,
+"end": 44.905,
+"line": 15,
 "sp": "N"
 },
 {
-"text": "sus",
-"start": 41.979,
-"end": 42.125,
-"line": 16,
-"sp": "N"
-},
-{
-"text": "cuerdas",
-"start": 42.135,
-"end": 42.437,
-"line": 16,
-"sp": "N"
-},
-{
-"text": "rotas",
-"start": 42.448,
-"end": 42.791,
-"line": 16,
-"sp": "N"
-},
-{
-"text": "en",
-"start": 42.802,
-"end": 42.895,
-"line": 16,
-"sp": "N"
-},
-{
-"text": "una",
-"start": 42.906,
-"end": 43.031,
-"line": 16,
-"sp": "N"
-},
-{
-"text": "muy",
-"start": 43.041,
-"end": 43.177,
-"line": 16,
-"sp": "N"
-},
-{
-"text": "larga",
-"start": 43.187,
-"end": 43.614,
-"line": 16,
+"text": "tirar",
+"start": 44.916,
+"end": 45.322,
+"line": 15,
 "sp": "N"
 },
 {
 "text": "Y",
-"start": 43.586,
-"end": 43.721,
+"start": 46.045,
+"end": 46.201,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "caímos",
+"start": 46.212,
+"end": 46.732,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "Esa",
+"start": 46.726,
+"end": 46.986,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "tarde",
+"start": 46.997,
+"end": 47.236,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "llovieron",
+"start": 47.247,
+"end": 47.59,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "niños",
+"start": 47.601,
+"end": 47.851,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "sobre",
+"start": 47.861,
+"end": 48.038,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 48.049,
+"end": 48.111,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "pueblo",
+"start": 48.122,
+"end": 48.538,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "Las",
+"start": 49.249,
+"end": 49.488,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "madres",
+"start": 49.499,
+"end": 49.77,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 49.78,
+"end": 49.905,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "cogían",
+"start": 49.915,
+"end": 50.249,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "con",
+"start": 50.259,
+"end": 50.415,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "sábanas",
+"start": 50.426,
+"end": 50.999,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "Mi",
+"start": 50.976,
+"end": 51.184,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "madre",
+"start": 51.195,
+"end": 51.424,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "cogió",
+"start": 51.434,
+"end": 51.695,
 "line": 17,
 "sp": "N"
 },
 {
 "text": "a",
-"start": 43.732,
-"end": 43.773,
-"line": 17,
-"sp": "N"
-},
-{
-"text": "las",
-"start": 43.784,
-"end": 43.93,
+"start": 51.705,
+"end": 51.736,
 "line": 17,
 "sp": "N"
 },
 {
 "text": "cuatro",
-"start": 43.94,
-"end": 44.294,
+"start": 51.747,
+"end": 52.226,
 "line": 17,
 "sp": "N"
 },
 {
-"text": "cuando",
-"start": 44.513,
-"end": 44.732,
+"text": "Ninguno",
+"start": 52.94,
+"end": 53.43,
 "line": 17,
 "sp": "N"
 },
 {
-"text": "la",
-"start": 44.742,
-"end": 44.815,
+"text": "era",
+"start": 53.44,
+"end": 53.565,
 "line": 17,
 "sp": "N"
 },
 {
-"text": "gravedad",
-"start": 44.825,
-"end": 45.169,
+"text": "yo",
+"start": 53.576,
+"end": 53.847,
 "line": 17,
 "sp": "N"
 },
 {
-"text": "volvió",
-"start": 45.18,
-"end": 45.471,
+"text": "Yo",
+"start": 54.561,
+"end": 54.78,
 "line": 17,
 "sp": "N"
 },
 {
-"text": "a",
-"start": 45.482,
-"end": 45.523,
+"text": "caí",
+"start": 54.79,
+"end": 54.978,
 "line": 17,
-"sp": "N"
-},
-{
-"text": "cambiar",
-"start": 45.534,
-"end": 45.898,
-"line": 17,
-"sp": "N"
-},
-{
-"text": "bajamos",
-"start": 46.107,
-"end": 46.502,
-"line": 17,
-"sp": "N"
-},
-{
-"text": "todos",
-"start": 46.513,
-"end": 46.773,
-"line": 17,
-"sp": "N"
-},
-{
-"text": "juntos",
-"start": 46.784,
-"end": 47.273,
-"line": 17,
-"sp": "N"
-},
-{
-"text": "Aterrizamos",
-"start": 47.25,
-"end": 47.854,
-"line": 18,
 "sp": "N"
 },
 {
 "text": "en",
-"start": 47.865,
-"end": 47.927,
-"line": 18,
+"start": 54.988,
+"end": 55.051,
+"line": 17,
 "sp": "N"
 },
 {
 "text": "la",
-"start": 47.937,
-"end": 48.021,
+"start": 55.061,
+"end": 55.134,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "farola",
+"start": 55.145,
+"end": 55.613,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "Ahora",
+"start": 55.576,
+"end": 55.847,
 "line": 18,
 "sp": "N"
 },
 {
-"text": "plaza",
-"start": 48.031,
-"end": 48.354,
+"text": "las",
+"start": 55.857,
+"end": 56.013,
 "line": 18,
 "sp": "N"
 },
 {
-"text": "uno",
-"start": 48.594,
-"end": 48.708,
+"text": "cuerdas",
+"start": 56.024,
+"end": 56.326,
 "line": 18,
 "sp": "N"
 },
 {
-"text": "encima",
-"start": 48.719,
-"end": 49.021,
+"text": "son",
+"start": 56.336,
+"end": 56.503,
 "line": 18,
 "sp": "N"
 },
 {
 "text": "de",
-"start": 49.031,
-"end": 49.115,
+"start": 56.513,
+"end": 56.576,
 "line": 18,
 "sp": "N"
 },
 {
-"text": "otro",
-"start": 49.125,
-"end": 49.469,
+"text": "acero",
+"start": 56.586,
+"end": 57.034,
 "line": 18,
 "sp": "N"
 },
 {
 "text": "Y",
-"start": 49.485,
-"end": 49.529,
-"line": 19,
-"sp": "B"
-},
-{
-"text": "todos",
-"start": 49.552,
-"end": 49.931,
-"line": 19,
-"sp": "B"
-},
-{
-"text": "estos",
-"start": 49.931,
-"end": 50.232,
-"line": 19,
-"sp": "B"
-},
-{
-"text": "niños",
-"start": 50.232,
-"end": 50.657,
-"line": 19,
-"sp": "B"
-},
-{
-"text": "Ahora",
-"start": 50.836,
-"end": 51.148,
-"line": 20,
+"start": 57.745,
+"end": 57.87,
+"line": 18,
 "sp": "N"
 },
 {
-"text": "en",
-"start": 51.159,
-"end": 51.221,
-"line": 20,
+"text": "los",
+"start": 57.88,
+"end": 58.036,
+"line": 18,
 "sp": "N"
 },
 {
-"text": "el",
-"start": 51.232,
-"end": 51.315,
-"line": 20,
+"text": "martes",
+"start": 58.047,
+"end": 58.349,
+"line": 18,
 "sp": "N"
 },
 {
-"text": "colegio",
-"start": 51.325,
-"end": 51.68,
-"line": 20,
-"sp": "N"
-},
-{
-"text": "no",
-"start": 51.69,
-"end": 51.784,
-"line": 20,
-"sp": "N"
-},
-{
-"text": "cabemos",
-"start": 51.794,
-"end": 52.211,
-"line": 20,
-"sp": "N"
-},
-{
-"text": "y",
-"start": 52.398,
-"end": 52.44,
-"line": 20,
-"sp": "N"
-},
-{
-"text": "mi",
-"start": 52.45,
-"end": 52.544,
-"line": 20,
-"sp": "N"
-},
-{
-"text": "madre",
-"start": 52.555,
-"end": 52.805,
-"line": 20,
-"sp": "N"
-},
-{
-"text": "hace",
-"start": 52.815,
-"end": 52.982,
-"line": 20,
-"sp": "N"
-},
-{
-"text": "cuarenta",
-"start": 52.992,
-"end": 53.336,
-"line": 20,
-"sp": "N"
-},
-{
-"text": "bocadillos",
-"start": 53.346,
-"end": 53.773,
-"line": 20,
-"sp": "N"
-},
-{
-"text": "al",
-"start": 53.784,
-"end": 53.857,
-"line": 20,
-"sp": "N"
-},
-{
-"text": "día",
-"start": 53.867,
-"end": 54.2,
-"line": 20,
-"sp": "N"
-},
-{
-"text": "Dale",
-"start": 54.18,
-"end": 54.492,
-"line": 21,
-"sp": "N"
-},
-{
-"text": "like",
-"start": 54.503,
-"end": 54.711,
-"line": 21,
-"sp": "N"
-},
-{
-"text": "y",
-"start": 54.722,
-"end": 54.753,
-"line": 21,
-"sp": "N"
-},
-{
-"text": "suscríbete",
-"start": 54.763,
-"end": 55.409,
-"line": 21,
-"sp": "N"
-},
-{
-"text": "Y",
-"start": 56.115,
-"end": 56.261,
-"line": 21,
-"sp": "N"
-},
-{
-"text": "átate",
-"start": 56.272,
-"end": 56.511,
-"line": 21,
-"sp": "N"
-},
-{
-"text": "fuerte",
-"start": 56.522,
-"end": 56.907,
-"line": 21,
-"sp": "N"
-},
-{
-"text": "que",
-"start": 57.095,
-"end": 57.178,
-"line": 21,
-"sp": "N"
-},
-{
-"text": "son",
-"start": 57.188,
-"end": 57.355,
-"line": 21,
-"sp": "N"
-},
-{
-"text": "casi",
-"start": 57.365,
-"end": 57.574,
-"line": 21,
+"text": "a",
+"start": 58.359,
+"end": 58.39,
+"line": 18,
 "sp": "N"
 },
 {
 "text": "las",
-"start": 57.584,
-"end": 57.72,
-"line": 21,
+"start": 58.401,
+"end": 58.547,
+"line": 18,
 "sp": "N"
 },
 {
 "text": "tres",
-"start": 57.73,
-"end": 58.126,
-"line": 21,
+"start": 58.557,
+"end": 58.838,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "hay",
+"start": 59.078,
+"end": 59.172,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "fiesta",
+"start": 59.182,
+"end": 59.682,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "Dale",
+"start": 59.656,
+"end": 59.968,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "like",
+"start": 59.979,
+"end": 60.177,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 60.187,
+"end": 60.229,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "suscríbete",
+"start": 60.239,
+"end": 60.739,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "antes",
+"start": 60.75,
+"end": 60.979,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 60.989,
+"end": 61.041,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "las",
+"start": 61.052,
+"end": 61.187,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "tres",
+"start": 61.197,
+"end": 61.593,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "Luego",
+"start": 62.304,
+"end": 62.575,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 62.585,
+"end": 62.647,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "botón",
+"start": 62.658,
+"end": 62.929,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "está",
+"start": 62.939,
+"end": 63.127,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 63.137,
+"end": 63.2,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 63.21,
+"end": 63.293,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "techo",
+"start": 63.304,
+"end": 63.72,
+"line": 19,
 "sp": "N"
 }
 ],
@@ -1483,149 +1469,135 @@
 "line": 1,
 "sp": "N",
 "start": 2.2,
-"end": 4.6,
-"text": "A las tres en punto, todo el pueblo camina por el techo."
+"end": 4.96,
+"text": "A las tres en punto, todo se da la vuelta y andamos por el techo."
 },
 {
 "line": 2,
 "sp": "N",
-"start": 4.72,
-"end": 7.11,
-"text": "Los niños vamos atados con una cuerda, como globos."
+"start": 5.08,
+"end": 8.69,
+"text": "El panadero amasa boca abajo. Los perros llevan botas de imán."
 },
 {
 "line": 3,
 "sp": "N",
-"start": 7.23,
-"end": 9.15,
-"text": "El panadero pega las barras de pan con celo."
+"start": 8.81,
+"end": 11.06,
+"text": "Y a los niños nos atan a una farola, como globos."
 },
 {
 "line": 4,
-"sp": "N",
-"start": 9.27,
-"end": 10.97,
-"text": "Y los perros salen a pasear con casco."
+"sp": "B",
+"start": 11.18,
+"end": 12.33,
+"text": "¡No te sueltes nunca!"
 },
 {
 "line": 5,
 "sp": "N",
-"start": 11.09,
-"end": 12.65,
-"text": "Y mi abuela tiende la ropa en el suelo."
+"start": 12.45,
+"end": 16.4,
+"text": "Mi madre lo repite cada día. Porque los niños que se sueltan... no vuelven."
 },
 {
 "line": 6,
 "sp": "N",
-"start": 12.77,
-"end": 16.61,
-"text": "Yo nunca me suelto. Mi madre dice que los niños que se sueltan no vuelven."
+"start": 16.52,
+"end": 18.72,
+"text": "Un martes, a las tres, mi cuerda hizo crac."
 },
 {
 "line": 7,
-"sp": "B",
-"start": 16.73,
-"end": 18.08,
-"text": "¡Agárrate fuerte, cariño!"
+"sp": "N",
+"start": 18.84,
+"end": 23.05,
+"text": "Y caí hacia arriba. Pasé las nubes. Pasé los aviones."
 },
 {
 "line": 8,
 "sp": "N",
-"start": 18.2,
-"end": 20.4,
-"text": "Pero ayer, a las tres, mi cuerda se rompió."
+"start": 23.17,
+"end": 27.03,
+"text": "Y me estampé contra un suelo. Arriba. Del revés."
 },
 {
 "line": 9,
 "sp": "N",
-"start": 20.52,
-"end": 22.05,
-"text": "Y empecé a caer... hacia el cielo."
+"start": 27.15,
+"end": 30.3,
+"text": "Había otro pueblo colgado del cielo. Lleno de niños."
 },
 {
 "line": 10,
-"sp": "N",
-"start": 22.17,
-"end": 25.18,
-"text": "Pasé las nubes. Pasé a un pájaro muy confundido."
+"sp": "C",
+"start": 30.42,
+"end": 31.41,
+"text": "¿Tú también te soltaste?"
 },
 {
 "line": 11,
 "sp": "N",
-"start": 25.3,
-"end": 28.35,
-"text": "Y cuando pensaba que acabaría en el espacio, choqué contra algo duro."
+"start": 31.53,
+"end": 35.13,
+"text": "Eran todos los niños perdidos. Algunos llevaban aquí diez años."
 },
 {
 "line": 12,
 "sp": "N",
-"start": 28.47,
-"end": 31.97,
-"text": "Era un suelo. Encima del cielo hay otro pueblo, al revés."
+"start": 35.25,
+"end": 37.48,
+"text": "Aquí arriba la gravedad solo cambia una vez al año."
 },
 {
 "line": 13,
 "sp": "N",
-"start": 32.09,
-"end": 35.18,
-"text": "Y estaba lleno de niños. Todos los niños perdidos."
+"start": 37.6,
+"end": 39.56,
+"text": "Y estaban esperando la hora correcta para volver."
 },
 {
 "line": 14,
 "sp": "C",
-"start": 35.3,
-"end": 37.85,
-"text": "¡Por fin, uno nuevo! ¿Traes cuerda?"
+"start": 39.68,
+"end": 41.95,
+"text": "¡Es hoy! ¡A las tres y un minuto!"
 },
 {
 "line": 15,
 "sp": "N",
-"start": 37.97,
-"end": 41.0,
-"text": "Llevaban años allí, comiendo nubes y esperando a que alguien los bajara."
+"start": 42.07,
+"end": 46.71,
+"text": "Nos cogimos todos de la mano. El suelo dejó de tirar. Y caímos."
 },
 {
 "line": 16,
 "sp": "N",
-"start": 41.12,
-"end": 43.57,
-"text": "Así que atamos todas sus cuerdas rotas en una muy larga."
+"start": 46.83,
+"end": 50.96,
+"text": "Esa tarde llovieron niños sobre el pueblo. Las madres los cogían con sábanas."
 },
 {
 "line": 17,
 "sp": "N",
-"start": 43.69,
-"end": 47.24,
-"text": "Y a las cuatro, cuando la gravedad volvió a cambiar, bajamos todos juntos."
+"start": 51.08,
+"end": 55.56,
+"text": "Mi madre cogió a cuatro. Ninguno era yo. Yo caí en la farola."
 },
 {
 "line": 18,
 "sp": "N",
-"start": 47.36,
-"end": 49.42,
-"text": "Aterrizamos en la plaza, uno encima de otro."
+"start": 55.68,
+"end": 59.64,
+"text": "Ahora las cuerdas son de acero. Y los martes a las tres, hay fiesta."
 },
 {
 "line": 19,
-"sp": "B",
-"start": 49.54,
-"end": 50.82,
-"text": "¿Y todos estos niños?"
-},
-{
-"line": 20,
 "sp": "N",
-"start": 50.94,
-"end": 54.16,
-"text": "Ahora en el colegio no cabemos, y mi madre hace cuarenta bocadillos al día."
-},
-{
-"line": 21,
-"sp": "N",
-"start": 54.28,
-"end": 58.08,
-"text": "Dale like y suscríbete. Y átate fuerte, que son casi las tres."
+"start": 59.76,
+"end": 63.67,
+"text": "Dale like y suscríbete antes de las tres. Luego el botón está en el techo."
 }
 ],
-"dur": 58.2
+"dur": 63.79
 }
