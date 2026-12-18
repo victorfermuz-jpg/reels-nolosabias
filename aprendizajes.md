@@ -7,22 +7,28 @@
 
 ## Fútbol (@minuto90.datos)
 
-Actualizado 18-dic-2026, 12:37.
+Actualizado 18-dic-2026, 16:10.
 
 ### Ranking Instagram
 | # | reel | dur. | views | alcance | ver medio | retención | skip 3 s | likes/coment./guard./compart. |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Partido de una semana (fut-21, 11:33) | 34,7 s | 21 | 8 | 10,8 s | 31 % | 38,5 % | 0 / 0 / 0 / 0 (2 h) |
-| 2 | Futbolista sin saber jugar (fut-22, 12:33) | 31,4 s | 0 | 0 | – | – | – | recién publicado |
+| 1 | Futbolista sin saber jugar (fut-22, 12:33) | 31,4 s | **1.762** | 1.269 | 17,9 s | **57 %** | 29,1 % | 45 / 0 / 2 / 2 (4,5 h) |
+| 2 | Partido de una semana (fut-21, 11:33) | 34,7 s | 1.290 | 1.053 | **19,3 s** | 55 % | **24,0 %** | 46 / 0 / 3 / 0 (5,5 h) |
+| 3 | Portero en la niebla (fut-23, 16:05) | 35,5 s | 0 | 0 | – | – | – | recién publicado |
 
-Solo 1 reel con cifras y muy pocas (8 personas): conclusiones provisionales.
-- Skip 38,5 % ≈ el de la miel en @nolosabias240 (~37 %): el gancho «168 horas seguidas» está en la media, no la bate.
-- Retención 31 % (10,8 s de 34,7 s): se van hacia el día 2-3 de la historia «día a día». Si se repite en
-  los siguientes, acortar los tramos repetitivos (≤2 s por día) y meter la cifra final (1.797-1.830) antes.
-- Arranque lento de cuenta nueva: 21 views en 2 h (la miel tenía 79 a las 1,5 h). Vigilar a las 15:00; si
-  fut-21 y fut-22 siguen <50 views, la cuenta no se está repartiendo (no es culpa del vídeo).
-Mientras tanto aplica las reglas de Datos: dato fuerte en <2 s, 30-40 s, sin anunciar la explicación,
-pregunta fácil A/B al final. En el próximo análisis compara skip y ver medio de fut-21, fut-22 y fut-23.
+**La cuenta sí se reparte**: de 21 views a las 2 h (12:37) a 1.290-1.762 a las 4,5-5,5 h. El arranque lento era solo retraso.
+- **Fútbol retiene más que Datos**: 55-57 % de retención frente a 41-43 % de los mejores «¿Y si...?» de @nolosabias240.
+  El nicho funciona: mantener 30-35 s e historias de un personaje o un partido.
+- Gancho: skip 24 % (cifra imposible «168 horas seguidas») y 29 % (pregunta «¿Y si fueras futbolista sin saber jugar?»).
+  La cifra concreta en el primer segundo gana a la pregunta por 5 puntos: empezar con el número o récord en pantalla.
+- Historia de personaje (Kaiser) = más views por persona (1,39 vs 1,22) y 2 compartidos: los engaños/pillerías
+  se comparten. Priorizar temas de «tramposos» y «locuras de un jugador».
+- Interacción baja: 0 comentarios en los dos pese a la pregunta A/B. Probar una pregunta más polémica
+  y que se conteste con una palabra (p. ej. «¿Expulsión justa? Sí o no») y decirla en voz, no solo en el texto.
+- Likes ~3 % de las views: normal para cuenta nueva. Guardados bajos (2-3): un dato «para presumir» al final
+  (cifra que repetir a los amigos) puede subirlos.
+- Horario: las 4 horas de retraso de hoy (13:30-15:30 sin publicar) cortaron el ritmo; fut-23 sale a las 16:05.
+Próximo análisis: comparar fut-23 (gancho «se quedó solo») con fut-21/22 en skip y ver medio.
 
 ### Fallos de montaje corregidos (no repetir)
 - (18-dic, partido de una semana) Los carteles fijos de arriba (z 20) tapaban el rótulo del 2.º plano: al cortar de plano, quita o funde los carteles del 1.º.

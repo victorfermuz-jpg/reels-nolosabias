@@ -1,24 +1,37 @@
 {
  "cuenta": "17841478007310943",
- "actualizado": "2026-12-18T12:37+01:00",
+ "actualizado": "2026-12-18T16:10+01:00",
  "reels": [
   {
    "media_id": "17924266806524855",
    "slug": "partido-de-una-semana",
    "timestamp": "2026-12-18T10:33:37+0000",
-   "media_views": 21,
-   "media_reach": 8,
-   "media_like_count": 0,
+   "media_views": 1290,
+   "media_reach": 1053,
+   "media_like_count": 46,
    "media_comments_count": 0,
-   "media_saved": 0,
+   "media_saved": 3,
    "media_shares": 0,
-   "media_reel_avg_watch_time": 10843,
-   "media_reel_skip_rate": 0.385
+   "media_reel_avg_watch_time": 19250,
+   "media_reel_skip_rate": 0.24
   },
   {
    "media_id": "17930633691206090",
    "slug": "futbolista-sin-saber-jugar",
    "timestamp": "2026-12-18T11:33:37+0000",
+   "media_views": 1762,
+   "media_reach": 1269,
+   "media_like_count": 45,
+   "media_comments_count": 0,
+   "media_saved": 2,
+   "media_shares": 2,
+   "media_reel_avg_watch_time": 17938,
+   "media_reel_skip_rate": 0.291
+  },
+  {
+   "media_id": "17900574174683910",
+   "slug": "portero-en-la-niebla",
+   "timestamp": "2026-12-18T15:05:00+0000",
    "media_views": 0,
    "media_reach": 0,
    "media_like_count": 0,
@@ -29,5 +42,5 @@
    "media_reel_skip_rate": 0
   }
  ],
- "nota": "fut-21 a las 2 h: 21 views, 8 de alcance, skip 38,5 %, ver medio 10,8 s de 34,7 s (31 %). fut-22 recién publicado."
+ "nota": "16:10: fut-21 1.290 views (5,5 h), fut-22 1.762 (4,5 h); retención 55 % y 57 %. force_refresh devolvió caché de 4,5 h; sin él y con date_from/date_to, datos frescos."
 }
