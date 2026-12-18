@@ -1,0 +1,1652 @@
+{
+"words": [
+{
+"text": "En",
+"start": 0.006,
+"end": 0.172,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "este",
+"start": 0.183,
+"end": 0.391,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "pueblo",
+"start": 0.402,
+"end": 0.631,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "no",
+"start": 0.641,
+"end": 0.756,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "se",
+"start": 0.766,
+"end": 0.881,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "paga",
+"start": 0.891,
+"end": 1.1,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "con",
+"start": 1.11,
+"end": 1.245,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "dinero",
+"start": 1.256,
+"end": 1.725,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "Se",
+"start": 2.435,
+"end": 2.664,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "paga",
+"start": 2.675,
+"end": 2.893,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "con",
+"start": 2.904,
+"end": 3.06,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "años",
+"start": 3.07,
+"end": 3.258,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 3.268,
+"end": 3.331,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "vida",
+"start": 3.341,
+"end": 3.727,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "Un",
+"start": 3.706,
+"end": 3.914,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "pan",
+"start": 3.925,
+"end": 4.102,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "cuesta",
+"start": 4.112,
+"end": 4.362,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 4.372,
+"end": 4.445,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "día",
+"start": 4.456,
+"end": 4.82,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "Una",
+"start": 5.535,
+"end": 5.775,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "bici",
+"start": 5.785,
+"end": 6.087,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 6.275,
+"end": 6.358,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "año",
+"start": 6.368,
+"end": 6.514,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "entero",
+"start": 6.525,
+"end": 6.962,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "Los",
+"start": 6.9,
+"end": 7.15,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "bebés",
+"start": 7.16,
+"end": 7.379,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "son",
+"start": 7.39,
+"end": 7.515,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 7.525,
+"end": 7.65,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "más",
+"start": 7.66,
+"end": 7.806,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "ricos",
+"start": 7.817,
+"end": 8.067,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "del",
+"start": 8.077,
+"end": 8.192,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "pueblo",
+"start": 8.202,
+"end": 8.515,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 8.744,
+"end": 8.765,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 8.775,
+"end": 8.921,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "abuelos",
+"start": 8.931,
+"end": 9.233,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "van",
+"start": 9.244,
+"end": 9.379,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 9.39,
+"end": 9.41,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 9.421,
+"end": 9.504,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "tienda",
+"start": 9.515,
+"end": 9.765,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "con",
+"start": 9.775,
+"end": 9.91,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "calculadora",
+"start": 9.921,
+"end": 10.577,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "Mi",
+"start": 10.52,
+"end": 10.728,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "vecina",
+"start": 10.739,
+"end": 11.03,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "regatea",
+"start": 11.041,
+"end": 11.385,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "hasta",
+"start": 11.395,
+"end": 11.541,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 11.551,
+"end": 11.624,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "último",
+"start": 11.635,
+"end": 11.864,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "minuto",
+"start": 11.874,
+"end": 12.312,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "Me",
+"start": 12.385,
+"end": 12.552,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "lo",
+"start": 12.552,
+"end": 12.664,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "dejas",
+"start": 12.664,
+"end": 12.998,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "en",
+"start": 12.998,
+"end": 13.132,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "tres",
+"start": 13.132,
+"end": 13.389,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "horas",
+"start": 13.389,
+"end": 13.668,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "y",
+"start": 13.702,
+"end": 13.78,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "media",
+"start": 13.78,
+"end": 14.115,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "El",
+"start": 14.226,
+"end": 14.413,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "más",
+"start": 14.424,
+"end": 14.58,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "rico",
+"start": 14.59,
+"end": 14.788,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 14.799,
+"end": 14.892,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "todos",
+"start": 14.903,
+"end": 15.174,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "es",
+"start": 15.184,
+"end": 15.309,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 15.32,
+"end": 15.392,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "banquero",
+"start": 15.403,
+"end": 15.934,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "Tiene",
+"start": 16.649,
+"end": 16.93,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "trescientos",
+"start": 16.94,
+"end": 17.409,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "años",
+"start": 17.42,
+"end": 17.628,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "guardados",
+"start": 17.638,
+"end": 18.034,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 18.045,
+"end": 18.128,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "su",
+"start": 18.138,
+"end": 18.222,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "cámara",
+"start": 18.232,
+"end": 18.68,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 18.656,
+"end": 18.791,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 18.802,
+"end": 18.906,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "familia",
+"start": 18.916,
+"end": 19.25,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "es",
+"start": 19.26,
+"end": 19.343,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 19.354,
+"end": 19.427,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "más",
+"start": 19.437,
+"end": 19.604,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "pobre",
+"start": 19.614,
+"end": 20.01,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "A",
+"start": 20.725,
+"end": 20.881,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 20.891,
+"end": 20.995,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "madre",
+"start": 21.006,
+"end": 21.225,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "le",
+"start": 21.235,
+"end": 21.318,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "quedan",
+"start": 21.329,
+"end": 21.6,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "solo",
+"start": 21.61,
+"end": 21.808,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "dos",
+"start": 21.818,
+"end": 22.006,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "años",
+"start": 22.016,
+"end": 22.454,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "Pero",
+"start": 22.41,
+"end": 22.629,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "algunas",
+"start": 22.639,
+"end": 22.92,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "mañanas",
+"start": 22.931,
+"end": 23.285,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "se",
+"start": 23.295,
+"end": 23.379,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "despertaba",
+"start": 23.389,
+"end": 23.879,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "con",
+"start": 23.889,
+"end": 24.025,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 24.035,
+"end": 24.129,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "año",
+"start": 24.139,
+"end": 24.295,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "más",
+"start": 24.306,
+"end": 24.691,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 25.397,
+"end": 25.533,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "nadie",
+"start": 25.543,
+"end": 25.783,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "sabía",
+"start": 25.793,
+"end": 26.095,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "por",
+"start": 26.106,
+"end": 26.262,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "qué",
+"start": 26.272,
+"end": 26.564,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "Así",
+"start": 26.546,
+"end": 26.796,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "que",
+"start": 26.806,
+"end": 26.9,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "una",
+"start": 26.91,
+"end": 27.015,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "noche",
+"start": 27.025,
+"end": 27.296,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "me",
+"start": 27.306,
+"end": 27.379,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "escondí",
+"start": 27.39,
+"end": 27.702,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "detrás",
+"start": 27.712,
+"end": 27.983,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "del",
+"start": 27.994,
+"end": 28.108,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "sofá",
+"start": 28.119,
+"end": 28.535,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "A",
+"start": 28.506,
+"end": 28.62,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "las",
+"start": 28.631,
+"end": 28.787,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "tres",
+"start": 28.798,
+"end": 28.964,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 28.975,
+"end": 29.037,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 29.048,
+"end": 29.11,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "madrugada",
+"start": 29.12,
+"end": 29.579,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 29.808,
+"end": 29.902,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "puerta",
+"start": 29.912,
+"end": 30.183,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "se",
+"start": 30.193,
+"end": 30.297,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "abrió",
+"start": 30.308,
+"end": 30.662,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "Entró",
+"start": 31.372,
+"end": 31.706,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "alguien",
+"start": 31.716,
+"end": 31.935,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "con",
+"start": 31.945,
+"end": 32.081,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 32.091,
+"end": 32.175,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "reloj",
+"start": 32.185,
+"end": 32.445,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 32.456,
+"end": 32.518,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "arena",
+"start": 32.529,
+"end": 32.737,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "brillante",
+"start": 32.748,
+"end": 33.341,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "Lo",
+"start": 33.26,
+"end": 33.468,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "giró",
+"start": 33.479,
+"end": 33.708,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "encima",
+"start": 33.718,
+"end": 34.02,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 34.031,
+"end": 34.093,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 34.104,
+"end": 34.187,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "madre",
+"start": 34.198,
+"end": 34.479,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 34.687,
+"end": 34.718,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "su",
+"start": 34.729,
+"end": 34.843,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "reloj",
+"start": 34.854,
+"end": 35.125,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "subió",
+"start": 35.135,
+"end": 35.385,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 35.395,
+"end": 35.479,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "año",
+"start": 35.489,
+"end": 35.854,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "Encendí",
+"start": 35.816,
+"end": 36.243,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 36.253,
+"end": 36.326,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "luz",
+"start": 36.337,
+"end": 36.68,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "Era",
+"start": 37.391,
+"end": 37.61,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 37.62,
+"end": 37.672,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "banquero",
+"start": 37.682,
+"end": 38.203,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "Shhh",
+"start": 38.25,
+"end": 39.42,
+"line": 12,
+"sp": "A"
+},
+{
+"text": "No",
+"start": 40.198,
+"end": 40.448,
+"line": 12,
+"sp": "A"
+},
+{
+"text": "se",
+"start": 40.459,
+"end": 40.573,
+"line": 12,
+"sp": "A"
+},
+{
+"text": "lo",
+"start": 40.584,
+"end": 40.664,
+"line": 12,
+"sp": "A"
+},
+{
+"text": "digas",
+"start": 40.675,
+"end": 41.198,
+"line": 12,
+"sp": "A"
+},
+{
+"text": "Es",
+"start": 41.982,
+"end": 42.22,
+"line": 12,
+"sp": "A"
+},
+{
+"text": "mi",
+"start": 42.232,
+"end": 42.357,
+"line": 12,
+"sp": "A"
+},
+{
+"text": "hija",
+"start": 42.368,
+"end": 42.732,
+"line": 12,
+"sp": "A"
+},
+{
+"text": "El",
+"start": 42.806,
+"end": 42.983,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "banquero",
+"start": 42.993,
+"end": 43.358,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "es",
+"start": 43.368,
+"end": 43.462,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 43.472,
+"end": 43.556,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "abuelo",
+"start": 43.566,
+"end": 44.025,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "Lleva",
+"start": 44.735,
+"end": 45.047,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "años",
+"start": 45.058,
+"end": 45.266,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "regalándonos",
+"start": 45.277,
+"end": 45.818,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "su",
+"start": 45.829,
+"end": 45.922,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "tiempo",
+"start": 45.933,
+"end": 46.193,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 46.204,
+"end": 46.235,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "escondidas",
+"start": 46.245,
+"end": 46.943,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "Por",
+"start": 46.91,
+"end": 47.108,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "eso",
+"start": 47.118,
+"end": 47.306,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "es",
+"start": 47.316,
+"end": 47.42,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 47.431,
+"end": 47.514,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "único",
+"start": 47.525,
+"end": 47.764,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "rico",
+"start": 47.775,
+"end": 48.004,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "del",
+"start": 48.014,
+"end": 48.139,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "pueblo",
+"start": 48.15,
+"end": 48.4,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "que",
+"start": 48.41,
+"end": 48.525,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "se",
+"start": 48.535,
+"end": 48.629,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "está",
+"start": 48.639,
+"end": 48.806,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "haciendo",
+"start": 48.816,
+"end": 49.108,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "viejo",
+"start": 49.118,
+"end": 49.566,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "Al",
+"start": 49.526,
+"end": 49.713,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "día",
+"start": 49.724,
+"end": 49.859,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "siguiente",
+"start": 49.87,
+"end": 50.349,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "cada",
+"start": 50.536,
+"end": 50.713,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "vecino",
+"start": 50.724,
+"end": 51.026,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "le",
+"start": 51.036,
+"end": 51.12,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "regaló",
+"start": 51.13,
+"end": 51.401,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 51.411,
+"end": 51.515,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "día",
+"start": 51.526,
+"end": 51.672,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 51.682,
+"end": 51.745,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "su",
+"start": 51.755,
+"end": 51.859,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "vida",
+"start": 51.87,
+"end": 52.255,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "Mil",
+"start": 52.965,
+"end": 53.205,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "vecinos",
+"start": 53.215,
+"end": 53.778,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "Mil",
+"start": 54.501,
+"end": 54.772,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "días",
+"start": 54.782,
+"end": 55.209,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "Ahora",
+"start": 55.196,
+"end": 55.487,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "vive",
+"start": 55.498,
+"end": 55.696,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "con",
+"start": 55.706,
+"end": 55.831,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "nosotros",
+"start": 55.842,
+"end": 56.425,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 57.135,
+"end": 57.302,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "es",
+"start": 57.312,
+"end": 57.427,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 57.437,
+"end": 57.51,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "abuelo",
+"start": 57.521,
+"end": 57.792,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "más",
+"start": 57.802,
+"end": 57.99,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "joven",
+"start": 58.0,
+"end": 58.229,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "del",
+"start": 58.24,
+"end": 58.354,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "pueblo",
+"start": 58.365,
+"end": 58.823,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "Dale",
+"start": 58.79,
+"end": 59.102,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "like",
+"start": 59.113,
+"end": 59.321,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 59.332,
+"end": 59.363,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "suscríbete",
+"start": 59.373,
+"end": 60.019,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "Solo",
+"start": 60.725,
+"end": 61.048,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "te",
+"start": 61.059,
+"end": 61.152,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "cuesta",
+"start": 61.163,
+"end": 61.423,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 61.434,
+"end": 61.548,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "segundo",
+"start": 61.559,
+"end": 61.882,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 61.892,
+"end": 61.965,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "vida",
+"start": 61.975,
+"end": 62.361,
+"line": 17,
+"sp": "N"
+}
+],
+"lines": [
+{
+"line": 0,
+"sp": "N",
+"start": 0.1,
+"end": 3.69,
+"text": "En este pueblo no se paga con dinero. Se paga con años de vida."
+},
+{
+"line": 1,
+"sp": "N",
+"start": 3.81,
+"end": 6.92,
+"text": "Un pan cuesta un día. Una bici, un año entero."
+},
+{
+"line": 2,
+"sp": "N",
+"start": 7.04,
+"end": 10.52,
+"text": "Los bebés son los más ricos del pueblo, y los abuelos van a la tienda con calculadora."
+},
+{
+"line": 3,
+"sp": "N",
+"start": 10.64,
+"end": 12.26,
+"text": "Mi vecina regatea hasta el último minuto:"
+},
+{
+"line": 4,
+"sp": "B",
+"start": 12.44,
+"end": 14.21,
+"text": "¿Me lo dejas en tres horas y media?"
+},
+{
+"line": 5,
+"sp": "N",
+"start": 14.33,
+"end": 18.64,
+"text": "El más rico de todos es el banquero. Tiene trescientos años guardados en su cámara."
+},
+{
+"line": 6,
+"sp": "N",
+"start": 18.76,
+"end": 22.4,
+"text": "Y mi familia es la más pobre. A mi madre le quedan solo dos años."
+},
+{
+"line": 7,
+"sp": "N",
+"start": 22.52,
+"end": 26.52,
+"text": "Pero algunas mañanas se despertaba con un año más. Y nadie sabía por qué."
+},
+{
+"line": 8,
+"sp": "N",
+"start": 26.64,
+"end": 28.48,
+"text": "Así que una noche me escondí detrás del sofá."
+},
+{
+"line": 9,
+"sp": "N",
+"start": 28.6,
+"end": 33.27,
+"text": "A las tres de la madrugada, la puerta se abrió. Entró alguien con un reloj de arena brillante."
+},
+{
+"line": 10,
+"sp": "N",
+"start": 33.39,
+"end": 35.8,
+"text": "Lo giró encima de mi madre... y su reloj subió un año."
+},
+{
+"line": 11,
+"sp": "N",
+"start": 35.92,
+"end": 38.16,
+"text": "Encendí la luz. Era el banquero."
+},
+{
+"line": 12,
+"sp": "A",
+"start": 38.38,
+"end": 42.69,
+"text": "Shhh. No se lo digas. Es mi hija."
+},
+{
+"line": 13,
+"sp": "N",
+"start": 42.91,
+"end": 46.9,
+"text": "El banquero es mi abuelo. Lleva años regalándonos su tiempo a escondidas."
+},
+{
+"line": 14,
+"sp": "N",
+"start": 47.02,
+"end": 49.51,
+"text": "Por eso es el único rico del pueblo que se está haciendo viejo."
+},
+{
+"line": 15,
+"sp": "N",
+"start": 49.63,
+"end": 55.18,
+"text": "Al día siguiente, cada vecino le regaló un día de su vida. Mil vecinos. Mil días."
+},
+{
+"line": 16,
+"sp": "N",
+"start": 55.3,
+"end": 58.77,
+"text": "Ahora vive con nosotros. Y es el abuelo más joven del pueblo."
+},
+{
+"line": 17,
+"sp": "N",
+"start": 58.89,
+"end": 62.32,
+"text": "Dale like y suscríbete. Solo te cuesta un segundo de vida."
+}
+],
+"dur": 62.44
+}
