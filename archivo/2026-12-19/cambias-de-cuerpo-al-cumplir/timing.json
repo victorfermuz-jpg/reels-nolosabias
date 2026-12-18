@@ -1,0 +1,1624 @@
+{
+"words": [
+{
+"text": "En",
+"start": -0.01,
+"end": 0.167,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "este",
+"start": 0.177,
+"end": 0.365,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "pueblo",
+"start": 0.375,
+"end": 0.667,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 0.896,
+"end": 0.99,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "día",
+"start": 1.0,
+"end": 1.136,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 1.146,
+"end": 1.23,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "tu",
+"start": 1.24,
+"end": 1.313,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "cumpleaños",
+"start": 1.323,
+"end": 1.792,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "te",
+"start": 1.803,
+"end": 1.875,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "despiertas",
+"start": 1.886,
+"end": 2.344,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 2.355,
+"end": 2.427,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "otro",
+"start": 2.438,
+"end": 2.584,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "cuerpo",
+"start": 2.594,
+"end": 3.0,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "Al",
+"start": 2.97,
+"end": 3.147,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "azar",
+"start": 3.158,
+"end": 3.543,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "Sin",
+"start": 4.249,
+"end": 4.52,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "avisar",
+"start": 4.53,
+"end": 5.02,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "Mi",
+"start": 4.976,
+"end": 5.163,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "madre",
+"start": 5.174,
+"end": 5.382,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "cumplió",
+"start": 5.392,
+"end": 5.726,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "cuarenta",
+"start": 5.736,
+"end": 6.163,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 6.361,
+"end": 6.392,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "se",
+"start": 6.403,
+"end": 6.497,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "despertó",
+"start": 6.507,
+"end": 6.872,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "con",
+"start": 6.882,
+"end": 7.007,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "bigote",
+"start": 7.018,
+"end": 7.538,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "Alguien",
+"start": 7.568,
+"end": 7.897,
+"line": 3,
+"sp": "A"
+},
+{
+"text": "ha",
+"start": 7.909,
+"end": 7.943,
+"line": 3,
+"sp": "A"
+},
+{
+"text": "visto",
+"start": 7.954,
+"end": 8.215,
+"line": 3,
+"sp": "A"
+},
+{
+"text": "mi",
+"start": 8.227,
+"end": 8.329,
+"line": 3,
+"sp": "A"
+},
+{
+"text": "pintalabios",
+"start": 8.34,
+"end": 9.102,
+"line": 3,
+"sp": "A"
+},
+{
+"text": "El",
+"start": 9.156,
+"end": 9.343,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "panadero",
+"start": 9.354,
+"end": 9.729,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "se",
+"start": 9.739,
+"end": 9.854,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "despertó",
+"start": 9.864,
+"end": 10.27,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "siendo",
+"start": 10.281,
+"end": 10.541,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 10.552,
+"end": 10.625,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "bebé",
+"start": 10.635,
+"end": 11.02,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 11.731,
+"end": 11.877,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "no",
+"start": 11.887,
+"end": 12.002,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "llegaba",
+"start": 12.012,
+"end": 12.304,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "al",
+"start": 12.314,
+"end": 12.387,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "horno",
+"start": 12.398,
+"end": 12.783,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 12.766,
+"end": 12.901,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 12.912,
+"end": 13.005,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "alcalde",
+"start": 13.016,
+"end": 13.349,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "despertó",
+"start": 13.36,
+"end": 13.766,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 13.776,
+"end": 13.839,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 13.849,
+"end": 13.943,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "cuerpo",
+"start": 13.953,
+"end": 14.214,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 14.224,
+"end": 14.297,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 14.308,
+"end": 14.37,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "abuela",
+"start": 14.38,
+"end": 14.641,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "Pura",
+"start": 14.651,
+"end": 15.037,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "Gobernó",
+"start": 15.747,
+"end": 16.164,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "mejor",
+"start": 16.174,
+"end": 16.476,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "que",
+"start": 16.487,
+"end": 16.58,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "nunca",
+"start": 16.591,
+"end": 17.039,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "Al",
+"start": 16.996,
+"end": 17.173,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "día",
+"start": 17.183,
+"end": 17.329,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "siguiente",
+"start": 17.34,
+"end": 17.808,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "todo",
+"start": 17.985,
+"end": 18.152,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "vuelve",
+"start": 18.162,
+"end": 18.392,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 18.402,
+"end": 18.433,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "su",
+"start": 18.444,
+"end": 18.538,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "sitio",
+"start": 18.548,
+"end": 19.027,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "Hoy",
+"start": 18.97,
+"end": 19.189,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "cumplo",
+"start": 19.199,
+"end": 19.48,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "once",
+"start": 19.491,
+"end": 19.72,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "años",
+"start": 19.73,
+"end": 20.168,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 20.891,
+"end": 20.995,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "llevo",
+"start": 21.005,
+"end": 21.203,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "una",
+"start": 21.214,
+"end": 21.339,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "semana",
+"start": 21.349,
+"end": 21.693,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "sin",
+"start": 21.703,
+"end": 21.87,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "dormir",
+"start": 21.88,
+"end": 22.297,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "Porque",
+"start": 22.28,
+"end": 22.572,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "Bruno",
+"start": 22.582,
+"end": 22.874,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 23.061,
+"end": 23.176,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "matón",
+"start": 23.186,
+"end": 23.447,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "del",
+"start": 23.457,
+"end": 23.572,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "cole",
+"start": 23.582,
+"end": 23.884,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "también",
+"start": 24.113,
+"end": 24.415,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "cumple",
+"start": 24.426,
+"end": 24.717,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "hoy",
+"start": 24.728,
+"end": 25.03,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "Como",
+"start": 25.07,
+"end": 25.343,
+"line": 9,
+"sp": "A"
+},
+{
+"text": "me",
+"start": 25.354,
+"end": 25.479,
+"line": 9,
+"sp": "A"
+},
+{
+"text": "toque",
+"start": 25.49,
+"end": 25.706,
+"line": 9,
+"sp": "A"
+},
+{
+"text": "tu",
+"start": 25.718,
+"end": 25.809,
+"line": 9,
+"sp": "A"
+},
+{
+"text": "cuerpo",
+"start": 25.82,
+"end": 26.115,
+"line": 9,
+"sp": "A"
+},
+{
+"text": "de",
+"start": 26.127,
+"end": 26.206,
+"line": 9,
+"sp": "A"
+},
+{
+"text": "enano",
+"start": 26.218,
+"end": 26.593,
+"line": 9,
+"sp": "A"
+},
+{
+"text": "te",
+"start": 26.854,
+"end": 26.934,
+"line": 9,
+"sp": "A"
+},
+{
+"text": "enteras",
+"start": 26.945,
+"end": 27.513,
+"line": 9,
+"sp": "A"
+},
+{
+"text": "A",
+"start": 27.55,
+"end": 27.685,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "las",
+"start": 27.696,
+"end": 27.842,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "doce",
+"start": 27.852,
+"end": 28.04,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 28.05,
+"end": 28.154,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "punto",
+"start": 28.165,
+"end": 28.487,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 28.706,
+"end": 28.779,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "destello",
+"start": 28.79,
+"end": 29.331,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "Me",
+"start": 29.306,
+"end": 29.493,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "miro",
+"start": 29.504,
+"end": 29.691,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "al",
+"start": 29.702,
+"end": 29.764,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "espejo",
+"start": 29.775,
+"end": 30.191,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 30.441,
+"end": 30.473,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "tengo",
+"start": 30.483,
+"end": 30.691,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 30.702,
+"end": 30.795,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "cara",
+"start": 30.806,
+"end": 30.993,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 31.004,
+"end": 31.077,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "Bruno",
+"start": 31.087,
+"end": 31.525,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 31.466,
+"end": 31.601,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "Bruno",
+"start": 31.612,
+"end": 31.903,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 32.08,
+"end": 32.185,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 32.195,
+"end": 32.289,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "cuerpo",
+"start": 32.299,
+"end": 32.685,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "se",
+"start": 32.862,
+"end": 32.966,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "ha",
+"start": 32.976,
+"end": 33.008,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "despertado",
+"start": 33.018,
+"end": 33.476,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 33.487,
+"end": 33.539,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 33.549,
+"end": 33.632,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "cama",
+"start": 33.643,
+"end": 34.049,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "Pensé",
+"start": 34.0,
+"end": 34.396,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "me",
+"start": 34.635,
+"end": 34.719,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "va",
+"start": 34.729,
+"end": 34.833,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 34.844,
+"end": 34.885,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "arruinar",
+"start": 34.896,
+"end": 35.24,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 35.25,
+"end": 35.323,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "vida",
+"start": 35.333,
+"end": 35.719,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "En",
+"start": 35.666,
+"end": 35.843,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "casa",
+"start": 35.853,
+"end": 36.051,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 36.062,
+"end": 36.135,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "Bruno",
+"start": 36.145,
+"end": 36.395,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "no",
+"start": 36.405,
+"end": 36.52,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "había",
+"start": 36.53,
+"end": 36.728,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "globos",
+"start": 36.739,
+"end": 37.207,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "Ni",
+"start": 37.922,
+"end": 38.151,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "tarta",
+"start": 38.162,
+"end": 38.526,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "Nadie",
+"start": 39.241,
+"end": 39.605,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "se",
+"start": 39.616,
+"end": 39.72,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "acordaba",
+"start": 39.73,
+"end": 40.272,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "Me",
+"start": 40.24,
+"end": 40.448,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "pasé",
+"start": 40.459,
+"end": 40.667,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 40.677,
+"end": 40.74,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "día",
+"start": 40.75,
+"end": 40.907,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "solo",
+"start": 40.917,
+"end": 41.209,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 41.375,
+"end": 41.49,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "su",
+"start": 41.5,
+"end": 41.594,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "cuarto",
+"start": 41.605,
+"end": 42.115,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "Mientras",
+"start": 42.026,
+"end": 42.495,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 42.692,
+"end": 42.776,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 42.786,
+"end": 42.88,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "casa",
+"start": 42.89,
+"end": 43.192,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "Bruno",
+"start": 43.411,
+"end": 43.63,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "soplaba",
+"start": 43.64,
+"end": 43.974,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "mis",
+"start": 43.984,
+"end": 44.12,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "velas",
+"start": 44.13,
+"end": 44.609,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 45.32,
+"end": 45.465,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 45.476,
+"end": 45.59,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "madre",
+"start": 45.601,
+"end": 45.851,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "le",
+"start": 45.861,
+"end": 45.934,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "abrazaba",
+"start": 45.945,
+"end": 46.517,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "Feliz",
+"start": 46.435,
+"end": 46.792,
+"line": 17,
+"sp": "B"
+},
+{
+"text": "cumpleaños",
+"start": 46.792,
+"end": 47.428,
+"line": 17,
+"sp": "B"
+},
+{
+"text": "cariño",
+"start": 47.461,
+"end": 47.863,
+"line": 17,
+"sp": "B"
+},
+{
+"text": "Al",
+"start": 48.0,
+"end": 48.187,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "día",
+"start": 48.198,
+"end": 48.333,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "siguiente",
+"start": 48.344,
+"end": 48.708,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "volví",
+"start": 48.719,
+"end": 48.958,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 48.969,
+"end": 49.0,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 49.01,
+"end": 49.104,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "cuerpo",
+"start": 49.115,
+"end": 49.583,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 50.294,
+"end": 50.46,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "llamaron",
+"start": 50.471,
+"end": 50.825,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 50.835,
+"end": 50.856,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 50.867,
+"end": 50.95,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "puerta",
+"start": 50.96,
+"end": 51.429,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "Era",
+"start": 51.41,
+"end": 51.629,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "Bruno",
+"start": 51.639,
+"end": 52.014,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "Con",
+"start": 52.725,
+"end": 52.933,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 52.943,
+"end": 53.047,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "trozo",
+"start": 53.058,
+"end": 53.297,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 53.308,
+"end": 53.391,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "tarta",
+"start": 53.402,
+"end": 53.86,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "Es",
+"start": 53.918,
+"end": 54.134,
+"line": 20,
+"sp": "A"
+},
+{
+"text": "tuyo",
+"start": 54.145,
+"end": 54.565,
+"line": 20,
+"sp": "A"
+},
+{
+"text": "Feliz",
+"start": 55.343,
+"end": 55.684,
+"line": 20,
+"sp": "A"
+},
+{
+"text": "cumpleaños",
+"start": 55.695,
+"end": 56.456,
+"line": 20,
+"sp": "A"
+},
+{
+"text": "Desde",
+"start": 56.536,
+"end": 56.838,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "ese",
+"start": 56.848,
+"end": 57.015,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "día",
+"start": 57.025,
+"end": 57.265,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "Bruno",
+"start": 57.525,
+"end": 57.723,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "celebra",
+"start": 57.734,
+"end": 58.036,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "su",
+"start": 58.046,
+"end": 58.161,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "cumpleaños",
+"start": 58.171,
+"end": 58.65,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 58.661,
+"end": 58.723,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 58.734,
+"end": 58.807,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "casa",
+"start": 58.817,
+"end": 59.275,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "Dale",
+"start": 59.23,
+"end": 59.542,
+"line": 22,
+"sp": "N"
+},
+{
+"text": "like",
+"start": 59.553,
+"end": 59.761,
+"line": 22,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 59.772,
+"end": 59.803,
+"line": 22,
+"sp": "N"
+},
+{
+"text": "suscríbete",
+"start": 59.813,
+"end": 60.459,
+"line": 22,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 61.165,
+"end": 61.301,
+"line": 22,
+"sp": "N"
+},
+{
+"text": "felicita",
+"start": 61.311,
+"end": 61.728,
+"line": 22,
+"sp": "N"
+},
+{
+"text": "al",
+"start": 61.738,
+"end": 61.811,
+"line": 22,
+"sp": "N"
+},
+{
+"text": "que",
+"start": 61.822,
+"end": 61.915,
+"line": 22,
+"sp": "N"
+},
+{
+"text": "nadie",
+"start": 61.926,
+"end": 62.134,
+"line": 22,
+"sp": "N"
+},
+{
+"text": "felicita",
+"start": 62.145,
+"end": 62.728,
+"line": 22,
+"sp": "N"
+}
+],
+"lines": [
+{
+"line": 0,
+"sp": "N",
+"start": 0.1,
+"end": 2.96,
+"text": "En este pueblo, el día de tu cumpleaños te despiertas en otro cuerpo."
+},
+{
+"line": 1,
+"sp": "N",
+"start": 3.08,
+"end": 4.96,
+"text": "Al azar. Sin avisar."
+},
+{
+"line": 2,
+"sp": "N",
+"start": 5.08,
+"end": 7.46,
+"text": "Mi madre cumplió cuarenta... y se despertó con bigote."
+},
+{
+"line": 3,
+"sp": "A",
+"start": 7.68,
+"end": 9.04,
+"text": "¿Alguien ha visto mi pintalabios?"
+},
+{
+"line": 4,
+"sp": "N",
+"start": 9.26,
+"end": 12.74,
+"text": "El panadero se despertó siendo un bebé. Y no llegaba al horno."
+},
+{
+"line": 5,
+"sp": "N",
+"start": 12.86,
+"end": 16.98,
+"text": "Y el alcalde despertó en el cuerpo de la abuela Pura. Gobernó mejor que nunca."
+},
+{
+"line": 6,
+"sp": "N",
+"start": 17.1,
+"end": 18.96,
+"text": "Al día siguiente, todo vuelve a su sitio."
+},
+{
+"line": 7,
+"sp": "N",
+"start": 19.08,
+"end": 22.27,
+"text": "Hoy cumplo once años. Y llevo una semana sin dormir."
+},
+{
+"line": 8,
+"sp": "N",
+"start": 22.39,
+"end": 24.98,
+"text": "Porque Bruno, el matón del cole, también cumple hoy."
+},
+{
+"line": 9,
+"sp": "A",
+"start": 25.2,
+"end": 27.44,
+"text": "Como me toque tu cuerpo de enano, te enteras."
+},
+{
+"line": 10,
+"sp": "N",
+"start": 27.66,
+"end": 29.29,
+"text": "A las doce en punto: un destello."
+},
+{
+"line": 11,
+"sp": "N",
+"start": 29.41,
+"end": 31.45,
+"text": "Me miro al espejo... y tengo la cara de Bruno."
+},
+{
+"line": 12,
+"sp": "N",
+"start": 31.57,
+"end": 33.99,
+"text": "Y Bruno, en mi cuerpo, se ha despertado en mi cama."
+},
+{
+"line": 13,
+"sp": "N",
+"start": 34.11,
+"end": 35.65,
+"text": "Pensé: me va a arruinar la vida."
+},
+{
+"line": 14,
+"sp": "N",
+"start": 35.77,
+"end": 40.24,
+"text": "En casa de Bruno no había globos. Ni tarta. Nadie se acordaba."
+},
+{
+"line": 15,
+"sp": "N",
+"start": 40.36,
+"end": 42.01,
+"text": "Me pasé el día solo, en su cuarto."
+},
+{
+"line": 16,
+"sp": "N",
+"start": 42.13,
+"end": 46.44,
+"text": "Mientras, en mi casa, Bruno soplaba mis velas. Y mi madre le abrazaba."
+},
+{
+"line": 17,
+"sp": "B",
+"start": 46.56,
+"end": 47.99,
+"text": "¡Feliz cumpleaños, cariño!"
+},
+{
+"line": 18,
+"sp": "N",
+"start": 48.11,
+"end": 51.39,
+"text": "Al día siguiente volví a mi cuerpo. Y llamaron a la puerta."
+},
+{
+"line": 19,
+"sp": "N",
+"start": 51.51,
+"end": 53.81,
+"text": "Era Bruno. Con un trozo de tarta."
+},
+{
+"line": 20,
+"sp": "A",
+"start": 54.03,
+"end": 56.42,
+"text": "Es tuyo. Feliz cumpleaños."
+},
+{
+"line": 21,
+"sp": "N",
+"start": 56.64,
+"end": 59.21,
+"text": "Desde ese día, Bruno celebra su cumpleaños en mi casa."
+},
+{
+"line": 22,
+"sp": "N",
+"start": 59.33,
+"end": 62.67,
+"text": "Dale like y suscríbete. Y felicita al que nadie felicita."
+}
+],
+"dur": 62.79
+}
