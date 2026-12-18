@@ -84,6 +84,8 @@ Actualizado 18-dic-2026, 21:05. Cifras de las 18:36: a las 21:05 Windsor solo di
 - (18-dic) El reloj de `F.scoreboard` a w 560 no se lee: marcador con reloj siempre a w 860.
 - (18-dic, uñas) Si giras `A.bg_spiral` (rotation), ponle `scale:1.7` en el from y el to: si no, salen esquinas negras.
 - (18-dic, uñas) Un objeto en la mano `"up"` de `A.character` queda pegado a la cara: usa la mano `"point"` (372,318) y, si sobresale del SVG, `style="overflow:visible"`.
+- (19-dic, perro y la Copa) Un perro (F.dog, más bajo que ancho) a top ≥740 queda cruzado por el subtítulo de 1080 px por el cuerpo, no por las patas: perros a top ≤700 (w 420-520).
+- (19-dic) `A.sign` con más de ~14 letras a w 960 se corta por la derecha: para frases largas usa `big` a 92 px con placa.
 
 ## Datos (actualizado 18-dic-2026, 21:10; Windsor date_from=date_to=hoy, sin caché)
 

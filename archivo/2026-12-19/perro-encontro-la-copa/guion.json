@@ -1,0 +1,107 @@
+{
+ "titulo": "El perro que encontró la Copa del Mundo",
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "¿Y si un perro encontrara la Copa del Mundo? Pasó de verdad.",
+   "clave": [
+    "perro",
+    "Copa",
+    "Mundo"
+   ],
+   "cortes": {
+    "Pasó": "split"
+   }
+  },
+  {
+   "id": "stolen",
+   "texto": "Londres, mil novecientos sesenta y seis. Cuatro meses antes del Mundial, roban la Copa de una exposición.",
+   "clave": [
+    "Londres",
+    "roban",
+    "Copa"
+   ],
+   "cortes": {
+    "Cuatro": "a",
+    "roban": "split"
+   }
+  },
+  {
+   "id": "police",
+   "texto": "La policía la busca por todas partes. Nada.",
+   "clave": [
+    "policía",
+    "Nada"
+   ],
+   "cortes": {
+    "Nada": "split"
+   }
+  },
+  {
+   "id": "walk",
+   "texto": "Siete días después, un perro llamado Pickles sale de paseo con su dueño.",
+   "clave": [
+    "Siete",
+    "días",
+    "Pickles"
+   ],
+   "cortes": {
+    "llamado": "split"
+   }
+  },
+  {
+   "id": "sniff",
+   "texto": "Empieza a olfatear un seto y no para.",
+   "clave": [
+    "olfatear",
+    "seto"
+   ],
+   "cortes": {
+    "para": "split"
+   }
+  },
+  {
+   "id": "found",
+   "texto": "Debajo hay un paquete envuelto en papel de periódico. Dentro, la Copa del Mundo.",
+   "clave": [
+    "periódico",
+    "Copa",
+    "Mundo"
+   ],
+   "cortes": {
+    "Dentro": "split"
+   }
+  },
+  {
+   "id": "hero",
+   "texto": "Pickles se hizo famoso en todo el país.",
+   "clave": [
+    "Pickles",
+    "famoso"
+   ],
+   "cortes": {}
+  },
+  {
+   "id": "win",
+   "texto": "Ese verano Inglaterra ganó el Mundial. Y a la fiesta de la selección invitaron al perro.",
+   "clave": [
+    "Inglaterra",
+    "ganó",
+    "perro"
+   ],
+   "cortes": {
+    "fiesta": "split"
+   }
+  },
+  {
+   "id": "loop",
+   "texto": "Etiqueta al amigo que nunca encuentra nada.",
+   "clave": [
+    "Etiqueta",
+    "nunca",
+    "nada"
+   ],
+   "cortes": {}
+  }
+ ]
+}

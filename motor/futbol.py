@@ -2,7 +2,7 @@
 Uso en build.py:  import art as A, futbol as F   (los dos están en motor/).
 Personajes (mismas ids que A.character: #<cid>-head, #<cid>-f<i>, .eyes): F.player(cid, shirt, n=dorsal, pelo="corto"|"rizos"|""),
 F.referee(cid), F.keeper(cid), F.police(cid) (policía de casco alto). Brazos de art.ARMS: down, hips, point, up, hold, torch, chin, ears (tapándose los oídos). Objetos: ball, goal, red_card, held_card (tarjeta en la mano del árbitro, extra_front con arms="up"), whistle, scoreboard, trophy, shrimp, scale_weigh, bandage, week_bar (días 1-7),
-shrimp_pile (montón de gambas), money_bag, boat (barca de pesca), crutch (muleta), foot (pie con ampollas), zzz (sueño), brick_phone (móvil ladrillo, toy=True con etiqueta JUGUETE), microphone, sound_waves (ruido fuerte), stopwatch (cronómetro con cifra), speech_bubble (bocadillo de taco), astronaut (traje + casco burbuja), golf_club, building (edificio alto), angle_marker (ángulo de tiro), mini_pitch (campo desde arriba con número).
+shrimp_pile (montón de gambas), money_bag, boat (barca de pesca), crutch (muleta), foot (pie con ampollas), zzz (sueño), brick_phone (móvil ladrillo, toy=True con etiqueta JUGUETE), microphone, sound_waves (ruido fuerte), stopwatch (cronómetro con cifra), speech_bubble (bocadillo de taco), astronaut (traje + casco burbuja), golf_club, building (edificio alto), angle_marker (ángulo de tiro), mini_pitch (campo desde arriba con número), bg_park (parque/calle con árboles), dog (perro tipo collie, party=True con gorro de fiesta; el SVG empieza 60 px más arriba: #<cid>-tail cola, #<cid>-head cabeza, nariz=sniff), hedge (seto), newspaper_parcel (paquete en papel de periódico), lead (correa).
 Fondos: bg_pitch (día/noche), bg_stadium, bg_harbor (puerto de isla), bg_moon, bg_xray, fog (capa encima). Si te falta algo, añádelo aquí (no en build.py).
 """
 import math
@@ -412,3 +412,75 @@ def mini_pitch(n=1, w=760):
              '<rect x="20" y="50" width="70" height="80" fill="none" stroke="#fff" stroke-width="6"/><rect x="670" y="50" width="70" height="80" fill="none" stroke="#fff" stroke-width="6"/>'
              f'<text x="380" y="118" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="80" fill="#FFD23F" stroke="{INK}" stroke-width="10" paint-order="stroke">{n}</text>')
     return svg(inner, "0 0 760 180", w, int(w * 180 / 760))
+
+
+def dog(cid="dog", w=420, coat="#8D5524", white="#FFF3E0", tongue=True, party=False):
+    """Perro tipo collie mirando a la derecha. Ids: #<cid>-tail (cola, origen 70 150), #<cid>-head (cabeza, origen 300 120)."""
+    legs = "".join(f'<path d="M{x} 190 v80" stroke="{INK}" stroke-width="16" stroke-linecap="round"/>'
+                   f'<ellipse cx="{x+8}" cy="274" rx="20" ry="10" fill="{white}" stroke="{INK}" stroke-width="6"/>'
+                   for x in (110, 150, 250, 285))
+    tail = (f'<g id="{cid}-tail" style="transform-origin:70px 150px"><path d="M78 150 q-60 -10 -60 -80 q30 30 70 50z" '
+            f'fill="{coat}" stroke="{INK}" stroke-width="8" stroke-linejoin="round"/><path d="M26 82 q4 20 20 30" stroke="{white}" stroke-width="10" fill="none" stroke-linecap="round"/></g>')
+    body = (f'<ellipse cx="195" cy="170" rx="130" ry="62" fill="{coat}" stroke="{INK}" stroke-width="9"/>'
+            f'<path d="M250 130 q40 30 30 90 q-40 10 -60 -30z" fill="{white}"/>')
+    tg = f'<path d="M352 150 q6 30 -10 34 q-14 -4 -8 -32z" fill="#FF6F91" stroke="{INK}" stroke-width="5"/>' if tongue else ""
+    head = (f'<g id="{cid}-head" style="transform-origin:300px 120px">'
+            f'<path d="M262 60 l-10 -50 l42 32z M318 52 l22 -46 l12 52z" fill="{coat}" stroke="{INK}" stroke-width="8" stroke-linejoin="round"/>'
+            f'<ellipse cx="305" cy="95" rx="62" ry="54" fill="{coat}" stroke="{INK}" stroke-width="9"/>'
+            f'<path d="M300 96 q50 -10 80 14 q4 28 -30 36 q-40 2 -56 -20z" fill="{white}" stroke="{INK}" stroke-width="8" stroke-linejoin="round"/>'
+            f'{tg}<ellipse cx="382" cy="110" rx="14" ry="11" fill="{INK}"/>'
+            f'<g class="eyes" style="transform-origin:318px 80px"><circle cx="318" cy="80" r="9" fill="{INK}"/><circle cx="321" cy="77" r="3" fill="#fff"/></g>'
+            f'<path d="M352 138 q-14 8 -30 2" stroke="{INK}" stroke-width="5" fill="none" stroke-linecap="round"/>'
+            f'<path d="M232 120 q20 40 70 46" stroke="#D32F2F" stroke-width="12" fill="none" stroke-linecap="round"/></g>')
+    if party:  # gorro de fiesta dentro de la cabeza
+        head = head[:-4] + (f'<path d="M282 46 l30 -86 l34 80z" fill="#AB47BC" stroke="{INK}" stroke-width="7" stroke-linejoin="round"/>'
+                            f'<circle cx="312" cy="-42" r="12" fill="#FFD23F" stroke="{INK}" stroke-width="5"/>'
+                            '<path d="M296 10 l30 -4 M302 -14 l22 -4" stroke="#FFD23F" stroke-width="7"/></g>')
+    inner = tail + legs + body + head
+    return svg(inner, "0 -60 420 350", w, int(w * 350 / 420), 'style="overflow:visible"')
+
+
+def hedge(w=700, cid="hedge"):
+    """Seto verde (arbusto largo). Pon objetos delante o asomando por abajo."""
+    blobs = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}" stroke="{INK}" stroke-width="8"/>'
+                    for x, y, r, c in ((80, 170, 80, "#2E7D32"), (190, 120, 100, "#388E3C"), (330, 110, 110, "#2E7D32"),
+                                       (470, 120, 100, "#388E3C"), (600, 160, 90, "#2E7D32")))
+    leaves = "".join(f'<path d="M{x} {y} q12 -14 24 0" stroke="#66BB6A" stroke-width="6" fill="none"/>' for x, y in
+                     ((120, 150), (200, 90), (300, 130), (360, 70), (450, 110), (540, 150), (240, 190), (420, 200)))
+    inner = f'{blobs}<rect x="10" y="200" width="660" height="60" fill="#2E7D32" stroke="{INK}" stroke-width="8"/>{leaves}'
+    return svg(inner, "0 0 700 270", w, int(w * 270 / 700))
+
+
+def newspaper_parcel(w=320, cid="np", open_=False):
+    """Paquete envuelto en papel de periódico atado con cuerda. open_=True: abierto (papel a los lados)."""
+    lines = "".join(f'<path d="M{40+k%2*90} {60+k*22} h{70+k%3*20}" stroke="#90A4AE" stroke-width="7"/>' for k in range(7))
+    if open_:
+        inner = (f'<path d="M10 120 l120 -60 l20 150 l-130 40z M310 120 l-120 -60 l-20 150 l130 40z" fill="#ECEFF1" stroke="{INK}" stroke-width="8" stroke-linejoin="round"/>'
+                 f'<path d="M30 140 h60 M40 165 h70 M220 140 h60 M210 165 h70" stroke="#90A4AE" stroke-width="7"/>')
+    else:
+        inner = (f'<rect x="20" y="40" width="280" height="190" rx="14" fill="#ECEFF1" stroke="{INK}" stroke-width="9"/>'
+                 f'<rect x="40" y="52" width="120" height="26" fill="#455A64"/>{lines}'
+                 f'<path d="M160 40 v190 M20 135 h280" stroke="#A1887F" stroke-width="10"/>'
+                 f'<path d="M160 135 q-30 -40 -40 -10 q10 20 40 10 q30 -40 40 -10 q-10 20 -40 10" fill="none" stroke="#A1887F" stroke-width="8"/>')
+    return svg(inner, "0 0 320 260", w, int(w * 260 / 320))
+
+
+def lead(w=300):
+    """Correa de perro (línea roja curva) para poner entre la mano y el collar."""
+    return svg(f'<path d="M10 10 q140 160 280 100" stroke="#D32F2F" stroke-width="10" fill="none" stroke-linecap="round"/>', "0 0 300 200", w, int(w*200/300))
+
+
+def bg_park(cid="park"):
+    """Parque de barrio: cielo, árboles, valla, césped y camino. Suelo desde 900 px."""
+    trees = "".join(f'<rect x="{x-14}" y="560" width="28" height="200" fill="#6D4C41" stroke="{INK}" stroke-width="7"/>'
+                    f'<circle cx="{x}" cy="520" r="{r}" fill="{c}" stroke="{INK}" stroke-width="8"/>'
+                    for x, r, c in ((90, 110, "#43A047"), (330, 90, "#388E3C"), (760, 120, "#43A047"), (1010, 95, "#388E3C")))
+    houses = "".join(f'<rect x="{x}" y="{y}" width="{w}" height="{760-y}" fill="{c}" stroke="{INK}" stroke-width="7"/>'
+                     + "".join(f'<rect x="{x+20+k*60}" y="{y+30}" width="34" height="44" fill="#FFF59D" stroke="{INK}" stroke-width="5"/>' for k in range(max(1,(w-20)//60)))
+                     for x, y, w, c in ((150, 360, 220, "#A1887F"), (520, 300, 240, "#BCAAA4"), (860, 400, 200, "#8D6E63")))
+    fence = "".join(f'<rect x="{x}" y="700" width="18" height="90" fill="#fff" stroke="{INK}" stroke-width="4"/>' for x in range(0, 1080, 48))
+    inner = (f'<rect width="1080" height="1920" fill="#9AD8FF"/><circle cx="880" cy="180" r="80" fill="#FFE082"/>'
+             f'{houses}{trees}<rect y="760" width="1080" height="1160" fill="#7CB342"/>'
+             f'<rect y="740" width="1080" height="14" fill="#fff" stroke="{INK}" stroke-width="4"/>{fence}'
+             f'<path d="M0 1150 q540 -120 1080 0 v140 q-540 -120 -1080 0z" fill="#D7CCC8" stroke="{INK}" stroke-width="6"/>')
+    return svg(inner, "0 0 1080 1920", 1080, 1920)

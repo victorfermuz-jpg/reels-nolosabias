@@ -1,0 +1,517 @@
+[
+{
+"text": "¿Y",
+"start": 0.3,
+"end": 0.367
+},
+{
+"text": "si",
+"start": 0.377,
+"end": 0.502
+},
+{
+"text": "un",
+"start": 0.512,
+"end": 0.617
+},
+{
+"text": "perro",
+"start": 0.627,
+"end": 0.835
+},
+{
+"text": "encontrara",
+"start": 0.846,
+"end": 1.231
+},
+{
+"text": "la",
+"start": 1.242,
+"end": 1.315
+},
+{
+"text": "Copa",
+"start": 1.325,
+"end": 1.523
+},
+{
+"text": "del",
+"start": 1.533,
+"end": 1.648
+},
+{
+"text": "Mundo?",
+"start": 1.658,
+"end": 2.085
+},
+{
+"text": "Pasó",
+"start": 2.44,
+"end": 2.622
+},
+{
+"text": "de",
+"start": 2.632,
+"end": 2.705
+},
+{
+"text": "verdad.",
+"start": 2.716,
+"end": 3.07
+},
+{
+"text": "Londres,",
+"start": 3.34,
+"end": 3.757
+},
+{
+"text": "mil",
+"start": 3.965,
+"end": 4.111
+},
+{
+"text": "novecientos",
+"start": 4.121,
+"end": 4.6
+},
+{
+"text": "sesenta",
+"start": 4.611,
+"end": 4.892
+},
+{
+"text": "y",
+"start": 4.902,
+"end": 4.944
+},
+{
+"text": "seis.",
+"start": 4.955,
+"end": 5.371
+},
+{
+"text": "Cuatro",
+"start": 5.61,
+"end": 5.823
+},
+{
+"text": "meses",
+"start": 5.833,
+"end": 6.125
+},
+{
+"text": "antes",
+"start": 6.135,
+"end": 6.365
+},
+{
+"text": "del",
+"start": 6.375,
+"end": 6.479
+},
+{
+"text": "Mundial,",
+"start": 6.49,
+"end": 6.875
+},
+{
+"text": "roban",
+"start": 7.094,
+"end": 7.333
+},
+{
+"text": "la",
+"start": 7.344,
+"end": 7.417
+},
+{
+"text": "Copa",
+"start": 7.427,
+"end": 7.646
+},
+{
+"text": "de",
+"start": 7.656,
+"end": 7.74
+},
+{
+"text": "una",
+"start": 7.75,
+"end": 7.875
+},
+{
+"text": "exposición.",
+"start": 7.885,
+"end": 8.583
+},
+{
+"text": "La",
+"start": 8.8,
+"end": 8.883
+},
+{
+"text": "policía",
+"start": 8.893,
+"end": 9.258
+},
+{
+"text": "la",
+"start": 9.268,
+"end": 9.341
+},
+{
+"text": "busca",
+"start": 9.352,
+"end": 9.633
+},
+{
+"text": "por",
+"start": 9.643,
+"end": 9.8
+},
+{
+"text": "todas",
+"start": 9.81,
+"end": 10.06
+},
+{
+"text": "partes.",
+"start": 10.07,
+"end": 10.602
+},
+{
+"text": "Nada.",
+"start": 10.82,
+"end": 11.158
+},
+{
+"text": "Siete",
+"start": 11.42,
+"end": 11.665
+},
+{
+"text": "días",
+"start": 11.675,
+"end": 11.883
+},
+{
+"text": "después,",
+"start": 11.894,
+"end": 12.3
+},
+{
+"text": "un",
+"start": 12.498,
+"end": 12.602
+},
+{
+"text": "perro",
+"start": 12.612,
+"end": 12.821
+},
+{
+"text": "llamado",
+"start": 12.831,
+"end": 13.144
+},
+{
+"text": "Pickles",
+"start": 13.154,
+"end": 13.467
+},
+{
+"text": "sale",
+"start": 13.477,
+"end": 13.633
+},
+{
+"text": "de",
+"start": 13.644,
+"end": 13.717
+},
+{
+"text": "paseo",
+"start": 13.727,
+"end": 13.998
+},
+{
+"text": "con",
+"start": 14.008,
+"end": 14.144
+},
+{
+"text": "su",
+"start": 14.154,
+"end": 14.248
+},
+{
+"text": "dueño.",
+"start": 14.258,
+"end": 14.675
+},
+{
+"text": "Empieza",
+"start": 14.92,
+"end": 15.278
+},
+{
+"text": "a",
+"start": 15.289,
+"end": 15.31
+},
+{
+"text": "olfatear",
+"start": 15.32,
+"end": 15.737
+},
+{
+"text": "un",
+"start": 15.747,
+"end": 15.862
+},
+{
+"text": "seto",
+"start": 15.872,
+"end": 16.132
+},
+{
+"text": "y",
+"start": 16.143,
+"end": 16.174
+},
+{
+"text": "no",
+"start": 16.185,
+"end": 16.299
+},
+{
+"text": "para.",
+"start": 16.31,
+"end": 16.695
+},
+{
+"text": "Debajo",
+"start": 16.91,
+"end": 17.232
+},
+{
+"text": "hay",
+"start": 17.242,
+"end": 17.326
+},
+{
+"text": "un",
+"start": 17.336,
+"end": 17.409
+},
+{
+"text": "paquete",
+"start": 17.42,
+"end": 17.711
+},
+{
+"text": "envuelto",
+"start": 17.722,
+"end": 18.034
+},
+{
+"text": "en",
+"start": 18.045,
+"end": 18.117
+},
+{
+"text": "papel",
+"start": 18.128,
+"end": 18.347
+},
+{
+"text": "de",
+"start": 18.357,
+"end": 18.43
+},
+{
+"text": "periódico.",
+"start": 18.44,
+"end": 19.003
+},
+{
+"text": "Dentro,",
+"start": 19.24,
+"end": 19.578
+},
+{
+"text": "la",
+"start": 19.796,
+"end": 19.869
+},
+{
+"text": "Copa",
+"start": 19.88,
+"end": 20.088
+},
+{
+"text": "del",
+"start": 20.098,
+"end": 20.202
+},
+{
+"text": "Mundo.",
+"start": 20.213,
+"end": 20.619
+},
+{
+"text": "Pickles",
+"start": 20.85,
+"end": 21.136
+},
+{
+"text": "se",
+"start": 21.146,
+"end": 21.25
+},
+{
+"text": "hizo",
+"start": 21.261,
+"end": 21.417
+},
+{
+"text": "famoso",
+"start": 21.428,
+"end": 21.792
+},
+{
+"text": "en",
+"start": 21.803,
+"end": 21.896
+},
+{
+"text": "todo",
+"start": 21.907,
+"end": 22.094
+},
+{
+"text": "el",
+"start": 22.105,
+"end": 22.167
+},
+{
+"text": "país.",
+"start": 22.178,
+"end": 22.615
+},
+{
+"text": "Ese",
+"start": 22.86,
+"end": 23.016
+},
+{
+"text": "verano",
+"start": 23.026,
+"end": 23.318
+},
+{
+"text": "Inglaterra",
+"start": 23.328,
+"end": 23.787
+},
+{
+"text": "ganó",
+"start": 23.797,
+"end": 24.016
+},
+{
+"text": "el",
+"start": 24.026,
+"end": 24.089
+},
+{
+"text": "Mundial.",
+"start": 24.099,
+"end": 24.63
+},
+{
+"text": "Y",
+"start": 24.85,
+"end": 24.906
+},
+{
+"text": "a",
+"start": 24.917,
+"end": 24.958
+},
+{
+"text": "la",
+"start": 24.969,
+"end": 25.063
+},
+{
+"text": "fiesta",
+"start": 25.073,
+"end": 25.344
+},
+{
+"text": "de",
+"start": 25.354,
+"end": 25.417
+},
+{
+"text": "la",
+"start": 25.427,
+"end": 25.51
+},
+{
+"text": "selección",
+"start": 25.521,
+"end": 25.948
+},
+{
+"text": "invitaron",
+"start": 25.958,
+"end": 26.333
+},
+{
+"text": "al",
+"start": 26.344,
+"end": 26.438
+},
+{
+"text": "perro.",
+"start": 26.448,
+"end": 26.854
+},
+{
+"text": "Etiqueta",
+"start": 27.08,
+"end": 27.428
+},
+{
+"text": "al",
+"start": 27.438,
+"end": 27.511
+},
+{
+"text": "amigo",
+"start": 27.522,
+"end": 27.782
+},
+{
+"text": "que",
+"start": 27.793,
+"end": 27.897
+},
+{
+"text": "nunca",
+"start": 27.907,
+"end": 28.136
+},
+{
+"text": "encuentra",
+"start": 28.147,
+"end": 28.49
+},
+{
+"text": "nada.",
+"start": 28.501,
+"end": 28.886
+}
+]
