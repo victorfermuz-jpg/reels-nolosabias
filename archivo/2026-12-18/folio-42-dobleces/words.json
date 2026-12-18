@@ -1,0 +1,532 @@
+[
+{
+"text": "¿Y",
+"start": 0.3,
+"end": 0.341
+},
+{
+"text": "si",
+"start": 0.352,
+"end": 0.466
+},
+{
+"text": "doblaras",
+"start": 0.477,
+"end": 0.841
+},
+{
+"text": "un",
+"start": 0.852,
+"end": 0.956
+},
+{
+"text": "folio",
+"start": 0.966,
+"end": 1.195
+},
+{
+"text": "cuarenta",
+"start": 1.206,
+"end": 1.508
+},
+{
+"text": "y",
+"start": 1.518,
+"end": 1.55
+},
+{
+"text": "dos",
+"start": 1.56,
+"end": 1.706
+},
+{
+"text": "veces?",
+"start": 1.716,
+"end": 2.195
+},
+{
+"text": "Llegarías",
+"start": 2.55,
+"end": 2.977
+},
+{
+"text": "a",
+"start": 2.987,
+"end": 3.008
+},
+{
+"text": "la",
+"start": 3.018,
+"end": 3.081
+},
+{
+"text": "Luna.",
+"start": 3.091,
+"end": 3.487
+},
+{
+"text": "Un",
+"start": 3.72,
+"end": 3.834
+},
+{
+"text": "folio",
+"start": 3.845,
+"end": 4.095
+},
+{
+"text": "mide",
+"start": 4.105,
+"end": 4.292
+},
+{
+"text": "una",
+"start": 4.303,
+"end": 4.428
+},
+{
+"text": "décima",
+"start": 4.438,
+"end": 4.72
+},
+{
+"text": "de",
+"start": 4.73,
+"end": 4.792
+},
+{
+"text": "milímetro.",
+"start": 4.803,
+"end": 5.376
+},
+{
+"text": "Cada",
+"start": 5.6,
+"end": 5.745
+},
+{
+"text": "doblez",
+"start": 5.756,
+"end": 6.027
+},
+{
+"text": "duplica",
+"start": 6.037,
+"end": 6.35
+},
+{
+"text": "el",
+"start": 6.36,
+"end": 6.422
+},
+{
+"text": "grosor.",
+"start": 6.433,
+"end": 6.902
+},
+{
+"text": "Diez",
+"start": 7.12,
+"end": 7.317
+},
+{
+"text": "dobleces:",
+"start": 7.328,
+"end": 7.817
+},
+{
+"text": "diez",
+"start": 8.026,
+"end": 8.203
+},
+{
+"text": "centímetros.",
+"start": 8.213,
+"end": 8.932
+},
+{
+"text": "Diecisiete:",
+"start": 9.19,
+"end": 9.746
+},
+{
+"text": "más",
+"start": 9.955,
+"end": 10.121
+},
+{
+"text": "alto",
+"start": 10.132,
+"end": 10.34
+},
+{
+"text": "que",
+"start": 10.35,
+"end": 10.444
+},
+{
+"text": "una",
+"start": 10.455,
+"end": 10.59
+},
+{
+"text": "casa.",
+"start": 10.6,
+"end": 11.038
+},
+{
+"text": "Veintitrés:",
+"start": 11.25,
+"end": 11.827
+},
+{
+"text": "casi",
+"start": 12.129,
+"end": 12.368
+},
+{
+"text": "un",
+"start": 12.379,
+"end": 12.483
+},
+{
+"text": "kilómetro.",
+"start": 12.493,
+"end": 13.056
+},
+{
+"text": "Treinta:",
+"start": 13.29,
+"end": 13.576
+},
+{
+"text": "ya",
+"start": 13.763,
+"end": 13.867
+},
+{
+"text": "estás",
+"start": 13.878,
+"end": 14.117
+},
+{
+"text": "en",
+"start": 14.128,
+"end": 14.19
+},
+{
+"text": "el",
+"start": 14.201,
+"end": 14.263
+},
+{
+"text": "espacio.",
+"start": 14.274,
+"end": 14.826
+},
+{
+"text": "Y",
+"start": 15.04,
+"end": 15.091
+},
+{
+"text": "con",
+"start": 15.102,
+"end": 15.268
+},
+{
+"text": "cuarenta",
+"start": 15.279,
+"end": 15.56
+},
+{
+"text": "y",
+"start": 15.57,
+"end": 15.602
+},
+{
+"text": "dos,",
+"start": 15.612,
+"end": 15.872
+},
+{
+"text": "cuatrocientos",
+"start": 16.133,
+"end": 16.695
+},
+{
+"text": "cuarenta",
+"start": 16.706,
+"end": 17.029
+},
+{
+"text": "mil",
+"start": 17.039,
+"end": 17.206
+},
+{
+"text": "kilómetros.",
+"start": 17.216,
+"end": 17.852
+},
+{
+"text": "Has",
+"start": 18.12,
+"end": 18.234
+},
+{
+"text": "pasado",
+"start": 18.245,
+"end": 18.557
+},
+{
+"text": "la",
+"start": 18.568,
+"end": 18.64
+},
+{
+"text": "Luna.",
+"start": 18.651,
+"end": 19.057
+},
+{
+"text": "Pero",
+"start": 19.27,
+"end": 19.389
+},
+{
+"text": "hay",
+"start": 19.399,
+"end": 19.482
+},
+{
+"text": "trampa:",
+"start": 19.493,
+"end": 19.857
+},
+{
+"text": "con",
+"start": 20.076,
+"end": 20.212
+},
+{
+"text": "un",
+"start": 20.222,
+"end": 20.326
+},
+{
+"text": "folio",
+"start": 20.337,
+"end": 20.545
+},
+{
+"text": "normal,",
+"start": 20.555,
+"end": 20.92
+},
+{
+"text": "a",
+"start": 21.139,
+"end": 21.16
+},
+{
+"text": "los",
+"start": 21.17,
+"end": 21.305
+},
+{
+"text": "siete",
+"start": 21.316,
+"end": 21.514
+},
+{
+"text": "dobleces",
+"start": 21.524,
+"end": 21.941
+},
+{
+"text": "ya",
+"start": 21.951,
+"end": 22.066
+},
+{
+"text": "no",
+"start": 22.076,
+"end": 22.18
+},
+{
+"text": "puedes.",
+"start": 22.191,
+"end": 22.67
+},
+{
+"text": "El",
+"start": 22.91,
+"end": 23.024
+},
+{
+"text": "récord",
+"start": 23.035,
+"end": 23.378
+},
+{
+"text": "es",
+"start": 23.389,
+"end": 23.482
+},
+{
+"text": "de",
+"start": 23.493,
+"end": 23.566
+},
+{
+"text": "doce",
+"start": 23.576,
+"end": 23.805
+},
+{
+"text": "dobleces.",
+"start": 23.816,
+"end": 24.451
+},
+{
+"text": "Lo",
+"start": 24.68,
+"end": 24.769
+},
+{
+"text": "logró",
+"start": 24.78,
+"end": 25.009
+},
+{
+"text": "una",
+"start": 25.019,
+"end": 25.155
+},
+{
+"text": "estudiante,",
+"start": 25.165,
+"end": 25.644
+},
+{
+"text": "Britney",
+"start": 25.79,
+"end": 26.092
+},
+{
+"text": "Gallivan.",
+"start": 26.102,
+"end": 26.644
+},
+{
+"text": "Usó",
+"start": 26.89,
+"end": 27.082
+},
+{
+"text": "un",
+"start": 27.092,
+"end": 27.207
+},
+{
+"text": "rollo",
+"start": 27.217,
+"end": 27.446
+},
+{
+"text": "de",
+"start": 27.457,
+"end": 27.53
+},
+{
+"text": "papel",
+"start": 27.54,
+"end": 27.8
+},
+{
+"text": "higiénico",
+"start": 27.811,
+"end": 28.186
+},
+{
+"text": "de",
+"start": 28.196,
+"end": 28.28
+},
+{
+"text": "más",
+"start": 28.29,
+"end": 28.436
+},
+{
+"text": "de",
+"start": 28.446,
+"end": 28.519
+},
+{
+"text": "un",
+"start": 28.53,
+"end": 28.634
+},
+{
+"text": "kilómetro.",
+"start": 28.644,
+"end": 29.217
+},
+{
+"text": "Y",
+"start": 29.45,
+"end": 29.502
+},
+{
+"text": "tú,",
+"start": 29.512,
+"end": 29.679
+},
+{
+"text": "¿hasta",
+"start": 29.939,
+"end": 30.116
+},
+{
+"text": "dónde",
+"start": 30.127,
+"end": 30.304
+},
+{
+"text": "llegarías?",
+"start": 30.314,
+"end": 30.939
+},
+{
+"text": "¿Al",
+"start": 31.29,
+"end": 31.404
+},
+{
+"text": "techo,",
+"start": 31.414,
+"end": 31.779
+},
+{
+"text": "o",
+"start": 31.987,
+"end": 32.039
+},
+{
+"text": "a",
+"start": 32.05,
+"end": 32.07
+},
+{
+"text": "la",
+"start": 32.081,
+"end": 32.154
+},
+{
+"text": "Luna?",
+"start": 32.164,
+"end": 32.539
+}
+]

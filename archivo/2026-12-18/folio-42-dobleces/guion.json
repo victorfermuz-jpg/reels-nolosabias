@@ -1,0 +1,14 @@
+{
+ "titulo": "¿Y si doblaras un folio 42 veces?",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si doblaras un folio cuarenta y dos veces? Llegarías a la Luna.", "clave": ["folio", "cuarenta", "dos", "Luna"], "cortes": {"Llegarías": "split"}},
+  {"id": "grosor", "texto": "Un folio mide una décima de milímetro. Cada doblez duplica el grosor.", "clave": ["décima", "milímetro", "duplica"], "cortes": {"Cada": "split"}},
+  {"id": "casa", "texto": "Diez dobleces: diez centímetros. Diecisiete: más alto que una casa.", "clave": ["Diez", "centímetros", "Diecisiete", "casa"], "cortes": {"Diecisiete": "split"}},
+  {"id": "espacio", "texto": "Veintitrés: casi un kilómetro. Treinta: ya estás en el espacio.", "clave": ["Veintitrés", "kilómetro", "Treinta", "espacio"], "cortes": {"Treinta": "split"}},
+  {"id": "luna", "texto": "Y con cuarenta y dos, cuatrocientos cuarenta mil kilómetros. Has pasado la Luna.", "clave": ["cuarenta", "dos", "cuatrocientos", "mil", "Luna"], "cortes": {"Has": "split"}},
+  {"id": "trampa", "texto": "Pero hay trampa: con un folio normal, a los siete dobleces ya no puedes.", "clave": ["trampa", "siete"], "cortes": {"normal": "split"}},
+  {"id": "record", "texto": "El récord es de doce dobleces. Lo logró una estudiante, Britney Gallivan.", "clave": ["récord", "doce", "estudiante"], "cortes": {"logró": "split"}},
+  {"id": "rollo", "texto": "Usó un rollo de papel higiénico de más de un kilómetro.", "clave": ["rollo", "higiénico", "kilómetro"], "cortes": {"más": "split"}},
+  {"id": "loop", "texto": "Y tú, ¿hasta dónde llegarías? ¿Al techo, o a la Luna?", "clave": ["techo", "Luna"], "cortes": {"Al": "a", "o": "b"}}
+ ]
+}
