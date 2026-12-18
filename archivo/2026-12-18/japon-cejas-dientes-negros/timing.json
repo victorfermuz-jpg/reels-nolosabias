@@ -1,0 +1,615 @@
+{
+ "scenes": [
+  [
+   "s01",
+   "hook",
+   0,
+   2.28,
+   {
+    "split": 0.371
+   }
+  ],
+  [
+   "s02",
+   "brows",
+   2.28,
+   3.61,
+   {
+    "split": 0.44
+   }
+  ],
+  [
+   "s03",
+   "paint",
+   5.89,
+   3.05,
+   {
+    "a": 0.235,
+    "split": 0.823
+   }
+  ],
+  [
+   "s04",
+   "name",
+   8.94,
+   3.06,
+   {
+    "split": 0.467
+   }
+  ],
+  [
+   "s05",
+   "smile",
+   12.0,
+   1.76,
+   {
+    "split": 0.639
+   }
+  ],
+  [
+   "s06",
+   "teeth",
+   13.76,
+   3.08,
+   {
+    "split": 0.607
+   }
+  ],
+  [
+   "s07",
+   "recipe",
+   16.84,
+   2.95,
+   {
+    "split": 0.586
+   }
+  ],
+  [
+   "s08",
+   "apply",
+   19.79,
+   2.99,
+   {
+    "split": 0.735
+   }
+  ],
+  [
+   "s09",
+   "ohaguro",
+   22.78,
+   3.53,
+   {
+    "split": 0.368
+   }
+  ],
+  [
+   "s10",
+   "recap",
+   26.31,
+   3.27,
+   {
+    "a": 0.327,
+    "b": 0.7
+   }
+  ],
+  [
+   "s11",
+   "loop",
+   29.58,
+   4.05,
+   {
+    "split": 0.262
+   }
+  ]
+ ],
+ "caps": [
+  [
+   "¿Y si nacieras",
+   0.3,
+   0.846,
+   [
+    "noble",
+    "Japón"
+   ]
+  ],
+  [
+   "noble en el",
+   0.846,
+   1.242,
+   [
+    "noble",
+    "Japón"
+   ]
+  ],
+  [
+   "Japón antiguo?",
+   1.242,
+   2.4,
+   [
+    "noble",
+    "Japón"
+   ]
+  ],
+  [
+   "Para ser guapo,",
+   2.4,
+   3.212,
+   [
+    "guapo",
+    "cejas",
+    "todas"
+   ]
+  ],
+  [
+   "lo primero:",
+   3.212,
+   3.868,
+   [
+    "guapo",
+    "cejas",
+    "todas"
+   ]
+  ],
+  [
+   "fuera cejas.",
+   3.868,
+   4.87,
+   [
+    "guapo",
+    "cejas",
+    "todas"
+   ]
+  ],
+  [
+   "Te las quitas",
+   4.87,
+   5.312,
+   [
+    "guapo",
+    "cejas",
+    "todas"
+   ]
+  ],
+  [
+   "todas.",
+   5.312,
+   6.01,
+   [
+    "guapo",
+    "cejas",
+    "todas"
+   ]
+  ],
+  [
+   "Y te pintas",
+   6.01,
+   6.452,
+   [
+    "manchas",
+    "frente"
+   ]
+  ],
+  [
+   "dos manchas",
+   6.452,
+   6.952,
+   [
+    "manchas",
+    "frente"
+   ]
+  ],
+  [
+   "negras bien",
+   6.952,
+   7.441,
+   [
+    "manchas",
+    "frente"
+   ]
+  ],
+  [
+   "arriba,",
+   7.441,
+   7.993,
+   [
+    "manchas",
+    "frente"
+   ]
+  ],
+  [
+   "casi en la",
+   7.993,
+   8.4,
+   [
+    "manchas",
+    "frente"
+   ]
+  ],
+  [
+   "frente.",
+   8.4,
+   9.06,
+   [
+    "manchas",
+    "frente"
+   ]
+  ],
+  [
+   "Se llamaba",
+   9.06,
+   9.482,
+   [
+    "jikimayu",
+    "elegante",
+    "corte"
+   ]
+  ],
+  [
+   "jikimayu.",
+   9.482,
+   10.37,
+   [
+    "jikimayu",
+    "elegante",
+    "corte"
+   ]
+  ],
+  [
+   "Y era lo",
+   10.37,
+   10.692,
+   [
+    "jikimayu",
+    "elegante",
+    "corte"
+   ]
+  ],
+  [
+   "más elegante de",
+   10.692,
+   11.328,
+   [
+    "jikimayu",
+    "elegante",
+    "corte"
+   ]
+  ],
+  [
+   "la corte.",
+   11.328,
+   12.12,
+   [
+    "jikimayu",
+    "elegante",
+    "corte"
+   ]
+  ],
+  [
+   "Pero falta lo",
+   12.12,
+   12.614,
+   [
+    "mejor",
+    "sonríe"
+   ]
+  ],
+  [
+   "mejor:",
+   12.614,
+   13.124,
+   [
+    "mejor",
+    "sonríe"
+   ]
+  ],
+  [
+   "sonríe.",
+   13.124,
+   13.88,
+   [
+    "mejor",
+    "sonríe"
+   ]
+  ],
+  [
+   "Tus dientes",
+   13.88,
+   14.322,
+   [
+    "negros",
+    "Negros",
+    "carbón"
+   ]
+  ],
+  [
+   "tenían que ser",
+   14.322,
+   14.915,
+   [
+    "negros",
+    "Negros",
+    "carbón"
+   ]
+  ],
+  [
+   "negros.",
+   14.915,
+   15.63,
+   [
+    "negros",
+    "Negros",
+    "carbón"
+   ]
+  ],
+  [
+   "Negros como el",
+   15.63,
+   16.223,
+   [
+    "negros",
+    "Negros",
+    "carbón"
+   ]
+  ],
+  [
+   "carbón.",
+   16.223,
+   16.96,
+   [
+    "negros",
+    "Negros",
+    "carbón"
+   ]
+  ],
+  [
+   "La receta:",
+   16.96,
+   17.611,
+   [
+    "hierro",
+    "vinagre"
+   ]
+  ],
+  [
+   "limaduras de",
+   17.611,
+   18.101,
+   [
+    "hierro",
+    "vinagre"
+   ]
+  ],
+  [
+   "hierro,",
+   18.101,
+   18.57,
+   [
+    "hierro",
+    "vinagre"
+   ]
+  ],
+  [
+   "en remojo con",
+   18.57,
+   19.195,
+   [
+    "hierro",
+    "vinagre"
+   ]
+  ],
+  [
+   "vinagre.",
+   19.195,
+   19.91,
+   [
+    "hierro",
+    "vinagre"
+   ]
+  ],
+  [
+   "Ese líquido",
+   19.91,
+   20.352,
+   [
+    "negro",
+    "dientes",
+    "capa"
+   ]
+  ],
+  [
+   "negro te lo",
+   20.352,
+   20.8,
+   [
+    "negro",
+    "dientes",
+    "capa"
+   ]
+  ],
+  [
+   "pintabas en los",
+   20.8,
+   21.404,
+   [
+    "negro",
+    "dientes",
+    "capa"
+   ]
+  ],
+  [
+   "dientes,",
+   21.404,
+   21.988,
+   [
+    "negro",
+    "dientes",
+    "capa"
+   ]
+  ],
+  [
+   "capa a capa.",
+   21.988,
+   22.9,
+   [
+    "negro",
+    "dientes",
+    "capa"
+   ]
+  ],
+  [
+   "Se llamaba",
+   22.9,
+   23.322,
+   [
+    "ojaguro",
+    "protegía",
+    "caries"
+   ]
+  ],
+  [
+   "ojaguro.",
+   23.322,
+   24.08,
+   [
+    "ojaguro",
+    "protegía",
+    "caries"
+   ]
+  ],
+  [
+   "Y encima,",
+   24.08,
+   24.72,
+   [
+    "ojaguro",
+    "protegía",
+    "caries"
+   ]
+  ],
+  [
+   "protegía los",
+   24.72,
+   25.251,
+   [
+    "ojaguro",
+    "protegía",
+    "caries"
+   ]
+  ],
+  [
+   "dientes de las",
+   25.251,
+   25.72,
+   [
+    "ojaguro",
+    "protegía",
+    "caries"
+   ]
+  ],
+  [
+   "caries.",
+   25.72,
+   26.43,
+   [
+    "ojaguro",
+    "protegía",
+    "caries"
+   ]
+  ],
+  [
+   "Sin cejas.",
+   26.43,
+   27.38,
+   [
+    "cejas",
+    "frente",
+    "negros"
+   ]
+  ],
+  [
+   "Manchas en la",
+   27.38,
+   27.921,
+   [
+    "cejas",
+    "frente",
+    "negros"
+   ]
+  ],
+  [
+   "frente.",
+   27.921,
+   28.6,
+   [
+    "cejas",
+    "frente",
+    "negros"
+   ]
+  ],
+  [
+   "Dientes negros.",
+   28.6,
+   29.7,
+   [
+    "cejas",
+    "frente",
+    "negros"
+   ]
+  ],
+  [
+   "Y ahora dime:",
+   29.7,
+   30.444,
+   [
+    "atreverías",
+    "noble",
+    "Japón"
+   ]
+  ],
+  [
+   "¿tú te",
+   30.444,
+   30.642,
+   [
+    "atreverías",
+    "noble",
+    "Japón"
+   ]
+  ],
+  [
+   "atreverías a ser",
+   30.642,
+   31.34,
+   [
+    "atreverías",
+    "noble",
+    "Japón"
+   ]
+  ],
+  [
+   "noble en el",
+   31.34,
+   31.715,
+   [
+    "atreverías",
+    "noble",
+    "Japón"
+   ]
+  ],
+  [
+   "Japón antiguo?",
+   31.715,
+   32.513,
+   [
+    "atreverías",
+    "noble",
+    "Japón"
+   ]
+  ]
+ ],
+ "total": 33.63,
+ "voice": "assets/voice.wav",
+ "music": "assets/music.wav",
+ "music_vol": 0.12,
+ "voice_dur": 32.84
+}

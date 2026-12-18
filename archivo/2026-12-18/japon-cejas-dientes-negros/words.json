@@ -1,0 +1,552 @@
+[
+{
+"text": "¿Y",
+"start": 0.3,
+"end": 0.346
+},
+{
+"text": "si",
+"start": 0.357,
+"end": 0.45
+},
+{
+"text": "nacieras",
+"start": 0.461,
+"end": 0.836
+},
+{
+"text": "noble",
+"start": 0.846,
+"end": 1.065
+},
+{
+"text": "en",
+"start": 1.075,
+"end": 1.138
+},
+{
+"text": "el",
+"start": 1.148,
+"end": 1.232
+},
+{
+"text": "Japón",
+"start": 1.242,
+"end": 1.502
+},
+{
+"text": "antiguo?",
+"start": 1.513,
+"end": 2.002
+},
+{
+"text": "Para",
+"start": 2.4,
+"end": 2.524
+},
+{
+"text": "ser",
+"start": 2.535,
+"end": 2.68
+},
+{
+"text": "guapo,",
+"start": 2.691,
+"end": 3.014
+},
+{
+"text": "lo",
+"start": 3.212,
+"end": 3.285
+},
+{
+"text": "primero:",
+"start": 3.295,
+"end": 3.67
+},
+{
+"text": "fuera",
+"start": 3.868,
+"end": 4.097
+},
+{
+"text": "cejas.",
+"start": 4.108,
+"end": 4.66
+},
+{
+"text": "Te",
+"start": 4.87,
+"end": 4.905
+},
+{
+"text": "las",
+"start": 4.916,
+"end": 5.062
+},
+{
+"text": "quitas",
+"start": 5.072,
+"end": 5.301
+},
+{
+"text": "todas.",
+"start": 5.312,
+"end": 5.78
+},
+{
+"text": "Y",
+"start": 6.01,
+"end": 6.045
+},
+{
+"text": "te",
+"start": 6.056,
+"end": 6.15
+},
+{
+"text": "pintas",
+"start": 6.16,
+"end": 6.441
+},
+{
+"text": "dos",
+"start": 6.452,
+"end": 6.597
+},
+{
+"text": "manchas",
+"start": 6.608,
+"end": 6.941
+},
+{
+"text": "negras",
+"start": 6.952,
+"end": 7.264
+},
+{
+"text": "bien",
+"start": 7.275,
+"end": 7.431
+},
+{
+"text": "arriba,",
+"start": 7.441,
+"end": 7.775
+},
+{
+"text": "casi",
+"start": 7.993,
+"end": 8.233
+},
+{
+"text": "en",
+"start": 8.243,
+"end": 8.295
+},
+{
+"text": "la",
+"start": 8.306,
+"end": 8.389
+},
+{
+"text": "frente.",
+"start": 8.4,
+"end": 8.837
+},
+{
+"text": "Se",
+"start": 9.06,
+"end": 9.169
+},
+{
+"text": "llamaba",
+"start": 9.18,
+"end": 9.471
+},
+{
+"text": "jikimayu.",
+"start": 9.482,
+"end": 10.127
+},
+{
+"text": "Y",
+"start": 10.37,
+"end": 10.453
+},
+{
+"text": "era",
+"start": 10.463,
+"end": 10.588
+},
+{
+"text": "lo",
+"start": 10.599,
+"end": 10.682
+},
+{
+"text": "más",
+"start": 10.692,
+"end": 10.87
+},
+{
+"text": "elegante",
+"start": 10.88,
+"end": 11.245
+},
+{
+"text": "de",
+"start": 11.255,
+"end": 11.317
+},
+{
+"text": "la",
+"start": 11.328,
+"end": 11.411
+},
+{
+"text": "corte.",
+"start": 11.422,
+"end": 11.911
+},
+{
+"text": "Pero",
+"start": 12.12,
+"end": 12.26
+},
+{
+"text": "falta",
+"start": 12.27,
+"end": 12.51
+},
+{
+"text": "lo",
+"start": 12.52,
+"end": 12.603
+},
+{
+"text": "mejor:",
+"start": 12.614,
+"end": 12.926
+},
+{
+"text": "sonríe.",
+"start": 13.124,
+"end": 13.645
+},
+{
+"text": "Tus",
+"start": 13.88,
+"end": 13.999
+},
+{
+"text": "dientes",
+"start": 14.009,
+"end": 14.311
+},
+{
+"text": "tenían",
+"start": 14.322,
+"end": 14.634
+},
+{
+"text": "que",
+"start": 14.645,
+"end": 14.738
+},
+{
+"text": "ser",
+"start": 14.749,
+"end": 14.905
+},
+{
+"text": "negros.",
+"start": 14.915,
+"end": 15.395
+},
+{
+"text": "Negros",
+"start": 15.63,
+"end": 15.963
+},
+{
+"text": "como",
+"start": 15.973,
+"end": 16.14
+},
+{
+"text": "el",
+"start": 16.15,
+"end": 16.213
+},
+{
+"text": "carbón.",
+"start": 16.223,
+"end": 16.734
+},
+{
+"text": "La",
+"start": 16.96,
+"end": 17.038
+},
+{
+"text": "receta:",
+"start": 17.049,
+"end": 17.413
+},
+{
+"text": "limaduras",
+"start": 17.611,
+"end": 18.018
+},
+{
+"text": "de",
+"start": 18.028,
+"end": 18.09
+},
+{
+"text": "hierro,",
+"start": 18.101,
+"end": 18.413
+},
+{
+"text": "en",
+"start": 18.57,
+"end": 18.705
+},
+{
+"text": "remojo",
+"start": 18.715,
+"end": 19.038
+},
+{
+"text": "con",
+"start": 19.049,
+"end": 19.184
+},
+{
+"text": "vinagre.",
+"start": 19.195,
+"end": 19.695
+},
+{
+"text": "Ese",
+"start": 19.91,
+"end": 20.071
+},
+{
+"text": "líquido",
+"start": 20.081,
+"end": 20.342
+},
+{
+"text": "negro",
+"start": 20.352,
+"end": 20.612
+},
+{
+"text": "te",
+"start": 20.623,
+"end": 20.706
+},
+{
+"text": "lo",
+"start": 20.717,
+"end": 20.79
+},
+{
+"text": "pintabas",
+"start": 20.8,
+"end": 21.196
+},
+{
+"text": "en",
+"start": 21.206,
+"end": 21.269
+},
+{
+"text": "los",
+"start": 21.279,
+"end": 21.394
+},
+{
+"text": "dientes,",
+"start": 21.404,
+"end": 21.81
+},
+{
+"text": "capa",
+"start": 21.988,
+"end": 22.206
+},
+{
+"text": "a",
+"start": 22.217,
+"end": 22.248
+},
+{
+"text": "capa.",
+"start": 22.258,
+"end": 22.665
+},
+{
+"text": "Se",
+"start": 22.9,
+"end": 23.009
+},
+{
+"text": "llamaba",
+"start": 23.02,
+"end": 23.311
+},
+{
+"text": "ojaguro.",
+"start": 23.322,
+"end": 23.842
+},
+{
+"text": "Y",
+"start": 24.08,
+"end": 24.137
+},
+{
+"text": "encima,",
+"start": 24.147,
+"end": 24.543
+},
+{
+"text": "protegía",
+"start": 24.72,
+"end": 25.105
+},
+{
+"text": "los",
+"start": 25.116,
+"end": 25.241
+},
+{
+"text": "dientes",
+"start": 25.251,
+"end": 25.501
+},
+{
+"text": "de",
+"start": 25.512,
+"end": 25.564
+},
+{
+"text": "las",
+"start": 25.574,
+"end": 25.71
+},
+{
+"text": "caries.",
+"start": 25.72,
+"end": 26.22
+},
+{
+"text": "Sin",
+"start": 26.43,
+"end": 26.633
+},
+{
+"text": "cejas.",
+"start": 26.643,
+"end": 27.164
+},
+{
+"text": "Manchas",
+"start": 27.38,
+"end": 27.734
+},
+{
+"text": "en",
+"start": 27.744,
+"end": 27.817
+},
+{
+"text": "la",
+"start": 27.828,
+"end": 27.911
+},
+{
+"text": "frente.",
+"start": 27.921,
+"end": 28.38
+},
+{
+"text": "Dientes",
+"start": 28.6,
+"end": 28.922
+},
+{
+"text": "negros.",
+"start": 28.933,
+"end": 29.443
+},
+{
+"text": "Y",
+"start": 29.7,
+"end": 29.756
+},
+{
+"text": "ahora",
+"start": 29.767,
+"end": 29.965
+},
+{
+"text": "dime:",
+"start": 29.975,
+"end": 30.256
+},
+{
+"text": "¿tú",
+"start": 30.444,
+"end": 30.548
+},
+{
+"text": "te",
+"start": 30.558,
+"end": 30.631
+},
+{
+"text": "atreverías",
+"start": 30.642,
+"end": 31.1
+},
+{
+"text": "a",
+"start": 31.11,
+"end": 31.152
+},
+{
+"text": "ser",
+"start": 31.163,
+"end": 31.329
+},
+{
+"text": "noble",
+"start": 31.34,
+"end": 31.537
+},
+{
+"text": "en",
+"start": 31.548,
+"end": 31.61
+},
+{
+"text": "el",
+"start": 31.621,
+"end": 31.704
+},
+{
+"text": "Japón",
+"start": 31.715,
+"end": 31.965
+},
+{
+"text": "antiguo?",
+"start": 31.975,
+"end": 32.433
+}
+]

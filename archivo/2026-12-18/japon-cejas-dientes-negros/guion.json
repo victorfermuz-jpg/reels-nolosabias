@@ -1,0 +1,16 @@
+{
+ "titulo": "¿Y si nacieras noble en el Japón antiguo?",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si nacieras noble en el Japón antiguo?", "clave": ["noble", "Japón"], "cortes": {"noble": "split"}},
+  {"id": "brows", "texto": "Para ser guapo, lo primero: fuera cejas. Te las quitas todas.", "clave": ["guapo", "cejas", "todas"], "cortes": {"fuera": "split"}},
+  {"id": "paint", "texto": "Y te pintas dos manchas negras bien arriba, casi en la frente.", "clave": ["manchas", "frente"], "cortes": {"manchas": "a", "frente": "split"}},
+  {"id": "name", "texto": "Se llamaba jikimayu. Y era lo más elegante de la corte.", "clave": ["jikimayu", "elegante", "corte"], "cortes": {"Y": "split"}},
+  {"id": "smile", "texto": "Pero falta lo mejor: sonríe.", "clave": ["mejor", "sonríe"], "cortes": {"sonríe": "split"}},
+  {"id": "teeth", "texto": "Tus dientes tenían que ser negros. Negros como el carbón.", "clave": ["negros", "Negros", "carbón"], "cortes": {"Negros": "split"}},
+  {"id": "recipe", "texto": "La receta: limaduras de hierro, en remojo con vinagre.", "clave": ["hierro", "vinagre"], "cortes": {"en": "split"}},
+  {"id": "apply", "texto": "Ese líquido negro te lo pintabas en los dientes, capa a capa.", "clave": ["negro", "dientes", "capa"], "cortes": {"capa": "split"}},
+  {"id": "ohaguro", "texto": "Se llamaba ojaguro. Y encima, protegía los dientes de las caries.", "clave": ["ojaguro", "protegía", "caries"], "cortes": {"Y": "split"}},
+  {"id": "recap", "texto": "Sin cejas. Manchas en la frente. Dientes negros.", "clave": ["cejas", "frente", "negros"], "cortes": {"Manchas": "a", "Dientes": "b"}},
+  {"id": "loop", "texto": "Y ahora dime: ¿tú te atreverías a ser noble en el Japón antiguo?", "clave": ["atreverías", "noble", "Japón"], "cortes": {"atreverías": "split"}}
+ ]
+}
