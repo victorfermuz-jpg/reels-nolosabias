@@ -1,0 +1,522 @@
+[
+{
+"text": "¿Y",
+"start": 0.3,
+"end": 0.331
+},
+{
+"text": "si",
+"start": 0.341,
+"end": 0.456
+},
+{
+"text": "dejaras",
+"start": 0.466,
+"end": 0.81
+},
+{
+"text": "de",
+"start": 0.82,
+"end": 0.883
+},
+{
+"text": "ducharte?",
+"start": 0.893,
+"end": 1.435
+},
+{
+"text": "Un",
+"start": 1.82,
+"end": 1.939
+},
+{
+"text": "médico",
+"start": 1.949,
+"end": 2.251
+},
+{
+"text": "lo",
+"start": 2.262,
+"end": 2.387
+},
+{
+"text": "hizo",
+"start": 2.397,
+"end": 2.564
+},
+{
+"text": "durante",
+"start": 2.574,
+"end": 2.897
+},
+{
+"text": "cinco",
+"start": 2.908,
+"end": 3.199
+},
+{
+"text": "años.",
+"start": 3.21,
+"end": 3.668
+},
+{
+"text": "Primero,",
+"start": 3.91,
+"end": 4.258
+},
+{
+"text": "menos",
+"start": 4.477,
+"end": 4.727
+},
+{
+"text": "jabón.",
+"start": 4.737,
+"end": 5.112
+},
+{
+"text": "Luego,",
+"start": 5.37,
+"end": 5.682
+},
+{
+"text": "menos",
+"start": 5.911,
+"end": 6.182
+},
+{
+"text": "agua.",
+"start": 6.192,
+"end": 6.578
+},
+{
+"text": "Hasta",
+"start": 6.8,
+"end": 7.012
+},
+{
+"text": "que",
+"start": 7.023,
+"end": 7.117
+},
+{
+"text": "dejó",
+"start": 7.127,
+"end": 7.346
+},
+{
+"text": "la",
+"start": 7.356,
+"end": 7.44
+},
+{
+"text": "ducha",
+"start": 7.45,
+"end": 7.69
+},
+{
+"text": "del",
+"start": 7.7,
+"end": 7.835
+},
+{
+"text": "todo.",
+"start": 7.846,
+"end": 8.242
+},
+{
+"text": "¿Y",
+"start": 8.47,
+"end": 8.537
+},
+{
+"text": "el",
+"start": 8.548,
+"end": 8.631
+},
+{
+"text": "olor?",
+"start": 8.641,
+"end": 8.995
+},
+{
+"text": "Según",
+"start": 9.35,
+"end": 9.626
+},
+{
+"text": "él,",
+"start": 9.636,
+"end": 9.792
+},
+{
+"text": "no",
+"start": 10.022,
+"end": 10.115
+},
+{
+"text": "olía",
+"start": 10.126,
+"end": 10.334
+},
+{
+"text": "mal.",
+"start": 10.345,
+"end": 10.688
+},
+{
+"text": "Su",
+"start": 10.92,
+"end": 11.06
+},
+{
+"text": "piel",
+"start": 11.071,
+"end": 11.227
+},
+{
+"text": "estaba",
+"start": 11.238,
+"end": 11.529
+},
+{
+"text": "menos",
+"start": 11.54,
+"end": 11.758
+},
+{
+"text": "grasa,",
+"start": 11.769,
+"end": 12.092
+},
+{
+"text": "sin",
+"start": 12.29,
+"end": 12.456
+},
+{
+"text": "tanto",
+"start": 12.467,
+"end": 12.696
+},
+{
+"text": "brillo.",
+"start": 12.706,
+"end": 13.144
+},
+{
+"text": "No",
+"start": 13.36,
+"end": 13.5
+},
+{
+"text": "olía",
+"start": 13.51,
+"end": 13.739
+},
+{
+"text": "a",
+"start": 13.75,
+"end": 13.77
+},
+{
+"text": "lavanda",
+"start": 13.781,
+"end": 14.104
+},
+{
+"text": "ni",
+"start": 14.114,
+"end": 14.229
+},
+{
+"text": "a",
+"start": 14.239,
+"end": 14.281
+},
+{
+"text": "pino.",
+"start": 14.291,
+"end": 14.718
+},
+{
+"text": "Olía",
+"start": 14.93,
+"end": 15.138
+},
+{
+"text": "a",
+"start": 15.148,
+"end": 15.19
+},
+{
+"text": "persona.",
+"start": 15.2,
+"end": 15.732
+},
+{
+"text": "Él",
+"start": 15.96,
+"end": 16.059
+},
+{
+"text": "cree",
+"start": 16.069,
+"end": 16.257
+},
+{
+"text": "que",
+"start": 16.267,
+"end": 16.361
+},
+{
+"text": "el",
+"start": 16.371,
+"end": 16.444
+},
+{
+"text": "jabón",
+"start": 16.455,
+"end": 16.725
+},
+{
+"text": "barre",
+"start": 16.736,
+"end": 16.955
+},
+{
+"text": "las",
+"start": 16.965,
+"end": 17.1
+},
+{
+"text": "bacterias",
+"start": 17.111,
+"end": 17.517
+},
+{
+"text": "buenas",
+"start": 17.527,
+"end": 17.777
+},
+{
+"text": "de",
+"start": 17.788,
+"end": 17.861
+},
+{
+"text": "tu",
+"start": 17.871,
+"end": 17.955
+},
+{
+"text": "piel.",
+"start": 17.965,
+"end": 18.35
+},
+{
+"text": "Ojo:",
+"start": 18.59,
+"end": 18.886
+},
+{
+"text": "las",
+"start": 19.094,
+"end": 19.23
+},
+{
+"text": "manos",
+"start": 19.24,
+"end": 19.469
+},
+{
+"text": "se",
+"start": 19.48,
+"end": 19.552
+},
+{
+"text": "las",
+"start": 19.563,
+"end": 19.677
+},
+{
+"text": "seguía",
+"start": 19.688,
+"end": 19.938
+},
+{
+"text": "lavando.",
+"start": 19.948,
+"end": 20.438
+},
+{
+"text": "Siempre.",
+"start": 20.67,
+"end": 21.102
+},
+{
+"text": "Y",
+"start": 21.37,
+"end": 21.411
+},
+{
+"text": "a",
+"start": 21.422,
+"end": 21.463
+},
+{
+"text": "veces",
+"start": 21.474,
+"end": 21.724
+},
+{
+"text": "se",
+"start": 21.734,
+"end": 21.807
+},
+{
+"text": "mojaba",
+"start": 21.818,
+"end": 22.14
+},
+{
+"text": "el",
+"start": 22.151,
+"end": 22.245
+},
+{
+"text": "pelo",
+"start": 22.255,
+"end": 22.474
+},
+{
+"text": "para",
+"start": 22.484,
+"end": 22.651
+},
+{
+"text": "peinarse.",
+"start": 22.661,
+"end": 23.276
+},
+{
+"text": "Nada",
+"start": 23.49,
+"end": 23.697
+},
+{
+"text": "más.",
+"start": 23.708,
+"end": 24.083
+},
+{
+"text": "¿Tú",
+"start": 24.34,
+"end": 24.407
+},
+{
+"text": "qué",
+"start": 24.417,
+"end": 24.5
+},
+{
+"text": "harías?",
+"start": 24.511,
+"end": 24.938
+},
+{
+"text": "¿Ducha",
+"start": 25.29,
+"end": 25.544
+},
+{
+"text": "cada",
+"start": 25.555,
+"end": 25.732
+},
+{
+"text": "día",
+"start": 25.742,
+"end": 25.919
+},
+{
+"text": "o",
+"start": 25.93,
+"end": 26.002
+},
+{
+"text": "cinco",
+"start": 26.013,
+"end": 26.284
+},
+{
+"text": "años",
+"start": 26.294,
+"end": 26.492
+},
+{
+"text": "sin",
+"start": 26.503,
+"end": 26.617
+},
+{
+"text": "jabón?",
+"start": 26.628,
+"end": 27.023
+},
+{
+"text": "Él",
+"start": 27.41,
+"end": 27.482
+},
+{
+"text": "lo",
+"start": 27.493,
+"end": 27.587
+},
+{
+"text": "tiene",
+"start": 27.597,
+"end": 27.805
+},
+{
+"text": "claro.",
+"start": 27.816,
+"end": 28.222
+},
+{
+"text": "¿Y",
+"start": 28.46,
+"end": 28.512
+},
+{
+"text": "tú,",
+"start": 28.522,
+"end": 28.71
+},
+{
+"text": "y",
+"start": 28.918,
+"end": 28.949
+},
+{
+"text": "si",
+"start": 28.96,
+"end": 29.053
+},
+{
+"text": "dejaras",
+"start": 29.064,
+"end": 29.408
+},
+{
+"text": "de",
+"start": 29.418,
+"end": 29.48
+},
+{
+"text": "ducharte?",
+"start": 29.491,
+"end": 30.032
+}
+]

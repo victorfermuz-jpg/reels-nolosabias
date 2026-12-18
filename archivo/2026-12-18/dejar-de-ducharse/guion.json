@@ -1,0 +1,129 @@
+{
+ "titulo": "¿Y si dejaras de ducharte?",
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "¿Y si dejaras de ducharte? Un médico lo hizo durante cinco años.",
+   "clave": [
+    "ducharte",
+    "médico",
+    "cinco",
+    "años."
+   ],
+   "cortes": {
+    "Un": "split"
+   }
+  },
+  {
+   "id": "less",
+   "texto": "Primero, menos jabón. Luego, menos agua. Hasta que dejó la ducha del todo.",
+   "clave": [
+    "jabón",
+    "agua",
+    "ducha"
+   ],
+   "cortes": {
+    "Hasta": "split",
+    "Luego": "mid"
+   }
+  },
+  {
+   "id": "smell",
+   "texto": "¿Y el olor? Según él, no olía mal.",
+   "clave": [
+    "olor",
+    "no",
+    "olía",
+    "mal."
+   ],
+   "cortes": {
+    "no": "split"
+   }
+  },
+  {
+   "id": "skin",
+   "texto": "Su piel estaba menos grasa, sin tanto brillo.",
+   "clave": [
+    "piel",
+    "grasa",
+    "brillo"
+   ],
+   "cortes": {
+    "sin": "split"
+   }
+  },
+  {
+   "id": "person",
+   "texto": "No olía a lavanda ni a pino. Olía a persona.",
+   "clave": [
+    "lavanda",
+    "pino",
+    "persona"
+   ],
+   "cortes": {
+    "Olía": "split"
+   }
+  },
+  {
+   "id": "germs",
+   "texto": "Él cree que el jabón barre las bacterias buenas de tu piel.",
+   "clave": [
+    "jabón",
+    "bacterias",
+    "buenas"
+   ],
+   "cortes": {
+    "de": "split"
+   }
+  },
+  {
+   "id": "hands",
+   "texto": "Ojo: las manos se las seguía lavando. Siempre.",
+   "clave": [
+    "manos",
+    "lavando",
+    "Siempre"
+   ],
+   "cortes": {
+    "manos": "split"
+   }
+  },
+  {
+   "id": "hair",
+   "texto": "Y a veces se mojaba el pelo para peinarse. Nada más.",
+   "clave": [
+    "mojaba",
+    "pelo",
+    "peinarse.",
+    "Nada"
+   ],
+   "cortes": {
+    "para": "split"
+   }
+  },
+  {
+   "id": "ask",
+   "texto": "¿Tú qué harías? ¿Ducha cada día o cinco años sin jabón?",
+   "clave": [
+    "Ducha",
+    "cinco",
+    "jabón"
+   ],
+   "cortes": {
+    "Ducha": "split"
+   }
+  },
+  {
+   "id": "loop",
+   "texto": "Él lo tiene claro. ¿Y tú, y si dejaras de ducharte?",
+   "clave": [
+    "claro",
+    "dejaras",
+    "ducharte"
+   ],
+   "cortes": {
+    "tú": "split"
+   }
+  }
+ ]
+}
