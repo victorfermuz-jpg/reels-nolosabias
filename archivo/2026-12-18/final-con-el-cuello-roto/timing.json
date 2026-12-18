@@ -1,0 +1,579 @@
+{
+ "scenes": [
+  [
+   "s01",
+   "hook",
+   0,
+   2.32,
+   {
+    "split": 0.639
+   }
+  ],
+  [
+   "s02",
+   "year",
+   2.32,
+   3.66,
+   {
+    "split": 0.6
+   }
+  ],
+  [
+   "s03",
+   "dive",
+   5.98,
+   3.78,
+   {
+    "split": 0.355
+   }
+  ],
+  [
+   "s04",
+   "hit",
+   9.76,
+   3.4,
+   {
+    "split": 0.696
+   }
+  ],
+  [
+   "s05",
+   "stay",
+   13.16,
+   4.06,
+   {
+    "split": 0.403
+   }
+  ],
+  [
+   "s06",
+   "saves",
+   17.22,
+   2.29,
+   {
+    "split": 0.566
+   }
+  ],
+  [
+   "s07",
+   "xray",
+   19.51,
+   4.44,
+   {
+    "split": 0.632
+   }
+  ],
+  [
+   "s08",
+   "warn",
+   23.95,
+   4.58,
+   {
+    "split": 0.629
+   }
+  ],
+  [
+   "s09",
+   "loop",
+   28.53,
+   3.36,
+   {}
+  ]
+ ],
+ "caps": [
+  [
+   "¿Y si jugaras",
+   0.3,
+   0.846,
+   [
+    "final",
+    "cuello",
+    "roto"
+   ]
+  ],
+  [
+   "una final con",
+   0.846,
+   1.398,
+   [
+    "final",
+    "cuello",
+    "roto"
+   ]
+  ],
+  [
+   "el cuello roto?",
+   1.398,
+   2.44,
+   [
+    "final",
+    "cuello",
+    "roto"
+   ]
+  ],
+  [
+   "Mil novecientos",
+   2.44,
+   3.085,
+   [
+    "cincuenta",
+    "seis",
+    "Wembley"
+   ]
+  ],
+  [
+   "cincuenta y",
+   3.085,
+   3.471,
+   [
+    "cincuenta",
+    "seis",
+    "Wembley"
+   ]
+  ],
+  [
+   "seis.",
+   3.471,
+   4.11,
+   [
+    "cincuenta",
+    "seis",
+    "Wembley"
+   ]
+  ],
+  [
+   "Final de la",
+   4.11,
+   4.517,
+   [
+    "cincuenta",
+    "seis",
+    "Wembley"
+   ]
+  ],
+  [
+   "Copa inglesa,",
+   4.517,
+   5.309,
+   [
+    "cincuenta",
+    "seis",
+    "Wembley"
+   ]
+  ],
+  [
+   "en Wembley.",
+   5.309,
+   6.1,
+   [
+    "cincuenta",
+    "seis",
+    "Wembley"
+   ]
+  ],
+  [
+   "Quedan",
+   6.1,
+   6.292,
+   [
+    "diecisiete",
+    "Trautmann"
+   ]
+  ],
+  [
+   "diecisiete",
+   6.292,
+   6.75,
+   [
+    "diecisiete",
+    "Trautmann"
+   ]
+  ],
+  [
+   "minutos y el",
+   6.75,
+   7.323,
+   [
+    "diecisiete",
+    "Trautmann"
+   ]
+  ],
+  [
+   "portero Bert",
+   7.323,
+   7.813,
+   [
+    "diecisiete",
+    "Trautmann"
+   ]
+  ],
+  [
+   "Trautmann se",
+   7.813,
+   8.271,
+   [
+    "diecisiete",
+    "Trautmann"
+   ]
+  ],
+  [
+   "lanza a los",
+   8.271,
+   8.719,
+   [
+    "diecisiete",
+    "Trautmann"
+   ]
+  ],
+  [
+   "pies de un",
+   8.719,
+   9.073,
+   [
+    "diecisiete",
+    "Trautmann"
+   ]
+  ],
+  [
+   "delantero.",
+   9.073,
+   9.88,
+   [
+    "diecisiete",
+    "Trautmann"
+   ]
+  ],
+  [
+   "La rodilla del",
+   9.88,
+   10.417,
+   [
+    "rodilla",
+    "cuello"
+   ]
+  ],
+  [
+   "rival le golpea",
+   10.417,
+   11.125,
+   [
+    "rodilla",
+    "cuello"
+   ]
+  ],
+  [
+   "en el cuello.",
+   11.125,
+   11.96,
+   [
+    "rodilla",
+    "cuello"
+   ]
+  ],
+  [
+   "Queda tirado en",
+   11.96,
+   12.501,
+   [
+    "rodilla",
+    "cuello"
+   ]
+  ],
+  [
+   "el césped.",
+   12.501,
+   13.28,
+   [
+    "rodilla",
+    "cuello"
+   ]
+  ],
+  [
+   "No había",
+   13.28,
+   13.634,
+   [
+    "cambios",
+    "sigue"
+   ]
+  ],
+  [
+   "cambios.",
+   13.634,
+   14.4,
+   [
+    "cambios",
+    "sigue"
+   ]
+  ],
+  [
+   "Así que se",
+   14.4,
+   14.795,
+   [
+    "cambios",
+    "sigue"
+   ]
+  ],
+  [
+   "levanta,",
+   14.795,
+   15.337,
+   [
+    "cambios",
+    "sigue"
+   ]
+  ],
+  [
+   "aturdido,",
+   15.337,
+   16.139,
+   [
+    "cambios",
+    "sigue"
+   ]
+  ],
+  [
+   "y sigue en",
+   16.139,
+   16.452,
+   [
+    "cambios",
+    "sigue"
+   ]
+  ],
+  [
+   "la portería.",
+   16.452,
+   17.34,
+   [
+    "cambios",
+    "sigue"
+   ]
+  ],
+  [
+   "Hace más paradas",
+   17.34,
+   18.058,
+   [
+    "paradas",
+    "tres",
+    "uno"
+   ]
+  ],
+  [
+   "y su equipo",
+   18.058,
+   18.517,
+   [
+    "paradas",
+    "tres",
+    "uno"
+   ]
+  ],
+  [
+   "gana tres a",
+   18.517,
+   19.038,
+   [
+    "paradas",
+    "tres",
+    "uno"
+   ]
+  ],
+  [
+   "uno.",
+   19.038,
+   19.63,
+   [
+    "paradas",
+    "tres",
+    "uno"
+   ]
+  ],
+  [
+   "Días después,",
+   19.63,
+   20.453,
+   [
+    "radiografía",
+    "vértebra",
+    "partida",
+    "dos"
+   ]
+  ],
+  [
+   "una radiografía",
+   20.453,
+   21.109,
+   [
+    "radiografía",
+    "vértebra",
+    "partida",
+    "dos"
+   ]
+  ],
+  [
+   "lo confirma:",
+   21.109,
+   21.911,
+   [
+    "radiografía",
+    "vértebra",
+    "partida",
+    "dos"
+   ]
+  ],
+  [
+   "tenía una",
+   21.911,
+   22.317,
+   [
+    "radiografía",
+    "vértebra",
+    "partida",
+    "dos"
+   ]
+  ],
+  [
+   "vértebra del",
+   22.317,
+   22.775,
+   [
+    "radiografía",
+    "vértebra",
+    "partida",
+    "dos"
+   ]
+  ],
+  [
+   "cuello partida",
+   22.775,
+   23.369,
+   [
+    "radiografía",
+    "vértebra",
+    "partida",
+    "dos"
+   ]
+  ],
+  [
+   "en dos.",
+   23.369,
+   24.07,
+   [
+    "radiografía",
+    "vértebra",
+    "partida",
+    "dos"
+   ]
+  ],
+  [
+   "Hoy sería una",
+   24.07,
+   24.6,
+   [
+    "locura",
+    "hospital"
+   ]
+  ],
+  [
+   "locura:",
+   24.6,
+   25.215,
+   [
+    "locura",
+    "hospital"
+   ]
+  ],
+  [
+   "con un golpe",
+   25.215,
+   25.684,
+   [
+    "locura",
+    "hospital"
+   ]
+  ],
+  [
+   "así,",
+   25.684,
+   26.184,
+   [
+    "locura",
+    "hospital"
+   ]
+  ],
+  [
+   "el árbitro para",
+   26.184,
+   26.757,
+   [
+    "locura",
+    "hospital"
+   ]
+  ],
+  [
+   "el partido y",
+   26.757,
+   27.267,
+   [
+    "locura",
+    "hospital"
+   ]
+  ],
+  [
+   "te vas directo",
+   27.267,
+   27.809,
+   [
+    "locura",
+    "hospital"
+   ]
+  ],
+  [
+   "al hospital.",
+   27.809,
+   28.65,
+   [
+    "locura",
+    "hospital"
+   ]
+  ],
+  [
+   "¿Tú habrías",
+   28.65,
+   28.988,
+   [
+    "seguido",
+    "Sí",
+    "no"
+   ]
+  ],
+  [
+   "seguido jugando?",
+   28.988,
+   30.15,
+   [
+    "seguido",
+    "Sí",
+    "no"
+   ]
+  ],
+  [
+   "Sí o no.",
+   30.15,
+   30.766,
+   [
+    "seguido",
+    "Sí",
+    "no"
+   ]
+  ]
+ ],
+ "total": 31.89,
+ "voice": "assets/voice.wav",
+ "music": "assets/music.wav",
+ "music_vol": 0.12,
+ "voice_dur": 30.91
+}

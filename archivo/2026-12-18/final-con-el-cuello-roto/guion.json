@@ -1,0 +1,107 @@
+{
+ "titulo": "¿Y si jugaras una final con el cuello roto?",
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "¿Y si jugaras una final con el cuello roto?",
+   "clave": [
+    "final",
+    "cuello",
+    "roto"
+   ],
+   "cortes": {
+    "cuello": "split"
+   }
+  },
+  {
+   "id": "year",
+   "texto": "Mil novecientos cincuenta y seis. Final de la Copa inglesa, en Wembley.",
+   "clave": [
+    "cincuenta",
+    "seis",
+    "Wembley"
+   ],
+   "cortes": {
+    "Copa": "split"
+   }
+  },
+  {
+   "id": "dive",
+   "texto": "Quedan diecisiete minutos y el portero Bert Trautmann se lanza a los pies de un delantero.",
+   "clave": [
+    "diecisiete",
+    "Trautmann"
+   ],
+   "cortes": {
+    "portero": "split"
+   }
+  },
+  {
+   "id": "hit",
+   "texto": "La rodilla del rival le golpea en el cuello. Queda tirado en el césped.",
+   "clave": [
+    "rodilla",
+    "cuello"
+   ],
+   "cortes": {
+    "tirado": "split"
+   }
+  },
+  {
+   "id": "stay",
+   "texto": "No había cambios. Así que se levanta, aturdido, y sigue en la portería.",
+   "clave": [
+    "cambios",
+    "sigue"
+   ],
+   "cortes": {
+    "levanta": "split"
+   }
+  },
+  {
+   "id": "saves",
+   "texto": "Hace más paradas y su equipo gana tres a uno.",
+   "clave": [
+    "paradas",
+    "tres",
+    "uno"
+   ],
+   "cortes": {
+    "gana": "split"
+   }
+  },
+  {
+   "id": "xray",
+   "texto": "Días después, una radiografía lo confirma: tenía una vértebra del cuello partida en dos.",
+   "clave": [
+    "radiografía",
+    "vértebra",
+    "partida",
+    "dos"
+   ],
+   "cortes": {
+    "vértebra": "split"
+   }
+  },
+  {
+   "id": "warn",
+   "texto": "Hoy sería una locura: con un golpe así, el árbitro para el partido y te vas directo al hospital.",
+   "clave": [
+    "locura",
+    "hospital"
+   ],
+   "cortes": {
+    "partido": "split"
+   }
+  },
+  {
+   "id": "loop",
+   "texto": "¿Tú habrías seguido jugando? Sí o no.",
+   "clave": [
+    "seguido",
+    "Sí",
+    "no"
+   ]
+  }
+ ]
+}
