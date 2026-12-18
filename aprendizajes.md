@@ -7,30 +7,34 @@
 
 ## Fútbol (@minuto90.datos)
 
-Actualizado 18-dic-2026, 16:10.
+Actualizado 18-dic-2026, 16:15.
 
 ### Ranking Instagram
 | # | reel | dur. | views | alcance | ver medio | retención | skip 3 s | likes/coment./guard./compart. |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Futbolista sin saber jugar (fut-22, 12:33) | 31,4 s | **1.763** | 1.269 | 17,9 s | **57 %** | 29,1 % | 45 / 0 / 2 / 2 (3,5 h) |
-| 2 | Partido de una semana (fut-21, 11:33) | 34,7 s | 1.290 | 1.053 | **19,3 s** | 55 % | **24,0 %** | 46 / 0 / 3 / 0 (4,5 h) |
-| 3 | Portero en la niebla (fut-23, 16:05) | 35,5 s | 0 | 0 | – | – | – | recién publicado (iba a las 13:00) |
+| 1 | Futbolista sin saber jugar (fut-22, 12:33) | 31,4 s | **1.765** | 1.269 | 17,9 s | **57 %** | 29 % | 45 / 0 / 2 / 2 (3,7 h) |
+| 2 | Partido de una semana (fut-21, 11:33) | 34,7 s | 1.290 | 1.053 | **19,3 s** | 55 % | **24 %** | 46 / 0 / 3 / 0 (4,7 h) |
+| 3 | Portero en la niebla (fut-23, 16:05) | 35,5 s | 1 | 0 | – | – | – | recién publicado (iba a las 13:00) |
+| 4 | Gol en propia para clasificar (fut-24, 16:10) | 33,4 s | 0 | 0 | – | – | – | recién publicado (iba a las 14:00) |
 
-**La cuenta de fútbol arranca mucho mejor que la de datos**: 1.290-1.763 views en 3-4 h (el mejor de @nolosabias240
-tiene 291). El «arranque lento» de las 12:37 era caché de Windsor, no la cuenta.
-- Retención 55-57 %: la gente ve más de media historia (en datos, 34-43 %). El formato historia de fútbol + 30-35 s funciona.
-- Skip 24-29 %: gancho bueno. El de cifra rara («168 horas seguidas», 24 %) retiene algo mejor en los 3 primeros
-  segundos que el de personaje («sin saber jugar», 29 %), pero el de personaje se reparte más (1.763 views).
-- Likes ~4 % del alcance (45-46), 0 comentarios: la pregunta A/B del final no está provocando respuestas.
-  Probar una pregunta más polémica o con nombre propio («¿Lo ficharías tú?»).
-- Compartidos: solo fut-22 (2). Historias de «pillo/engaño» se comparten más que récords.
+**La cuenta de fútbol arranca mucho mejor que la de datos**: 1.290-1.765 views (el mejor de @nolosabias240 tiene 527).
+- **Se estancan pronto**: fut-21 sigue en 1.290 y fut-22 solo +2 views desde las 16:10. El empujón de Instagram llega en
+  las 2-3 primeras horas y luego se para → lo que cuenta es publicar seguido y a su hora, no esperar a que crezcan.
+- Retención 55-57 %: la gente ve más de media historia (en datos, 34-59 %). El formato historia de fútbol + 30-35 s funciona.
+- Skip 24-29 %: gancho bueno. El de cifra rara («168 horas seguidas», 24 %) retiene mejor en los 3 primeros segundos
+  que el de personaje («sin saber jugar», 29 %), pero el de personaje se reparte más (1.765 views, 2 compartidos).
+- Likes ~4 % del alcance (45-46) y 0 comentarios en los dos: ni la pregunta A/B ni «¿Genio o caradura?» provocan
+  respuestas. Probar una pregunta con postura clara («Para mí es un genio. ¿Y para ti?») o pedir que etiqueten a alguien.
+- Guardados/compartidos muy bajos (2-3): historias de «pillo/engaño» se comparten algo más que los récords.
 
 ### Reglas (18-dic)
 - Mantener 30-36 s y un plano nuevo cada ~3 s (los dos que funcionan lo cumplen).
 - Gancho = cifra absurda o personaje imposible dicho en <2 s; los dos tipos funcionan (skip <30 %).
-- Publicar a su hora: fut-23 salió a las 16:05 en vez de las 13:00 porque se cortaron ejecuciones; hoy hay 6 «listo» atrasados.
-- Windsor: para cifras frescas usa `date_from`/`date_to` (sin `force_refresh`); `force_refresh` + `last_14dT` dio caché de 4,5 h con ceros.
-- Próximo análisis: comparar fut-23 (niebla, gancho visual) con fut-21/22 y mirar si sube algún comentario.
+- Publicar a su hora: fut-23 y fut-24 salieron a las 16:05 y 16:10 (iban a las 13:00 y 14:00) porque se cortaron
+  ejecuciones; quedan 4 «listo» atrasados (15-18 h). Dos reels con 5 min de diferencia se pisan: no recuperar más de uno por hora.
+- Windsor: para cifras frescas usa `date_from`/`date_to` (sin `force_refresh`). Si `create_video_post` da «identical
+  request still being processed», no lo repitas: mira `get_action_history`.
+- Próximo análisis: comparar fut-23 (niebla) y fut-24 (gol en propia) con fut-21/22 a las 2-3 h, y ver si sale algún comentario.
 
 ### Fallos de montaje corregidos (no repetir)
 - (18-dic, partido de una semana) Los carteles fijos de arriba (z 20) tapaban el rótulo del 2.º plano: al cortar de plano, quita o funde los carteles del 1.º.
