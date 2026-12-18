@@ -1,0 +1,1554 @@
+{
+"words": [
+{
+"text": "En",
+"start": 0.006,
+"end": 0.172,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "este",
+"start": 0.183,
+"end": 0.381,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "pueblo",
+"start": 0.391,
+"end": 0.683,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "las",
+"start": 0.87,
+"end": 0.985,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "sombras",
+"start": 0.995,
+"end": 1.287,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "trabajan",
+"start": 1.298,
+"end": 1.652,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "por",
+"start": 1.662,
+"end": 1.787,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "ti",
+"start": 1.798,
+"end": 2.079,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "Cuando",
+"start": 2.03,
+"end": 2.322,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "te",
+"start": 2.332,
+"end": 2.415,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "duermes",
+"start": 2.426,
+"end": 2.811,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "tu",
+"start": 2.988,
+"end": 3.072,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "sombra",
+"start": 3.082,
+"end": 3.342,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "se",
+"start": 3.353,
+"end": 3.457,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "despega",
+"start": 3.468,
+"end": 3.811,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 3.822,
+"end": 3.884,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 3.895,
+"end": 4.04,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "pies",
+"start": 4.051,
+"end": 4.249,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 4.259,
+"end": 4.301,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "se",
+"start": 4.311,
+"end": 4.426,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "pone",
+"start": 4.436,
+"end": 4.634,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 4.645,
+"end": 4.686,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "currar",
+"start": 4.697,
+"end": 5.124,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "La",
+"start": 5.086,
+"end": 5.252,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "del",
+"start": 5.263,
+"end": 5.377,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "panadero",
+"start": 5.388,
+"end": 5.752,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "amasa",
+"start": 5.763,
+"end": 6.044,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 6.055,
+"end": 6.127,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "pan",
+"start": 6.138,
+"end": 6.482,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "La",
+"start": 7.196,
+"end": 7.405,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "del",
+"start": 7.415,
+"end": 7.53,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "alcalde",
+"start": 7.54,
+"end": 7.884,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "firma",
+"start": 7.894,
+"end": 8.134,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "papeles",
+"start": 8.144,
+"end": 8.707,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 8.676,
+"end": 8.801,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 8.811,
+"end": 8.895,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 8.905,
+"end": 8.988,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 8.999,
+"end": 9.082,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "vecina",
+"start": 9.092,
+"end": 9.447,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "le",
+"start": 9.457,
+"end": 9.592,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "hace",
+"start": 9.603,
+"end": 9.77,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 9.78,
+"end": 9.905,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "deberes",
+"start": 9.915,
+"end": 10.249,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 10.259,
+"end": 10.29,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "su",
+"start": 10.301,
+"end": 10.457,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "hijo",
+"start": 10.468,
+"end": 10.832,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "Saca",
+"start": 11.547,
+"end": 11.922,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "dieces",
+"start": 11.932,
+"end": 12.432,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "Aquí",
+"start": 12.426,
+"end": 12.697,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "nadie",
+"start": 12.707,
+"end": 12.926,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "barre",
+"start": 12.936,
+"end": 13.207,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "nadie",
+"start": 13.488,
+"end": 13.749,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "friega",
+"start": 13.759,
+"end": 14.051,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 14.061,
+"end": 14.103,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "nadie",
+"start": 14.113,
+"end": 14.342,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "madruga",
+"start": 14.353,
+"end": 14.874,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "Todas",
+"start": 14.836,
+"end": 15.127,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "las",
+"start": 15.138,
+"end": 15.263,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "sombras",
+"start": 15.273,
+"end": 15.555,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "trabajan",
+"start": 15.565,
+"end": 16.138,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "Menos",
+"start": 16.852,
+"end": 17.228,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 17.238,
+"end": 17.311,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "mía",
+"start": 17.321,
+"end": 17.686,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "Le",
+"start": 17.62,
+"end": 17.86,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "pido",
+"start": 17.87,
+"end": 18.058,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "que",
+"start": 18.068,
+"end": 18.162,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "me",
+"start": 18.172,
+"end": 18.245,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "ordene",
+"start": 18.255,
+"end": 18.505,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 18.516,
+"end": 18.599,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "cuarto",
+"start": 18.61,
+"end": 18.901,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 18.912,
+"end": 18.953,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "se",
+"start": 18.964,
+"end": 19.078,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "tumba",
+"start": 19.089,
+"end": 19.328,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 19.339,
+"end": 19.401,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 19.412,
+"end": 19.495,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "sofá",
+"start": 19.505,
+"end": 19.932,
+"line": 6,
+"sp": "N"
+},
+{
+"text": "Una",
+"start": 19.968,
+"end": 20.206,
+"line": 7,
+"sp": "A"
+},
+{
+"text": "sombra",
+"start": 20.218,
+"end": 20.525,
+"line": 7,
+"sp": "A"
+},
+{
+"text": "vaga",
+"start": 20.536,
+"end": 20.809,
+"line": 7,
+"sp": "A"
+},
+{
+"text": "es",
+"start": 20.82,
+"end": 20.945,
+"line": 7,
+"sp": "A"
+},
+{
+"text": "ilegal",
+"start": 20.956,
+"end": 21.331,
+"line": 7,
+"sp": "A"
+},
+{
+"text": "chaval",
+"start": 21.49,
+"end": 22.002,
+"line": 7,
+"sp": "A"
+},
+{
+"text": "Tres",
+"start": 22.072,
+"end": 22.281,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "multas",
+"start": 22.291,
+"end": 22.614,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 22.625,
+"end": 22.708,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 22.718,
+"end": 22.812,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "mes",
+"start": 22.822,
+"end": 23.198,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "Mi",
+"start": 23.916,
+"end": 24.125,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "cuarto",
+"start": 24.135,
+"end": 24.416,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "parece",
+"start": 24.427,
+"end": 24.718,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 24.729,
+"end": 24.802,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "vertedero",
+"start": 24.812,
+"end": 25.375,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 25.336,
+"end": 25.471,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 25.482,
+"end": 25.586,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "sombra",
+"start": 25.596,
+"end": 25.919,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "roncando",
+"start": 26.138,
+"end": 26.7,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "Las",
+"start": 27.411,
+"end": 27.65,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "sombras",
+"start": 27.661,
+"end": 27.973,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "no",
+"start": 27.984,
+"end": 28.078,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "roncan",
+"start": 28.088,
+"end": 28.609,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "La",
+"start": 29.328,
+"end": 29.505,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "mía",
+"start": 29.515,
+"end": 29.744,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "sí",
+"start": 29.984,
+"end": 30.286,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "Una",
+"start": 30.28,
+"end": 30.499,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "noche",
+"start": 30.509,
+"end": 30.749,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 30.759,
+"end": 30.832,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "seguí",
+"start": 30.843,
+"end": 31.218,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "Se",
+"start": 31.924,
+"end": 32.143,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "coló",
+"start": 32.153,
+"end": 32.361,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 32.372,
+"end": 32.434,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 32.445,
+"end": 32.517,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "banco",
+"start": 32.528,
+"end": 32.976,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "Tu",
+"start": 32.985,
+"end": 33.085,
+"line": 11,
+"sp": "B"
+},
+{
+"text": "sombra",
+"start": 33.085,
+"end": 33.42,
+"line": 11,
+"sp": "B"
+},
+{
+"text": "está",
+"start": 33.42,
+"end": 33.654,
+"line": 11,
+"sp": "B"
+},
+{
+"text": "robando",
+"start": 33.654,
+"end": 34.09,
+"line": 11,
+"sp": "B"
+},
+{
+"text": "Pero",
+"start": 34.23,
+"end": 34.449,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "no",
+"start": 34.459,
+"end": 34.553,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "robaba",
+"start": 34.563,
+"end": 35.032,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "Metía",
+"start": 35.738,
+"end": 36.082,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "monedas",
+"start": 36.092,
+"end": 36.447,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 36.457,
+"end": 36.54,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "una",
+"start": 36.551,
+"end": 36.686,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "hucha",
+"start": 36.697,
+"end": 36.895,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "con",
+"start": 36.905,
+"end": 37.04,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 37.051,
+"end": 37.134,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "nombre",
+"start": 37.145,
+"end": 37.592,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "Llevaba",
+"start": 37.53,
+"end": 37.947,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "años",
+"start": 37.957,
+"end": 38.155,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "trabajando",
+"start": 38.165,
+"end": 38.624,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 38.634,
+"end": 38.665,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "escondidas",
+"start": 38.676,
+"end": 39.165,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "para",
+"start": 39.176,
+"end": 39.311,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "las",
+"start": 39.322,
+"end": 39.467,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "otras",
+"start": 39.478,
+"end": 39.686,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "sombras",
+"start": 39.697,
+"end": 40.228,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 40.225,
+"end": 40.269,
+"line": 14,
+"sp": "B"
+},
+{
+"text": "para",
+"start": 40.303,
+"end": 40.526,
+"line": 14,
+"sp": "B"
+},
+{
+"text": "qué",
+"start": 40.526,
+"end": 40.66,
+"line": 14,
+"sp": "B"
+},
+{
+"text": "quiere",
+"start": 40.66,
+"end": 40.961,
+"line": 14,
+"sp": "B"
+},
+{
+"text": "dinero",
+"start": 40.961,
+"end": 41.307,
+"line": 14,
+"sp": "B"
+},
+{
+"text": "una",
+"start": 41.307,
+"end": 41.486,
+"line": 14,
+"sp": "B"
+},
+{
+"text": "sombra",
+"start": 41.486,
+"end": 41.821,
+"line": 14,
+"sp": "B"
+},
+{
+"text": "Para",
+"start": 41.946,
+"end": 42.144,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "lo",
+"start": 42.154,
+"end": 42.237,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "que",
+"start": 42.248,
+"end": 42.342,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "una",
+"start": 42.352,
+"end": 42.477,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "sombra",
+"start": 42.488,
+"end": 42.748,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "desea",
+"start": 42.758,
+"end": 43.06,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "más",
+"start": 43.071,
+"end": 43.248,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "que",
+"start": 43.258,
+"end": 43.342,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "nada",
+"start": 43.352,
+"end": 43.612,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 43.821,
+"end": 43.915,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "sitio",
+"start": 43.925,
+"end": 44.154,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "con",
+"start": 44.165,
+"end": 44.331,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "sol",
+"start": 44.342,
+"end": 44.727,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "A",
+"start": 44.66,
+"end": 44.795,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 44.806,
+"end": 44.889,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "mañana",
+"start": 44.9,
+"end": 45.264,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 45.441,
+"end": 45.545,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 45.556,
+"end": 45.65,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "cama",
+"start": 45.66,
+"end": 45.952,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "había",
+"start": 46.17,
+"end": 46.431,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "dos",
+"start": 46.441,
+"end": 46.577,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "billetes",
+"start": 46.587,
+"end": 46.941,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 46.952,
+"end": 46.972,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 46.983,
+"end": 47.066,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "playa",
+"start": 47.077,
+"end": 47.545,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "Uno",
+"start": 48.256,
+"end": 48.516,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "para",
+"start": 48.527,
+"end": 48.725,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "ella",
+"start": 48.735,
+"end": 49.11,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "Otro",
+"start": 49.829,
+"end": 50.12,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "para",
+"start": 50.131,
+"end": 50.287,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "mí",
+"start": 50.297,
+"end": 50.558,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 50.51,
+"end": 50.662,
+"line": 17,
+"sp": "C"
+},
+{
+"text": "quién",
+"start": 50.673,
+"end": 50.836,
+"line": 17,
+"sp": "C"
+},
+{
+"text": "me",
+"start": 50.847,
+"end": 50.945,
+"line": 17,
+"sp": "C"
+},
+{
+"text": "hace",
+"start": 50.956,
+"end": 51.119,
+"line": 17,
+"sp": "C"
+},
+{
+"text": "ahora",
+"start": 51.13,
+"end": 51.314,
+"line": 17,
+"sp": "C"
+},
+{
+"text": "los",
+"start": 51.325,
+"end": 51.456,
+"line": 17,
+"sp": "C"
+},
+{
+"text": "deberes",
+"start": 51.467,
+"end": 51.977,
+"line": 17,
+"sp": "C"
+},
+{
+"text": "Ahora",
+"start": 51.936,
+"end": 52.217,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 52.227,
+"end": 52.332,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "sombra",
+"start": 52.342,
+"end": 52.634,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "toma",
+"start": 52.644,
+"end": 52.842,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 52.852,
+"end": 52.925,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "sol",
+"start": 52.936,
+"end": 53.29,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 54.0,
+"end": 54.136,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "yo",
+"start": 54.146,
+"end": 54.375,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 54.594,
+"end": 54.677,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "sombra",
+"start": 54.688,
+"end": 55.146,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "Dale",
+"start": 55.13,
+"end": 55.442,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "like",
+"start": 55.453,
+"end": 55.661,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 55.672,
+"end": 55.703,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "suscríbete",
+"start": 55.713,
+"end": 56.359,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "Tu",
+"start": 57.07,
+"end": 57.247,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "sombra",
+"start": 57.257,
+"end": 57.528,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "ya",
+"start": 57.538,
+"end": 57.642,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "lo",
+"start": 57.653,
+"end": 57.736,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "ha",
+"start": 57.747,
+"end": 57.809,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "hecho",
+"start": 57.82,
+"end": 58.195,
+"line": 19,
+"sp": "N"
+}
+],
+"lines": [
+{
+"line": 0,
+"sp": "N",
+"start": 0.1,
+"end": 2.01,
+"text": "En este pueblo, las sombras trabajan por ti."
+},
+{
+"line": 1,
+"sp": "N",
+"start": 2.13,
+"end": 5.08,
+"text": "Cuando te duermes, tu sombra se despega de los pies y se pone a currar."
+},
+{
+"line": 2,
+"sp": "N",
+"start": 5.2,
+"end": 8.66,
+"text": "La del panadero amasa el pan. La del alcalde firma papeles."
+},
+{
+"line": 3,
+"sp": "N",
+"start": 8.78,
+"end": 12.41,
+"text": "Y la de mi vecina le hace los deberes a su hijo. Saca dieces."
+},
+{
+"line": 4,
+"sp": "N",
+"start": 12.53,
+"end": 14.82,
+"text": "Aquí nadie barre, nadie friega y nadie madruga."
+},
+{
+"line": 5,
+"sp": "N",
+"start": 14.94,
+"end": 17.64,
+"text": "Todas las sombras trabajan. Menos la mía."
+},
+{
+"line": 6,
+"sp": "N",
+"start": 17.76,
+"end": 19.86,
+"text": "Le pido que me ordene el cuarto y se tumba en el sofá."
+},
+{
+"line": 7,
+"sp": "A",
+"start": 20.08,
+"end": 21.92,
+"text": "Una sombra vaga es ilegal, chaval."
+},
+{
+"line": 8,
+"sp": "N",
+"start": 22.14,
+"end": 25.32,
+"text": "Tres multas en un mes. Mi cuarto parece un vertedero."
+},
+{
+"line": 9,
+"sp": "N",
+"start": 25.44,
+"end": 30.27,
+"text": "Y mi sombra, roncando. Las sombras no roncan. La mía, sí."
+},
+{
+"line": 10,
+"sp": "N",
+"start": 30.39,
+"end": 32.93,
+"text": "Una noche la seguí. Se coló en el banco."
+},
+{
+"line": 11,
+"sp": "B",
+"start": 33.05,
+"end": 34.21,
+"text": "¡Tu sombra está robando!"
+},
+{
+"line": 12,
+"sp": "N",
+"start": 34.33,
+"end": 37.54,
+"text": "Pero no robaba. Metía monedas en una hucha con mi nombre."
+},
+{
+"line": 13,
+"sp": "N",
+"start": 37.66,
+"end": 40.16,
+"text": "Llevaba años trabajando a escondidas para las otras sombras."
+},
+{
+"line": 14,
+"sp": "B",
+"start": 40.28,
+"end": 41.92,
+"text": "¿Y para qué quiere dinero una sombra?"
+},
+{
+"line": 15,
+"sp": "N",
+"start": 42.04,
+"end": 44.65,
+"text": "Para lo que una sombra desea más que nada: un sitio con sol."
+},
+{
+"line": 16,
+"sp": "N",
+"start": 44.77,
+"end": 50.51,
+"text": "A la mañana, en mi cama, había dos billetes a la playa. Uno para ella. Otro para mí."
+},
+{
+"line": 17,
+"sp": "C",
+"start": 50.63,
+"end": 51.92,
+"text": "¿Y quién me hace ahora los deberes?"
+},
+{
+"line": 18,
+"sp": "N",
+"start": 52.04,
+"end": 55.11,
+"text": "Ahora mi sombra toma el sol. Y yo, la sombra."
+},
+{
+"line": 19,
+"sp": "N",
+"start": 55.23,
+"end": 58.15,
+"text": "Dale like y suscríbete. Tu sombra ya lo ha hecho."
+}
+],
+"dur": 58.27
+}
