@@ -1,0 +1,1519 @@
+{
+"words": [
+{
+"text": "En",
+"start": -0.004,
+"end": 0.162,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "este",
+"start": 0.173,
+"end": 0.371,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "pueblo",
+"start": 0.381,
+"end": 0.621,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "todos",
+"start": 0.631,
+"end": 0.86,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "nacemos",
+"start": 0.871,
+"end": 1.235,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "con",
+"start": 1.246,
+"end": 1.371,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 1.381,
+"end": 1.454,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "número",
+"start": 1.465,
+"end": 1.725,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 1.735,
+"end": 1.787,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 1.798,
+"end": 1.881,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "frente",
+"start": 1.892,
+"end": 2.329,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 3.04,
+"end": 3.185,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 3.196,
+"end": 3.29,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "número",
+"start": 3.3,
+"end": 3.592,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "uno",
+"start": 3.602,
+"end": 3.737,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "manda",
+"start": 3.748,
+"end": 4.196,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "El",
+"start": 4.156,
+"end": 4.354,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "dos",
+"start": 4.364,
+"end": 4.52,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "le",
+"start": 4.531,
+"end": 4.614,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "lleva",
+"start": 4.625,
+"end": 4.822,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 4.833,
+"end": 4.895,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "café",
+"start": 4.906,
+"end": 5.322,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "El",
+"start": 6.033,
+"end": 6.22,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "tres",
+"start": 6.231,
+"end": 6.418,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "le",
+"start": 6.429,
+"end": 6.512,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "ríe",
+"start": 6.522,
+"end": 6.7,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 6.71,
+"end": 6.835,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "chistes",
+"start": 6.845,
+"end": 7.241,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "aunque",
+"start": 7.408,
+"end": 7.595,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "no",
+"start": 7.606,
+"end": 7.7,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "tengan",
+"start": 7.71,
+"end": 7.95,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "gracia",
+"start": 7.96,
+"end": 8.439,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 8.406,
+"end": 8.552,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 8.562,
+"end": 8.687,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "cien",
+"start": 8.698,
+"end": 8.895,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "barre",
+"start": 8.906,
+"end": 9.104,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 9.114,
+"end": 9.208,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "plaza",
+"start": 9.218,
+"end": 9.677,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "Todos",
+"start": 10.391,
+"end": 10.693,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 10.704,
+"end": 10.839,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "días",
+"start": 10.85,
+"end": 11.277,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "Yo",
+"start": 11.266,
+"end": 11.474,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "nací",
+"start": 11.485,
+"end": 11.714,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "con",
+"start": 11.724,
+"end": 11.86,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 11.87,
+"end": 11.974,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "cero",
+"start": 11.985,
+"end": 12.36,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "Un",
+"start": 12.365,
+"end": 12.521,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "cero",
+"start": 12.521,
+"end": 12.822,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "Eso",
+"start": 13.721,
+"end": 13.978,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "no",
+"start": 13.978,
+"end": 14.1,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "existe",
+"start": 14.1,
+"end": 14.603,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "Nadie",
+"start": 14.756,
+"end": 15.089,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "sabía",
+"start": 15.1,
+"end": 15.35,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "qué",
+"start": 15.36,
+"end": 15.443,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "significaba",
+"start": 15.454,
+"end": 16.141,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "En",
+"start": 16.852,
+"end": 17.029,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 17.039,
+"end": 17.133,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "cole",
+"start": 17.143,
+"end": 17.341,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "me",
+"start": 17.352,
+"end": 17.445,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "sentaban",
+"start": 17.456,
+"end": 17.831,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "detrás",
+"start": 17.841,
+"end": 18.112,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "del",
+"start": 18.122,
+"end": 18.268,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "cien",
+"start": 18.279,
+"end": 18.654,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "En",
+"start": 19.377,
+"end": 19.554,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 19.564,
+"end": 19.658,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "fútbol",
+"start": 19.668,
+"end": 19.991,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "ni",
+"start": 20.179,
+"end": 20.252,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "me",
+"start": 20.262,
+"end": 20.356,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "elegían",
+"start": 20.366,
+"end": 20.939,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "El",
+"start": 20.977,
+"end": 21.129,
+"line": 6,
+"sp": "C"
+},
+{
+"text": "cero",
+"start": 21.14,
+"end": 21.347,
+"line": 6,
+"sp": "C"
+},
+{
+"text": "no",
+"start": 21.357,
+"end": 21.455,
+"line": 6,
+"sp": "C"
+},
+{
+"text": "juega",
+"start": 21.466,
+"end": 21.879,
+"line": 6,
+"sp": "C"
+},
+{
+"text": "Y",
+"start": 21.886,
+"end": 22.021,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 22.032,
+"end": 22.115,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "alcalde",
+"start": 22.125,
+"end": 22.573,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 22.771,
+"end": 22.844,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "número",
+"start": 22.855,
+"end": 23.136,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "uno",
+"start": 23.146,
+"end": 23.386,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "me",
+"start": 23.636,
+"end": 23.709,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "vigilaba",
+"start": 23.719,
+"end": 24.073,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "desde",
+"start": 24.084,
+"end": 24.282,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "su",
+"start": 24.292,
+"end": 24.396,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "torre",
+"start": 24.407,
+"end": 24.813,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "Una",
+"start": 24.76,
+"end": 25.01,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "noche",
+"start": 25.02,
+"end": 25.291,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "me",
+"start": 25.302,
+"end": 25.395,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "colé",
+"start": 25.406,
+"end": 25.625,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 25.635,
+"end": 25.698,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 25.708,
+"end": 25.77,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "alcaldía",
+"start": 25.781,
+"end": 26.364,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "En",
+"start": 27.075,
+"end": 27.262,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 27.272,
+"end": 27.366,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "sótano",
+"start": 27.377,
+"end": 27.71,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "había",
+"start": 27.72,
+"end": 27.908,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 27.918,
+"end": 27.991,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "libro",
+"start": 28.002,
+"end": 28.189,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "gigante",
+"start": 28.2,
+"end": 28.616,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 28.793,
+"end": 28.856,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "libro",
+"start": 28.866,
+"end": 29.075,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 29.085,
+"end": 29.148,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 29.158,
+"end": 29.283,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "números",
+"start": 29.293,
+"end": 29.825,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "Página",
+"start": 29.8,
+"end": 30.175,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "uno",
+"start": 30.185,
+"end": 30.446,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 30.613,
+"end": 30.706,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "alcalde",
+"start": 30.717,
+"end": 31.227,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "Pero",
+"start": 31.938,
+"end": 32.177,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "antes",
+"start": 32.188,
+"end": 32.458,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "había",
+"start": 32.469,
+"end": 32.708,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "otra",
+"start": 32.719,
+"end": 32.896,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "página",
+"start": 32.906,
+"end": 33.427,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "Con",
+"start": 34.142,
+"end": 34.34,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 34.35,
+"end": 34.444,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "cara",
+"start": 34.454,
+"end": 34.798,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 34.78,
+"end": 34.957,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "una",
+"start": 34.968,
+"end": 35.113,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "frase",
+"start": 35.124,
+"end": 35.52,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 35.686,
+"end": 35.78,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "cero",
+"start": 35.79,
+"end": 35.988,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "no",
+"start": 35.999,
+"end": 36.145,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "es",
+"start": 36.155,
+"end": 36.27,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 36.28,
+"end": 36.353,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "último",
+"start": 36.363,
+"end": 36.811,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "Es",
+"start": 37.518,
+"end": 37.736,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 37.747,
+"end": 37.83,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "que",
+"start": 37.84,
+"end": 37.934,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "va",
+"start": 37.945,
+"end": 38.059,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "antes",
+"start": 38.07,
+"end": 38.32,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "del",
+"start": 38.33,
+"end": 38.445,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "uno",
+"start": 38.455,
+"end": 38.82,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "Suelta",
+"start": 38.848,
+"end": 39.314,
+"line": 11,
+"sp": "A"
+},
+{
+"text": "ese",
+"start": 39.325,
+"end": 39.518,
+"line": 11,
+"sp": "A"
+},
+{
+"text": "libro",
+"start": 39.53,
+"end": 39.961,
+"line": 11,
+"sp": "A"
+},
+{
+"text": "El",
+"start": 40.036,
+"end": 40.202,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "alcalde",
+"start": 40.213,
+"end": 40.546,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "lo",
+"start": 40.557,
+"end": 40.65,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "sabía",
+"start": 40.661,
+"end": 40.921,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "desde",
+"start": 40.932,
+"end": 41.109,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "siempre",
+"start": 41.119,
+"end": 41.609,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "Por",
+"start": 42.323,
+"end": 42.521,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "eso",
+"start": 42.532,
+"end": 42.677,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "me",
+"start": 42.688,
+"end": 42.771,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "tenía",
+"start": 42.782,
+"end": 43.032,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "miedo",
+"start": 43.042,
+"end": 43.459,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "Al",
+"start": 43.416,
+"end": 43.593,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "día",
+"start": 43.603,
+"end": 43.76,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "siguiente",
+"start": 43.77,
+"end": 44.135,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "leí",
+"start": 44.145,
+"end": 44.353,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "esa",
+"start": 44.364,
+"end": 44.52,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "página",
+"start": 44.53,
+"end": 44.853,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 44.864,
+"end": 44.916,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 44.926,
+"end": 45.01,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "plaza",
+"start": 45.02,
+"end": 45.332,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "delante",
+"start": 45.551,
+"end": 45.874,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 45.885,
+"end": 45.989,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "todo",
+"start": 45.999,
+"end": 46.176,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 46.187,
+"end": 46.249,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "pueblo",
+"start": 46.26,
+"end": 46.687,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 46.656,
+"end": 46.781,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 46.791,
+"end": 46.937,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "números",
+"start": 46.947,
+"end": 47.26,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "empezaron",
+"start": 47.27,
+"end": 47.666,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 47.677,
+"end": 47.708,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "borrarse",
+"start": 47.718,
+"end": 48.083,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 48.093,
+"end": 48.156,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "las",
+"start": 48.166,
+"end": 48.312,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "frentes",
+"start": 48.322,
+"end": 48.854,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "Uno",
+"start": 49.568,
+"end": 49.85,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 49.86,
+"end": 49.891,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "uno",
+"start": 49.902,
+"end": 50.245,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "Ahora",
+"start": 50.216,
+"end": 50.528,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "nadie",
+"start": 50.539,
+"end": 50.789,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "manda",
+"start": 50.799,
+"end": 51.049,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "sobre",
+"start": 51.06,
+"end": 51.257,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "nadie",
+"start": 51.268,
+"end": 51.685,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "Bueno",
+"start": 52.395,
+"end": 52.812,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "al",
+"start": 52.989,
+"end": 53.093,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "alcalde",
+"start": 53.103,
+"end": 53.437,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "le",
+"start": 53.447,
+"end": 53.541,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "salió",
+"start": 53.551,
+"end": 53.801,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 53.812,
+"end": 53.905,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "número",
+"start": 53.916,
+"end": 54.166,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "nuevo",
+"start": 54.176,
+"end": 54.468,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 54.645,
+"end": 54.749,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "cien",
+"start": 54.76,
+"end": 55.124,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 55.843,
+"end": 55.978,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "barre",
+"start": 55.989,
+"end": 56.197,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 56.207,
+"end": 56.301,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "plaza",
+"start": 56.312,
+"end": 56.78,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "Dale",
+"start": 56.76,
+"end": 57.072,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "like",
+"start": 57.083,
+"end": 57.291,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 57.302,
+"end": 57.333,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "suscríbete",
+"start": 57.343,
+"end": 57.989,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "O",
+"start": 58.695,
+"end": 58.841,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "te",
+"start": 58.852,
+"end": 58.945,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "pongo",
+"start": 58.956,
+"end": 59.175,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 59.185,
+"end": 59.289,
+"line": 16,
+"sp": "N"
+},
+{
+"text": "cero",
+"start": 59.3,
+"end": 59.685,
+"line": 16,
+"sp": "N"
+}
+],
+"lines": [
+{
+"line": 0,
+"sp": "N",
+"start": 0.1,
+"end": 4.14,
+"text": "En este pueblo todos nacemos con un número en la frente. Y el número uno manda."
+},
+{
+"line": 1,
+"sp": "N",
+"start": 4.26,
+"end": 8.39,
+"text": "El dos le lleva el café. El tres le ríe los chistes, aunque no tengan gracia."
+},
+{
+"line": 2,
+"sp": "N",
+"start": 8.51,
+"end": 11.25,
+"text": "Y el cien barre la plaza. Todos los días."
+},
+{
+"line": 3,
+"sp": "N",
+"start": 11.37,
+"end": 12.31,
+"text": "Yo nací con un cero."
+},
+{
+"line": 4,
+"sp": "B",
+"start": 12.43,
+"end": 14.74,
+"text": "¿Un cero? Eso no existe."
+},
+{
+"line": 5,
+"sp": "N",
+"start": 14.86,
+"end": 20.9,
+"text": "Nadie sabía qué significaba. En el cole me sentaban detrás del cien. En el fútbol, ni me elegían."
+},
+{
+"line": 6,
+"sp": "C",
+"start": 21.02,
+"end": 21.87,
+"text": "¡El cero no juega!"
+},
+{
+"line": 7,
+"sp": "N",
+"start": 21.99,
+"end": 24.75,
+"text": "Y el alcalde, el número uno, me vigilaba desde su torre."
+},
+{
+"line": 8,
+"sp": "N",
+"start": 24.87,
+"end": 29.8,
+"text": "Una noche me colé en la alcaldía. En el sótano había un libro gigante: el libro de los números."
+},
+{
+"line": 9,
+"sp": "N",
+"start": 29.92,
+"end": 34.77,
+"text": "Página uno: el alcalde. Pero antes había otra página. Con mi cara."
+},
+{
+"line": 10,
+"sp": "N",
+"start": 34.89,
+"end": 38.75,
+"text": "Y una frase: el cero no es el último. Es el que va antes del uno."
+},
+{
+"line": 11,
+"sp": "A",
+"start": 38.97,
+"end": 39.92,
+"text": "¡Suelta ese libro!"
+},
+{
+"line": 12,
+"sp": "N",
+"start": 40.14,
+"end": 43.4,
+"text": "El alcalde lo sabía desde siempre. Por eso me tenía miedo."
+},
+{
+"line": 13,
+"sp": "N",
+"start": 43.52,
+"end": 46.64,
+"text": "Al día siguiente leí esa página en la plaza, delante de todo el pueblo."
+},
+{
+"line": 14,
+"sp": "N",
+"start": 46.76,
+"end": 50.2,
+"text": "Y los números empezaron a borrarse de las frentes. Uno a uno."
+},
+{
+"line": 15,
+"sp": "N",
+"start": 50.32,
+"end": 56.74,
+"text": "Ahora nadie manda sobre nadie. Bueno, al alcalde le salió un número nuevo: el cien. Y barre la plaza."
+},
+{
+"line": 16,
+"sp": "N",
+"start": 56.86,
+"end": 59.66,
+"text": "Dale like y suscríbete. O te pongo un cero."
+}
+],
+"dur": 59.78
+}
