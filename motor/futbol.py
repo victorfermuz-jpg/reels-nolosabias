@@ -1,7 +1,7 @@
 """Dibujos de fútbol para los reels de @minuto90.datos (mismo estilo que art.py: trazo grueso, colores planos).
 Uso en build.py:  import art as A, futbol as F   (los dos están en motor/).
 Personajes (mismas ids que A.character: #<cid>-head, #<cid>-f<i>, .eyes): F.player(cid, shirt, n=dorsal, pelo="corto"|"rizos"|""),
-F.referee(cid), F.keeper(cid). Objetos: ball, goal, red_card, whistle, scoreboard, trophy, shrimp, scale_weigh, bandage, week_bar (días 1-7),
+F.referee(cid), F.keeper(cid), F.police(cid) (policía de casco alto). Objetos: ball, goal, red_card, whistle, scoreboard, trophy, shrimp, scale_weigh, bandage, week_bar (días 1-7),
 crutch (muleta), foot (pie con ampollas), zzz (sueño), brick_phone (móvil ladrillo, toy=True con etiqueta JUGUETE), microphone.
 Fondos: bg_pitch (día/noche), bg_stadium, bg_moon, bg_xray, fog (capa encima). Si te falta algo, añádelo aquí (no en build.py).
 """
@@ -200,6 +200,18 @@ def keeper(cid, exprs=("neutral",), arms="down", shirt="#7CB342", w=400, gloves=
     cap = f'<path d="M72 150 q128 -190 256 0 z" fill="#263238" stroke="{INK}" stroke-width="{SW}" stroke-linejoin="round"/>'
     return character(cid, hat_kind=cap, shirt=shirt, exprs=exprs, arms=arms, w=w,
                      extra_front=g + number(1) + extra_front)
+
+
+def police(cid, exprs=("neutral",), arms="down", w=400, extra_front=""):
+    """Policía genérico de casco alto (estilo antiguo), uniforme azul marino con placa."""
+    helmet = (f'<path d="M96 150 q4 -150 104 -190 q100 40 104 190 z" fill="#1A237E" stroke="{INK}" stroke-width="{SW}" stroke-linejoin="round"/>'
+              f'<ellipse cx="200" cy="150" rx="128" ry="22" fill="#1A237E" stroke="{INK}" stroke-width="{SW}"/>'
+              f'<circle cx="200" cy="-44" r="14" fill="#FFD23F" stroke="{INK}" stroke-width="6"/>'
+              f'<path d="M200 60 l26 22 l-10 32 h-32 l-10 -32z" fill="#FFD23F" stroke="{INK}" stroke-width="6" stroke-linejoin="round"/>')
+    badge = (f'<path d="M168 360 l14 12 l-6 18 h-16 l-6 -18z" fill="#FFD23F" stroke="{INK}" stroke-width="5"/>'
+             '<path d="M200 330 V510" stroke="#0D1442" stroke-width="6"/>'
+             + "".join(f'<circle cx="214" cy="{y}" r="7" fill="#CFD8DC" stroke="{INK}" stroke-width="4"/>' for y in (370, 420, 470)))
+    return character(cid, hat_kind=helmet, shirt="#1A237E", exprs=exprs, arms=arms, w=w, extra_front=badge + extra_front)
 
 
 # ---------- fondos (1080x1920) ----------

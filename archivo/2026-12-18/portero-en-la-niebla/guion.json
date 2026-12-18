@@ -1,0 +1,117 @@
+{
+ "titulo": "El portero que se quedó solo en la niebla",
+ "escenas": [
+  {
+   "id": "hook",
+   "texto": "¿Y si eres portero y todos se van sin avisarte?",
+   "clave": [
+    "portero",
+    "sin",
+    "avisarte"
+   ],
+   "cortes": {
+    "todos": "split"
+   }
+  },
+  {
+   "id": "real",
+   "texto": "Le pasó a Sam Bartram, el día de Navidad de mil novecientos treinta y siete.",
+   "clave": [
+    "Sam",
+    "Bartram",
+    "Navidad"
+   ],
+   "cortes": {
+    "el": "split"
+   }
+  },
+  {
+   "id": "match",
+   "texto": "Chelsea contra Charlton. Él defendía la portería del Charlton.",
+   "clave": [
+    "Chelsea",
+    "Charlton"
+   ],
+   "cortes": {
+    "Él": "split"
+   }
+  },
+  {
+   "id": "fog",
+   "texto": "De repente, llegó una niebla tan espesa que no se veía ni el balón.",
+   "clave": [
+    "niebla",
+    "balón"
+   ],
+   "cortes": {
+    "no": "split"
+   }
+  },
+  {
+   "id": "stop",
+   "texto": "En el minuto sesenta y uno, con uno a uno, el árbitro suspendió el partido.",
+   "clave": [
+    "sesenta",
+    "uno",
+    "suspendió"
+   ],
+   "cortes": {
+    "árbitro": "split"
+   }
+  },
+  {
+   "id": "alone",
+   "texto": "Pero Bartram no se enteró. Siguió en su portería, atento, pensando que su equipo atacaba.",
+   "clave": [
+    "no",
+    "enteró",
+    "atacaba"
+   ],
+   "cortes": {
+    "Siguió": "split"
+   }
+  },
+  {
+   "id": "time",
+   "texto": "Pasaron cinco minutos... diez... quince. Y nadie volvía.",
+   "clave": [
+    "quince",
+    "nadie"
+   ],
+   "cortes": {
+    "diez": "b",
+    "quince": "split"
+   }
+  },
+  {
+   "id": "police",
+   "texto": "Hasta que de la niebla salió un policía: ¿Qué hace usted aquí?",
+   "clave": [
+    "policía"
+   ],
+   "cortes": {
+    "Qué": "split"
+   }
+  },
+  {
+   "id": "vest",
+   "texto": "En el vestuario, sus compañeros ya estaban duchados... y muertos de risa.",
+   "clave": [
+    "duchados",
+    "risa"
+   ],
+   "cortes": {
+    "muertos": "split"
+   }
+  },
+  {
+   "id": "loop",
+   "texto": "¿Y tú te habrías quedado en la portería? Sí o no.",
+   "clave": [
+    "portería",
+    "Sí",
+    "no"
+   ]
+  }
+ ]
+}

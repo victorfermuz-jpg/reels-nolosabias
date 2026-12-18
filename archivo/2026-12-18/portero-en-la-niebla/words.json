@@ -1,0 +1,607 @@
+[
+{
+"text": "¿Y",
+"start": 0.3,
+"end": 0.352
+},
+{
+"text": "si",
+"start": 0.362,
+"end": 0.497
+},
+{
+"text": "eres",
+"start": 0.508,
+"end": 0.695
+},
+{
+"text": "portero",
+"start": 0.706,
+"end": 1.029
+},
+{
+"text": "y",
+"start": 1.039,
+"end": 1.081
+},
+{
+"text": "todos",
+"start": 1.091,
+"end": 1.32
+},
+{
+"text": "se",
+"start": 1.331,
+"end": 1.414
+},
+{
+"text": "van",
+"start": 1.425,
+"end": 1.581
+},
+{
+"text": "sin",
+"start": 1.591,
+"end": 1.716
+},
+{
+"text": "avisarte?",
+"start": 1.727,
+"end": 2.3
+},
+{
+"text": "Le",
+"start": 2.67,
+"end": 2.753
+},
+{
+"text": "pasó",
+"start": 2.764,
+"end": 2.993
+},
+{
+"text": "a",
+"start": 3.003,
+"end": 3.045
+},
+{
+"text": "Sam",
+"start": 3.055,
+"end": 3.212
+},
+{
+"text": "Bartram,",
+"start": 3.222,
+"end": 3.587
+},
+{
+"text": "el",
+"start": 3.795,
+"end": 3.868
+},
+{
+"text": "día",
+"start": 3.878,
+"end": 4.024
+},
+{
+"text": "de",
+"start": 4.035,
+"end": 4.097
+},
+{
+"text": "Navidad",
+"start": 4.108,
+"end": 4.399
+},
+{
+"text": "de",
+"start": 4.41,
+"end": 4.493
+},
+{
+"text": "mil",
+"start": 4.503,
+"end": 4.639
+},
+{
+"text": "novecientos",
+"start": 4.649,
+"end": 5.16
+},
+{
+"text": "treinta",
+"start": 5.17,
+"end": 5.399
+},
+{
+"text": "y",
+"start": 5.41,
+"end": 5.451
+},
+{
+"text": "siete.",
+"start": 5.462,
+"end": 5.92
+},
+{
+"text": "Chelsea",
+"start": 6.12,
+"end": 6.385
+},
+{
+"text": "contra",
+"start": 6.395,
+"end": 6.635
+},
+{
+"text": "Charlton.",
+"start": 6.645,
+"end": 7.197
+},
+{
+"text": "Él",
+"start": 7.43,
+"end": 7.502
+},
+{
+"text": "defendía",
+"start": 7.513,
+"end": 7.888
+},
+{
+"text": "la",
+"start": 7.898,
+"end": 7.982
+},
+{
+"text": "portería",
+"start": 7.992,
+"end": 8.357
+},
+{
+"text": "del",
+"start": 8.367,
+"end": 8.492
+},
+{
+"text": "Charlton.",
+"start": 8.503,
+"end": 9.044
+},
+{
+"text": "De",
+"start": 9.27,
+"end": 9.363
+},
+{
+"text": "repente,",
+"start": 9.374,
+"end": 9.801
+},
+{
+"text": "llegó",
+"start": 10.02,
+"end": 10.207
+},
+{
+"text": "una",
+"start": 10.218,
+"end": 10.342
+},
+{
+"text": "niebla",
+"start": 10.353,
+"end": 10.603
+},
+{
+"text": "tan",
+"start": 10.613,
+"end": 10.749
+},
+{
+"text": "espesa",
+"start": 10.759,
+"end": 11.103
+},
+{
+"text": "que",
+"start": 11.113,
+"end": 11.207
+},
+{
+"text": "no",
+"start": 11.218,
+"end": 11.322
+},
+{
+"text": "se",
+"start": 11.332,
+"end": 11.436
+},
+{
+"text": "veía",
+"start": 11.447,
+"end": 11.697
+},
+{
+"text": "ni",
+"start": 11.707,
+"end": 11.801
+},
+{
+"text": "el",
+"start": 11.811,
+"end": 11.884
+},
+{
+"text": "balón.",
+"start": 11.895,
+"end": 12.342
+},
+{
+"text": "En",
+"start": 12.56,
+"end": 12.632
+},
+{
+"text": "el",
+"start": 12.643,
+"end": 12.726
+},
+{
+"text": "minuto",
+"start": 12.737,
+"end": 13.018
+},
+{
+"text": "sesenta",
+"start": 13.028,
+"end": 13.362
+},
+{
+"text": "y",
+"start": 13.372,
+"end": 13.435
+},
+{
+"text": "uno,",
+"start": 13.445,
+"end": 13.653
+},
+{
+"text": "con",
+"start": 13.851,
+"end": 13.987
+},
+{
+"text": "uno",
+"start": 13.997,
+"end": 14.143
+},
+{
+"text": "a",
+"start": 14.153,
+"end": 14.185
+},
+{
+"text": "uno,",
+"start": 14.195,
+"end": 14.455
+},
+{
+"text": "el",
+"start": 14.643,
+"end": 14.768
+},
+{
+"text": "árbitro",
+"start": 14.778,
+"end": 15.07
+},
+{
+"text": "suspendió",
+"start": 15.08,
+"end": 15.507
+},
+{
+"text": "el",
+"start": 15.518,
+"end": 15.58
+},
+{
+"text": "partido.",
+"start": 15.591,
+"end": 16.132
+},
+{
+"text": "Pero",
+"start": 16.36,
+"end": 16.479
+},
+{
+"text": "Bartram",
+"start": 16.489,
+"end": 16.802
+},
+{
+"text": "no",
+"start": 16.812,
+"end": 16.927
+},
+{
+"text": "se",
+"start": 16.937,
+"end": 17.041
+},
+{
+"text": "enteró.",
+"start": 17.052,
+"end": 17.479
+},
+{
+"text": "Siguió",
+"start": 17.7,
+"end": 17.971
+},
+{
+"text": "en",
+"start": 17.981,
+"end": 18.054
+},
+{
+"text": "su",
+"start": 18.065,
+"end": 18.158
+},
+{
+"text": "portería,",
+"start": 18.169,
+"end": 18.627
+},
+{
+"text": "atento,",
+"start": 18.846,
+"end": 19.283
+},
+{
+"text": "pensando",
+"start": 19.46,
+"end": 19.856
+},
+{
+"text": "que",
+"start": 19.867,
+"end": 19.96
+},
+{
+"text": "su",
+"start": 19.971,
+"end": 20.085
+},
+{
+"text": "equipo",
+"start": 20.096,
+"end": 20.346
+},
+{
+"text": "atacaba.",
+"start": 20.356,
+"end": 20.856
+},
+{
+"text": "Pasaron",
+"start": 21.1,
+"end": 21.402
+},
+{
+"text": "cinco",
+"start": 21.412,
+"end": 21.652
+},
+{
+"text": "minutos...",
+"start": 21.662,
+"end": 22.183
+},
+{
+"text": "diez...",
+"start": 22.56,
+"end": 22.866
+},
+{
+"text": "quince.",
+"start": 23.24,
+"end": 23.609
+},
+{
+"text": "Y",
+"start": 23.91,
+"end": 23.962
+},
+{
+"text": "nadie",
+"start": 23.972,
+"end": 24.232
+},
+{
+"text": "volvía.",
+"start": 24.243,
+"end": 24.701
+},
+{
+"text": "Hasta",
+"start": 24.96,
+"end": 25.162
+},
+{
+"text": "que",
+"start": 25.173,
+"end": 25.266
+},
+{
+"text": "de",
+"start": 25.277,
+"end": 25.339
+},
+{
+"text": "la",
+"start": 25.35,
+"end": 25.433
+},
+{
+"text": "niebla",
+"start": 25.443,
+"end": 25.714
+},
+{
+"text": "salió",
+"start": 25.725,
+"end": 25.964
+},
+{
+"text": "un",
+"start": 25.975,
+"end": 26.068
+},
+{
+"text": "policía:",
+"start": 26.079,
+"end": 26.537
+},
+{
+"text": "¿Qué",
+"start": 26.756,
+"end": 26.85
+},
+{
+"text": "hace",
+"start": 26.86,
+"end": 27.027
+},
+{
+"text": "usted",
+"start": 27.037,
+"end": 27.256
+},
+{
+"text": "aquí?",
+"start": 27.266,
+"end": 27.62
+},
+{
+"text": "En",
+"start": 28.0,
+"end": 28.072
+},
+{
+"text": "el",
+"start": 28.083,
+"end": 28.156
+},
+{
+"text": "vestuario,",
+"start": 28.166,
+"end": 28.656
+},
+{
+"text": "sus",
+"start": 28.875,
+"end": 29.02
+},
+{
+"text": "compañeros",
+"start": 29.031,
+"end": 29.468
+},
+{
+"text": "ya",
+"start": 29.479,
+"end": 29.573
+},
+{
+"text": "estaban",
+"start": 29.583,
+"end": 29.875
+},
+{
+"text": "duchados...",
+"start": 29.885,
+"end": 30.416
+},
+{
+"text": "y",
+"start": 30.81,
+"end": 30.862
+},
+{
+"text": "muertos",
+"start": 30.872,
+"end": 31.205
+},
+{
+"text": "de",
+"start": 31.216,
+"end": 31.278
+},
+{
+"text": "risa.",
+"start": 31.289,
+"end": 31.726
+},
+{
+"text": "¿Y",
+"start": 31.96,
+"end": 32.006
+},
+{
+"text": "tú",
+"start": 32.017,
+"end": 32.131
+},
+{
+"text": "te",
+"start": 32.142,
+"end": 32.225
+},
+{
+"text": "habrías",
+"start": 32.235,
+"end": 32.496
+},
+{
+"text": "quedado",
+"start": 32.506,
+"end": 32.767
+},
+{
+"text": "en",
+"start": 32.777,
+"end": 32.829
+},
+{
+"text": "la",
+"start": 32.84,
+"end": 32.912
+},
+{
+"text": "portería?",
+"start": 32.923,
+"end": 33.412
+},
+{
+"text": "Sí",
+"start": 33.8,
+"end": 33.95
+},
+{
+"text": "o",
+"start": 33.961,
+"end": 34.023
+},
+{
+"text": "no.",
+"start": 34.034,
+"end": 34.336
+}
+]
