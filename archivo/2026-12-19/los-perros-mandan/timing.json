@@ -1,0 +1,1582 @@
+{
+"words": [
+{
+"text": "En",
+"start": 0.006,
+"end": 0.183,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "este",
+"start": 0.193,
+"end": 0.402,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "pueblo",
+"start": 0.412,
+"end": 0.652,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "mandan",
+"start": 0.662,
+"end": 0.933,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 0.943,
+"end": 1.068,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "perros",
+"start": 1.079,
+"end": 1.568,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "El",
+"start": 1.566,
+"end": 1.732,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "alcalde",
+"start": 1.743,
+"end": 2.107,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "es",
+"start": 2.118,
+"end": 2.232,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 2.243,
+"end": 2.326,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "caniche",
+"start": 2.337,
+"end": 2.847,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "La",
+"start": 3.558,
+"end": 3.735,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "policía",
+"start": 3.745,
+"end": 4.182,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "chihuahuas",
+"start": 4.37,
+"end": 4.932,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 4.91,
+"end": 5.045,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 5.056,
+"end": 5.202,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "humanos",
+"start": 5.212,
+"end": 5.577,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "llevamos",
+"start": 5.775,
+"end": 6.15,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "correa",
+"start": 6.16,
+"end": 6.639,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "Para",
+"start": 6.606,
+"end": 6.845,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "ir",
+"start": 6.856,
+"end": 6.939,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 6.95,
+"end": 6.981,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "por",
+"start": 6.991,
+"end": 7.106,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 7.116,
+"end": 7.2,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "pan",
+"start": 7.21,
+"end": 7.46,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "tu",
+"start": 7.668,
+"end": 7.762,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "perro",
+"start": 7.773,
+"end": 8.012,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "te",
+"start": 8.023,
+"end": 8.116,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "saca",
+"start": 8.127,
+"end": 8.356,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 8.366,
+"end": 8.398,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "pasear",
+"start": 8.408,
+"end": 8.939,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "Si",
+"start": 8.84,
+"end": 9.08,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "te",
+"start": 9.09,
+"end": 9.184,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "portas",
+"start": 9.194,
+"end": 9.455,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "bien",
+"start": 9.465,
+"end": 9.746,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "te",
+"start": 9.955,
+"end": 10.027,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "dan",
+"start": 10.038,
+"end": 10.173,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "una",
+"start": 10.184,
+"end": 10.298,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "galleta",
+"start": 10.309,
+"end": 10.788,
+"line": 4,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 10.746,
+"end": 10.892,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "si",
+"start": 10.902,
+"end": 11.006,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "le",
+"start": 11.017,
+"end": 11.09,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "ladras",
+"start": 11.1,
+"end": 11.402,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 11.412,
+"end": 11.444,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 11.454,
+"end": 11.569,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "perro",
+"start": 11.579,
+"end": 11.881,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "multa",
+"start": 12.131,
+"end": 12.6,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "Pero",
+"start": 12.595,
+"end": 12.773,
+"line": 6,
+"sp": "B"
+},
+{
+"text": "si",
+"start": 12.773,
+"end": 12.907,
+"line": 6,
+"sp": "B"
+},
+{
+"text": "solo",
+"start": 12.907,
+"end": 13.197,
+"line": 6,
+"sp": "B"
+},
+{
+"text": "he",
+"start": 13.197,
+"end": 13.275,
+"line": 6,
+"sp": "B"
+},
+{
+"text": "estornudado",
+"start": 13.275,
+"end": 13.934,
+"line": 6,
+"sp": "B"
+},
+{
+"text": "Mi",
+"start": 14.076,
+"end": 14.263,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "dueño",
+"start": 14.274,
+"end": 14.513,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "se",
+"start": 14.524,
+"end": 14.638,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "llama",
+"start": 14.649,
+"end": 14.836,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "Toby",
+"start": 14.847,
+"end": 15.232,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "Es",
+"start": 15.942,
+"end": 16.13,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "muy",
+"start": 16.14,
+"end": 16.265,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "bueno",
+"start": 16.276,
+"end": 16.588,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "pero",
+"start": 16.713,
+"end": 16.88,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "tira",
+"start": 16.89,
+"end": 17.067,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "muchísimo",
+"start": 17.078,
+"end": 17.672,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "Lo",
+"start": 17.616,
+"end": 17.835,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "raro",
+"start": 17.845,
+"end": 18.064,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "es",
+"start": 18.074,
+"end": 18.178,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "que",
+"start": 18.189,
+"end": 18.262,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "cada",
+"start": 18.272,
+"end": 18.439,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "noche",
+"start": 18.449,
+"end": 18.793,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 18.98,
+"end": 19.022,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "las",
+"start": 19.032,
+"end": 19.178,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "doce",
+"start": 19.189,
+"end": 19.491,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "Toby",
+"start": 19.762,
+"end": 19.939,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "desaparece",
+"start": 19.949,
+"end": 20.585,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 20.576,
+"end": 20.711,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "todos",
+"start": 20.722,
+"end": 20.961,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 20.972,
+"end": 21.117,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "perros",
+"start": 21.128,
+"end": 21.388,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "del",
+"start": 21.399,
+"end": 21.513,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "pueblo",
+"start": 21.524,
+"end": 21.847,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "también",
+"start": 22.034,
+"end": 22.534,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "Una",
+"start": 22.49,
+"end": 22.73,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "noche",
+"start": 22.74,
+"end": 23.0,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "me",
+"start": 23.011,
+"end": 23.105,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "soltó",
+"start": 23.115,
+"end": 23.365,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 23.375,
+"end": 23.459,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "correa",
+"start": 23.469,
+"end": 23.813,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "me",
+"start": 24.0,
+"end": 24.094,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "miró",
+"start": 24.105,
+"end": 24.386,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 24.625,
+"end": 24.646,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "movió",
+"start": 24.657,
+"end": 24.875,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 24.886,
+"end": 24.98,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "cola",
+"start": 24.99,
+"end": 25.396,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "Sígueme",
+"start": 26.107,
+"end": 26.659,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "Pasamos",
+"start": 26.676,
+"end": 27.113,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "por",
+"start": 27.124,
+"end": 27.238,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 27.249,
+"end": 27.322,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "comisaría",
+"start": 27.332,
+"end": 27.759,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 27.77,
+"end": 27.832,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 27.842,
+"end": 27.957,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "chihuahuas",
+"start": 27.968,
+"end": 28.572,
+"line": 11,
+"sp": "N"
+},
+{
+"text": "Alto",
+"start": 28.62,
+"end": 29.097,
+"line": 12,
+"sp": "A"
+},
+{
+"text": "Y",
+"start": 29.877,
+"end": 30.036,
+"line": 12,
+"sp": "A"
+},
+{
+"text": "su",
+"start": 30.047,
+"end": 30.172,
+"line": 12,
+"sp": "A"
+},
+{
+"text": "correa",
+"start": 30.184,
+"end": 30.695,
+"line": 12,
+"sp": "A"
+},
+{
+"text": "Toby",
+"start": 30.78,
+"end": 31.02,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "ladró",
+"start": 31.03,
+"end": 31.27,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "una",
+"start": 31.28,
+"end": 31.415,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "vez",
+"start": 31.426,
+"end": 31.759,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 32.465,
+"end": 32.601,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "nos",
+"start": 32.611,
+"end": 32.757,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "dejaron",
+"start": 32.768,
+"end": 33.101,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "pasar",
+"start": 33.111,
+"end": 33.559,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "Llegamos",
+"start": 33.496,
+"end": 33.965,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 33.975,
+"end": 34.017,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "casa",
+"start": 34.027,
+"end": 34.287,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 34.298,
+"end": 34.381,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 34.392,
+"end": 34.475,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "abuela",
+"start": 34.485,
+"end": 34.923,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "Por",
+"start": 35.637,
+"end": 35.815,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 35.825,
+"end": 35.887,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "ventana",
+"start": 35.898,
+"end": 36.262,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "vi",
+"start": 36.273,
+"end": 36.398,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "al",
+"start": 36.408,
+"end": 36.481,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "alcalde",
+"start": 36.492,
+"end": 36.804,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "caniche",
+"start": 36.815,
+"end": 37.252,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "con",
+"start": 37.471,
+"end": 37.627,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "correa",
+"start": 37.637,
+"end": 38.106,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 38.066,
+"end": 38.212,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "al",
+"start": 38.222,
+"end": 38.316,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "otro",
+"start": 38.326,
+"end": 38.482,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "lado",
+"start": 38.493,
+"end": 38.691,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 38.701,
+"end": 38.774,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 38.785,
+"end": 38.868,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "correa",
+"start": 38.878,
+"end": 39.285,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "estaba",
+"start": 39.462,
+"end": 39.753,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 39.764,
+"end": 39.868,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "abuela",
+"start": 39.878,
+"end": 40.357,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "Sentados",
+"start": 40.355,
+"end": 41.002,
+"line": 16,
+"sp": "B"
+},
+{
+"text": "Muy",
+"start": 41.889,
+"end": 42.113,
+"line": 16,
+"sp": "B"
+},
+{
+"text": "bien",
+"start": 42.135,
+"end": 42.403,
+"line": 16,
+"sp": "B"
+},
+{
+"text": "Galleta",
+"start": 43.329,
+"end": 43.764,
+"line": 16,
+"sp": "B"
+},
+{
+"text": "para",
+"start": 43.764,
+"end": 43.999,
+"line": 16,
+"sp": "B"
+},
+{
+"text": "todos",
+"start": 43.999,
+"end": 44.389,
+"line": 16,
+"sp": "B"
+},
+{
+"text": "Todos",
+"start": 44.52,
+"end": 44.812,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 44.822,
+"end": 44.957,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "perros",
+"start": 44.968,
+"end": 45.239,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "del",
+"start": 45.249,
+"end": 45.374,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "pueblo",
+"start": 45.385,
+"end": 45.614,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "estaban",
+"start": 45.624,
+"end": 45.905,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "allí",
+"start": 45.916,
+"end": 46.187,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 46.405,
+"end": 46.51,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "fila",
+"start": 46.52,
+"end": 46.801,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "esperando",
+"start": 46.947,
+"end": 47.374,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "su",
+"start": 47.385,
+"end": 47.478,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "galleta",
+"start": 47.489,
+"end": 47.978,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "Hace",
+"start": 47.93,
+"end": 48.201,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "cuarenta",
+"start": 48.211,
+"end": 48.555,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "años",
+"start": 48.565,
+"end": 48.867,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 49.076,
+"end": 49.159,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "abuela",
+"start": 49.17,
+"end": 49.399,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "adiestró",
+"start": 49.409,
+"end": 49.753,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 49.763,
+"end": 49.805,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "todos",
+"start": 49.815,
+"end": 50.076,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 50.086,
+"end": 50.222,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "perros",
+"start": 50.232,
+"end": 50.503,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "del",
+"start": 50.513,
+"end": 50.628,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "pueblo",
+"start": 50.638,
+"end": 51.065,
+"line": 18,
+"sp": "N"
+},
+{
+"text": "Los",
+"start": 51.0,
+"end": 51.271,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "perros",
+"start": 51.281,
+"end": 51.531,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "mandan",
+"start": 51.542,
+"end": 51.792,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 51.802,
+"end": 51.865,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 51.875,
+"end": 51.969,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "pueblo",
+"start": 51.979,
+"end": 52.292,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "pero",
+"start": 52.49,
+"end": 52.646,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 52.656,
+"end": 52.708,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 52.719,
+"end": 52.844,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "perros",
+"start": 52.854,
+"end": 53.115,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "manda",
+"start": 53.125,
+"end": 53.354,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 53.365,
+"end": 53.458,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "abuela",
+"start": 53.469,
+"end": 53.885,
+"line": 19,
+"sp": "N"
+},
+{
+"text": "Ahora",
+"start": 53.856,
+"end": 54.2,
+"line": 20,
+"sp": "N"
+},
+{
+"text": "ceno",
+"start": 54.21,
+"end": 54.418,
+"line": 20,
+"sp": "N"
+},
+{
+"text": "con",
+"start": 54.429,
+"end": 54.575,
+"line": 20,
+"sp": "N"
+},
+{
+"text": "ella",
+"start": 54.585,
+"end": 54.752,
+"line": 20,
+"sp": "N"
+},
+{
+"text": "cada",
+"start": 54.762,
+"end": 54.939,
+"line": 20,
+"sp": "N"
+},
+{
+"text": "noche",
+"start": 54.95,
+"end": 55.408,
+"line": 20,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 56.118,
+"end": 56.264,
+"line": 20,
+"sp": "N"
+},
+{
+"text": "Toby",
+"start": 56.275,
+"end": 56.472,
+"line": 20,
+"sp": "N"
+},
+{
+"text": "me",
+"start": 56.483,
+"end": 56.566,
+"line": 20,
+"sp": "N"
+},
+{
+"text": "deja",
+"start": 56.577,
+"end": 56.827,
+"line": 20,
+"sp": "N"
+},
+{
+"text": "ir",
+"start": 56.837,
+"end": 56.952,
+"line": 20,
+"sp": "N"
+},
+{
+"text": "sin",
+"start": 56.962,
+"end": 57.108,
+"line": 20,
+"sp": "N"
+},
+{
+"text": "correa",
+"start": 57.118,
+"end": 57.608,
+"line": 20,
+"sp": "N"
+},
+{
+"text": "Dale",
+"start": 57.57,
+"end": 57.882,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "like",
+"start": 57.893,
+"end": 58.101,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 58.112,
+"end": 58.143,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "suscríbete",
+"start": 58.153,
+"end": 58.799,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "O",
+"start": 59.505,
+"end": 59.662,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "te",
+"start": 59.672,
+"end": 59.766,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "quedas",
+"start": 59.776,
+"end": 60.026,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "sin",
+"start": 60.037,
+"end": 60.172,
+"line": 21,
+"sp": "N"
+},
+{
+"text": "galleta",
+"start": 60.182,
+"end": 60.672,
+"line": 21,
+"sp": "N"
+}
+],
+"lines": [
+{
+"line": 0,
+"sp": "N",
+"start": 0.1,
+"end": 1.54,
+"text": "En este pueblo mandan los perros."
+},
+{
+"line": 1,
+"sp": "N",
+"start": 1.66,
+"end": 4.9,
+"text": "El alcalde es un caniche. La policía, chihuahuas."
+},
+{
+"line": 2,
+"sp": "N",
+"start": 5.02,
+"end": 6.59,
+"text": "Y los humanos... llevamos correa."
+},
+{
+"line": 3,
+"sp": "N",
+"start": 6.71,
+"end": 8.86,
+"text": "Para ir a por el pan, tu perro te saca a pasear."
+},
+{
+"line": 4,
+"sp": "N",
+"start": 8.98,
+"end": 10.73,
+"text": "Si te portas bien, te dan una galleta."
+},
+{
+"line": 5,
+"sp": "N",
+"start": 10.85,
+"end": 12.54,
+"text": "Y si le ladras a un perro, multa."
+},
+{
+"line": 6,
+"sp": "B",
+"start": 12.66,
+"end": 14.05,
+"text": "¡Pero si solo he estornudado!"
+},
+{
+"line": 7,
+"sp": "N",
+"start": 14.17,
+"end": 17.63,
+"text": "Mi dueño se llama Toby. Es muy bueno, pero tira muchísimo."
+},
+{
+"line": 8,
+"sp": "N",
+"start": 17.75,
+"end": 20.55,
+"text": "Lo raro es que cada noche, a las doce, Toby desaparece."
+},
+{
+"line": 9,
+"sp": "N",
+"start": 20.67,
+"end": 22.48,
+"text": "Y todos los perros del pueblo, también."
+},
+{
+"line": 10,
+"sp": "N",
+"start": 22.6,
+"end": 26.65,
+"text": "Una noche me soltó la correa, me miró... y movió la cola. Sígueme."
+},
+{
+"line": 11,
+"sp": "N",
+"start": 26.77,
+"end": 28.53,
+"text": "Pasamos por la comisaría de los chihuahuas."
+},
+{
+"line": 12,
+"sp": "A",
+"start": 28.75,
+"end": 30.67,
+"text": "¡Alto! ¿Y su correa?"
+},
+{
+"line": 13,
+"sp": "N",
+"start": 30.89,
+"end": 33.48,
+"text": "Toby ladró una vez. Y nos dejaron pasar."
+},
+{
+"line": 14,
+"sp": "N",
+"start": 33.6,
+"end": 38.05,
+"text": "Llegamos a casa de mi abuela. Por la ventana vi al alcalde caniche... con correa."
+},
+{
+"line": 15,
+"sp": "N",
+"start": 38.17,
+"end": 40.3,
+"text": "Y al otro lado de la correa... estaba mi abuela."
+},
+{
+"line": 16,
+"sp": "B",
+"start": 40.42,
+"end": 44.51,
+"text": "Sentados. Muy bien. Galleta para todos."
+},
+{
+"line": 17,
+"sp": "N",
+"start": 44.63,
+"end": 47.92,
+"text": "Todos los perros del pueblo estaban allí, en fila, esperando su galleta."
+},
+{
+"line": 18,
+"sp": "N",
+"start": 48.04,
+"end": 51.02,
+"text": "Hace cuarenta años, mi abuela adiestró a todos los perros del pueblo."
+},
+{
+"line": 19,
+"sp": "N",
+"start": 51.14,
+"end": 53.84,
+"text": "Los perros mandan en el pueblo... pero en los perros manda mi abuela."
+},
+{
+"line": 20,
+"sp": "N",
+"start": 53.96,
+"end": 57.55,
+"text": "Ahora ceno con ella cada noche. Y Toby me deja ir sin correa."
+},
+{
+"line": 21,
+"sp": "N",
+"start": 57.67,
+"end": 60.63,
+"text": "Dale like y suscríbete. O te quedas sin galleta."
+}
+],
+"dur": 60.75
+}
