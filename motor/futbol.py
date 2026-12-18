@@ -2,7 +2,7 @@
 Uso en build.py:  import art as A, futbol as F   (los dos están en motor/).
 Personajes (mismas ids que A.character: #<cid>-head, #<cid>-f<i>, .eyes): F.player(cid, shirt, n=dorsal, pelo="corto"|"rizos"|""),
 F.referee(cid), F.keeper(cid), F.police(cid) (policía de casco alto). Objetos: ball, goal, red_card, whistle, scoreboard, trophy, shrimp, scale_weigh, bandage, week_bar (días 1-7),
-shrimp_pile (montón de gambas), money_bag, boat (barca de pesca), crutch (muleta), foot (pie con ampollas), zzz (sueño), brick_phone (móvil ladrillo, toy=True con etiqueta JUGUETE), microphone.
+shrimp_pile (montón de gambas), money_bag, boat (barca de pesca), crutch (muleta), foot (pie con ampollas), zzz (sueño), brick_phone (móvil ladrillo, toy=True con etiqueta JUGUETE), microphone, sound_waves (ruido fuerte), stopwatch (cronómetro con cifra), speech_bubble (bocadillo de taco).
 Fondos: bg_pitch (día/noche), bg_stadium, bg_harbor (puerto de isla), bg_moon, bg_xray, fog (capa encima). Si te falta algo, añádelo aquí (no en build.py).
 """
 import math
@@ -319,3 +319,31 @@ def bg_harbor(cid="harbor", sunny=True):
              f'<rect x="-20" y="1180" width="540" height="40" fill="#8D6E63" stroke="{INK}" stroke-width="8"/>'
              + "".join(f'<rect x="{x}" y="1210" width="26" height="160" fill="#6D4C41" stroke="{INK}" stroke-width="6"/>' for x in (40, 200, 360, 480)))
     return svg(inner, "0 0 1080 1920", 1080, 1920)
+
+
+def sound_waves(cid="sw", w=300, color="#FFD23F"):
+    """Tres arcos de sonido (ruido fuerte) que salen hacia la derecha. Anímalos con #<cid>-a1/-a2/-a3 (opacity/scale)."""
+    arcs = "".join(f'<path id="{cid}-a{i}" d="M{40+i*50} {150-40-i*30} q{40+i*25} {40+i*30} 0 {80+i*60}" fill="none" stroke="{INK}" stroke-width="26" stroke-linecap="round"/>'
+                   f'<path d="M{40+i*50} {150-40-i*30} q{40+i*25} {40+i*30} 0 {80+i*60}" fill="none" stroke="{color}" stroke-width="12" stroke-linecap="round"/>'
+                   for i in range(3))
+    return svg(arcs, "0 0 260 300", w, int(w * 300 / 260))
+
+
+def stopwatch(cid="stw", w=320, text="0:02"):
+    """Cronómetro con pantalla; cambia la cifra con tl.set("#<cid>-t",{textContent:"0:01"},t). La aguja es #<cid>-n (svgOrigin 150 170)."""
+    inner = (f'<rect x="125" y="10" width="50" height="34" rx="8" fill="#90A4AE" stroke="{INK}" stroke-width="8"/>'
+             f'<circle cx="150" cy="170" r="125" fill="#fff" stroke="{INK}" stroke-width="{SW*1.4}"/>'
+             + "".join(f'<path d="M{150+100*math.cos(math.radians(a)):.0f} {170+100*math.sin(math.radians(a)):.0f} L{150+112*math.cos(math.radians(a)):.0f} {170+112*math.sin(math.radians(a)):.0f}" stroke="{INK}" stroke-width="8"/>' for a in range(0, 360, 30))
+             + f'<rect x="80" y="200" width="140" height="56" rx="10" fill="#263238"/>'
+             f'<text id="{cid}-t" x="150" y="245" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="46" fill="#FF5A4E">{text}</text>'
+             f'<path id="{cid}-n" d="M150 170 L150 80" stroke="#E53935" stroke-width="10" stroke-linecap="round"/>'
+             f'<circle cx="150" cy="170" r="12" fill="{INK}"/>')
+    return svg(inner, "0 0 300 300", w, w)
+
+
+def speech_bubble(text="¡#@%&!", w=520, color="#fff", txt_color="#E53935"):
+    """Bocadillo de diálogo con cola abajo a la izquierda (tacos, gritos)."""
+    inner = (f'<path d="M60 20 h400 a40 40 0 0 1 40 40 v120 a40 40 0 0 1 -40 40 h-300 l-80 60 l20 -60 h-40 a40 40 0 0 1 -40 -40 v-120 a40 40 0 0 1 40 -40z" '
+             f'fill="{color}" stroke="{INK}" stroke-width="{SW}" stroke-linejoin="round"/>'
+             f'<text x="260" y="152" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="96" fill="{txt_color}" stroke="{INK}" stroke-width="4" paint-order="stroke">{text}</text>')
+    return svg(inner, "0 0 520 290", w, int(w * 290 / 520))

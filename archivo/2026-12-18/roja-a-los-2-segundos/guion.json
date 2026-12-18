@@ -1,0 +1,15 @@
+{
+ "titulo": "Expulsado a los 2 segundos",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si te expulsaran a los dos segundos de empezar el partido?", "clave": ["expulsaran", "dos", "segundos"], "cortes": {"empezar": "split"}},
+  {"id": "real", "texto": "Le pasó a Lee Todd, en Inglaterra, en el año dos mil.", "clave": ["Lee", "Todd", "Inglaterra"], "cortes": {"Inglaterra": "split"}},
+  {"id": "whistle", "texto": "Liga de aficionados, un domingo. El árbitro pita el inicio y el silbato suena fortísimo.", "clave": ["domingo", "fortísimo"], "cortes": {"pita": "a", "silbato": "split"}},
+  {"id": "taco", "texto": "Todd, que estaba al lado, suelta un taco: ¡qué fuerte ha sonado eso!", "clave": ["taco", "fuerte"], "cortes": {"suelta": "split"}},
+  {"id": "red", "texto": "El árbitro no se lo piensa. Tarjeta roja. Dos segundos.", "clave": ["roja", "Dos", "segundos"], "cortes": {"Tarjeta": "split"}},
+  {"id": "record", "texto": "Se considera la expulsión más rápida de la historia.", "clave": ["más", "rápida"], "cortes": {"historia": "split"}},
+  {"id": "ban", "texto": "Le cayeron treinta y cinco días de sanción y una multa de veintisiete libras.", "clave": ["treinta", "cinco", "veintisiete"], "cortes": {"multa": "split"}},
+  {"id": "nopay", "texto": "Y él, muy enfadado, dijo que no pensaba pagar.", "clave": ["no", "pagar"]},
+  {"id": "score", "texto": "¿Lo mejor? Su equipo ganó once a dos. Sin él.", "clave": ["once", "dos", "Sin"], "cortes": {"Sin": "split"}},
+  {"id": "loop", "texto": "¿Tú le habrías sacado la roja? Sí o no.", "clave": ["roja", "Sí", "no"]}
+ ]
+}
