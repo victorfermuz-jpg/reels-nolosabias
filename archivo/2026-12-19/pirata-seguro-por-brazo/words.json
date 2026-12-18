@@ -1,0 +1,472 @@
+[
+{
+"text": "¿Y",
+"start": 0.3,
+"end": 0.341
+},
+{
+"text": "si",
+"start": 0.352,
+"end": 0.466
+},
+{
+"text": "fueras",
+"start": 0.477,
+"end": 0.747
+},
+{
+"text": "pirata?",
+"start": 0.758,
+"end": 1.247
+},
+{
+"text": "Antes",
+"start": 1.61,
+"end": 1.849
+},
+{
+"text": "de",
+"start": 1.86,
+"end": 1.932
+},
+{
+"text": "zarpar,",
+"start": 1.943,
+"end": 2.318
+},
+{
+"text": "firmabas",
+"start": 2.505,
+"end": 2.964
+},
+{
+"text": "un",
+"start": 2.974,
+"end": 3.068
+},
+{
+"text": "contrato.",
+"start": 3.078,
+"end": 3.641
+},
+{
+"text": "¿El",
+"start": 3.86,
+"end": 3.937
+},
+{
+"text": "capitán?",
+"start": 3.948,
+"end": 4.479
+},
+{
+"text": "Lo",
+"start": 4.86,
+"end": 4.969
+},
+{
+"text": "elegíais",
+"start": 4.98,
+"end": 5.375
+},
+{
+"text": "votando.",
+"start": 5.386,
+"end": 5.855
+},
+{
+"text": "Si",
+"start": 6.14,
+"end": 6.27
+},
+{
+"text": "no",
+"start": 6.281,
+"end": 6.395
+},
+{
+"text": "os",
+"start": 6.406,
+"end": 6.51
+},
+{
+"text": "gustaba,",
+"start": 6.52,
+"end": 6.895
+},
+{
+"text": "fuera.",
+"start": 7.062,
+"end": 7.427
+},
+{
+"text": "¿Perdías",
+"start": 7.67,
+"end": 7.997
+},
+{
+"text": "el",
+"start": 8.008,
+"end": 8.08
+},
+{
+"text": "brazo",
+"start": 8.091,
+"end": 8.32
+},
+{
+"text": "derecho?",
+"start": 8.33,
+"end": 8.799
+},
+{
+"text": "Te",
+"start": 9.2,
+"end": 9.267
+},
+{
+"text": "pagaban",
+"start": 9.277,
+"end": 9.61
+},
+{
+"text": "seiscientas",
+"start": 9.621,
+"end": 10.142
+},
+{
+"text": "piezas",
+"start": 10.152,
+"end": 10.433
+},
+{
+"text": "de",
+"start": 10.444,
+"end": 10.517
+},
+{
+"text": "a",
+"start": 10.527,
+"end": 10.569
+},
+{
+"text": "ocho.",
+"start": 10.579,
+"end": 10.965
+},
+{
+"text": "El",
+"start": 11.2,
+"end": 11.272
+},
+{
+"text": "izquierdo,",
+"start": 11.283,
+"end": 11.72
+},
+{
+"text": "quinientas.",
+"start": 12.012,
+"end": 12.637
+},
+{
+"text": "Un",
+"start": 12.86,
+"end": 12.974
+},
+{
+"text": "ojo,",
+"start": 12.984,
+"end": 13.255
+},
+{
+"text": "cien.",
+"start": 13.505,
+"end": 13.88
+},
+{
+"text": "Un",
+"start": 14.13,
+"end": 14.259
+},
+{
+"text": "dedo,",
+"start": 14.27,
+"end": 14.551
+},
+{
+"text": "también",
+"start": 14.79,
+"end": 15.092
+},
+{
+"text": "cien.",
+"start": 15.103,
+"end": 15.436
+},
+{
+"text": "Era",
+"start": 15.7,
+"end": 15.818
+},
+{
+"text": "un",
+"start": 15.829,
+"end": 15.933
+},
+{
+"text": "seguro",
+"start": 15.943,
+"end": 16.225
+},
+{
+"text": "de",
+"start": 16.235,
+"end": 16.298
+},
+{
+"text": "accidentes,",
+"start": 16.308,
+"end": 16.891
+},
+{
+"text": "en",
+"start": 17.048,
+"end": 17.183
+},
+{
+"text": "pleno",
+"start": 17.193,
+"end": 17.422
+},
+{
+"text": "siglo",
+"start": 17.433,
+"end": 17.672
+},
+{
+"text": "diecisiete.",
+"start": 17.683,
+"end": 18.297
+},
+{
+"text": "¿Y",
+"start": 18.54,
+"end": 18.581
+},
+{
+"text": "el",
+"start": 18.591,
+"end": 18.664
+},
+{
+"text": "botín?",
+"start": 18.675,
+"end": 19.07
+},
+{
+"text": "Casi",
+"start": 19.48,
+"end": 19.698
+},
+{
+"text": "a",
+"start": 19.709,
+"end": 19.75
+},
+{
+"text": "partes",
+"start": 19.761,
+"end": 20.094
+},
+{
+"text": "iguales.",
+"start": 20.105,
+"end": 20.615
+},
+{
+"text": "El",
+"start": 20.83,
+"end": 20.908
+},
+{
+"text": "capitán,",
+"start": 20.918,
+"end": 21.387
+},
+{
+"text": "solo",
+"start": 21.616,
+"end": 21.814
+},
+{
+"text": "dos",
+"start": 21.824,
+"end": 21.991
+},
+{
+"text": "partes.",
+"start": 22.001,
+"end": 22.533
+},
+{
+"text": "Prohibido",
+"start": 22.74,
+"end": 23.046
+},
+{
+"text": "jugar",
+"start": 23.057,
+"end": 23.317
+},
+{
+"text": "a",
+"start": 23.328,
+"end": 23.348
+},
+{
+"text": "las",
+"start": 23.359,
+"end": 23.494
+},
+{
+"text": "cartas",
+"start": 23.505,
+"end": 23.807
+},
+{
+"text": "por",
+"start": 23.817,
+"end": 23.952
+},
+{
+"text": "dinero.",
+"start": 23.963,
+"end": 24.4
+},
+{
+"text": "Y",
+"start": 24.63,
+"end": 24.686
+},
+{
+"text": "a",
+"start": 24.697,
+"end": 24.728
+},
+{
+"text": "las",
+"start": 24.738,
+"end": 24.884
+},
+{
+"text": "ocho,",
+"start": 24.895,
+"end": 25.155
+},
+{
+"text": "luces",
+"start": 25.374,
+"end": 25.665
+},
+{
+"text": "fuera.",
+"start": 25.676,
+"end": 26.061
+},
+{
+"text": "¿Robabas",
+"start": 26.29,
+"end": 26.7
+},
+{
+"text": "a",
+"start": 26.711,
+"end": 26.742
+},
+{
+"text": "un",
+"start": 26.753,
+"end": 26.825
+},
+{
+"text": "compañero?",
+"start": 26.836,
+"end": 27.419
+},
+{
+"text": "Te",
+"start": 27.8,
+"end": 27.841
+},
+{
+"text": "abandonaban",
+"start": 27.852,
+"end": 28.341
+},
+{
+"text": "solo",
+"start": 28.352,
+"end": 28.57
+},
+{
+"text": "en",
+"start": 28.581,
+"end": 28.643
+},
+{
+"text": "una",
+"start": 28.654,
+"end": 28.81
+},
+{
+"text": "isla.",
+"start": 28.82,
+"end": 29.216
+},
+{
+"text": "Ahora",
+"start": 29.45,
+"end": 29.637
+},
+{
+"text": "dime:",
+"start": 29.648,
+"end": 29.918
+},
+{
+"text": "¿tú",
+"start": 30.116,
+"end": 30.2
+},
+{
+"text": "firmarías",
+"start": 30.21,
+"end": 30.679
+},
+{
+"text": "ese",
+"start": 30.689,
+"end": 30.835
+},
+{
+"text": "contrato",
+"start": 30.845,
+"end": 31.22
+},
+{
+"text": "si",
+"start": 31.231,
+"end": 31.345
+},
+{
+"text": "fueras",
+"start": 31.356,
+"end": 31.606
+},
+{
+"text": "pirata?",
+"start": 31.616,
+"end": 32.075
+}
+]

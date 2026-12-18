@@ -1,0 +1,14 @@
+{
+ "titulo": "¿Y si fueras pirata?",
+ "escenas": [
+  {"id": "hook", "texto": "¿Y si fueras pirata? Antes de zarpar, firmabas un contrato.", "clave": ["pirata", "contrato"], "cortes": {"Antes": "split"}},
+  {"id": "vote", "texto": "¿El capitán? Lo elegíais votando. Si no os gustaba, fuera.", "clave": ["votando", "fuera"], "cortes": {"elegíais": "split", "Si": "out"}},
+  {"id": "arm", "texto": "¿Perdías el brazo derecho? Te pagaban seiscientas piezas de a ocho.", "clave": ["brazo", "derecho", "seiscientas"], "cortes": {"pagaban": "split"}},
+  {"id": "list", "texto": "El izquierdo, quinientas. Un ojo, cien. Un dedo, también cien.", "clave": ["quinientas", "ojo", "dedo", "cien"], "cortes": {"ojo": "split", "dedo": "split2"}},
+  {"id": "ins", "texto": "Era un seguro de accidentes, en pleno siglo diecisiete.", "clave": ["seguro", "accidentes", "diecisiete"], "cortes": {"pleno": "split"}},
+  {"id": "loot", "texto": "¿Y el botín? Casi a partes iguales. El capitán, solo dos partes.", "clave": ["botín", "iguales", "dos"], "cortes": {"Casi": "split", "capitán": "split2"}},
+  {"id": "cards", "texto": "Prohibido jugar a las cartas por dinero. Y a las ocho, luces fuera.", "clave": ["Prohibido", "cartas", "ocho", "luces"], "cortes": {"luces": "split"}},
+  {"id": "island", "texto": "¿Robabas a un compañero? Te abandonaban solo en una isla.", "clave": ["Robabas", "isla"], "cortes": {"abandonaban": "split"}},
+  {"id": "loop", "texto": "Ahora dime: ¿tú firmarías ese contrato si fueras pirata?", "clave": ["firmarías", "contrato", "pirata"], "cortes": {"firmarías": "split"}}
+ ]
+}
