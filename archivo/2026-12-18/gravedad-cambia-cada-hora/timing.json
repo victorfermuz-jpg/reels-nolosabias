@@ -1,0 +1,1463 @@
+{
+"words": [
+{
+"text": "En",
+"start": -0.01,
+"end": 0.177,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "este",
+"start": 0.188,
+"end": 0.396,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "pueblo",
+"start": 0.407,
+"end": 0.688,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 0.896,
+"end": 0.969,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "gravedad",
+"start": 0.98,
+"end": 1.313,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "cambia",
+"start": 1.323,
+"end": 1.594,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "cada",
+"start": 1.605,
+"end": 1.792,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "hora",
+"start": 1.803,
+"end": 2.146,
+"line": 0,
+"sp": "N"
+},
+{
+"text": "A",
+"start": 2.096,
+"end": 2.21,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "las",
+"start": 2.221,
+"end": 2.367,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "tres",
+"start": 2.377,
+"end": 2.565,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 2.575,
+"end": 2.69,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "punto",
+"start": 2.7,
+"end": 3.044,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "todo",
+"start": 3.2,
+"end": 3.377,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 3.388,
+"end": 3.45,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "mundo",
+"start": 3.46,
+"end": 3.679,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "camina",
+"start": 3.69,
+"end": 3.971,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "por",
+"start": 3.981,
+"end": 4.106,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 4.117,
+"end": 4.19,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "techo",
+"start": 4.2,
+"end": 4.627,
+"line": 1,
+"sp": "N"
+},
+{
+"text": "Los",
+"start": 4.586,
+"end": 4.825,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "perros",
+"start": 4.836,
+"end": 5.075,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "llevan",
+"start": 5.086,
+"end": 5.315,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "botas",
+"start": 5.325,
+"end": 5.575,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 5.586,
+"end": 5.669,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "plomo",
+"start": 5.68,
+"end": 5.93,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "para",
+"start": 5.94,
+"end": 6.096,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "no",
+"start": 6.107,
+"end": 6.242,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "irse",
+"start": 6.252,
+"end": 6.44,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "volando",
+"start": 6.45,
+"end": 6.992,
+"line": 2,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 6.94,
+"end": 7.075,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 7.086,
+"end": 7.221,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "niños",
+"start": 7.232,
+"end": 7.45,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "vamos",
+"start": 7.461,
+"end": 7.7,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "atados",
+"start": 7.711,
+"end": 8.044,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "con",
+"start": 8.055,
+"end": 8.18,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "una",
+"start": 8.19,
+"end": 8.325,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "cuerda",
+"start": 8.336,
+"end": 8.648,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "como",
+"start": 8.867,
+"end": 9.055,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "globos",
+"start": 9.065,
+"end": 9.544,
+"line": 3,
+"sp": "N"
+},
+{
+"text": "Nudo",
+"start": 9.565,
+"end": 9.911,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "doble",
+"start": 9.911,
+"end": 10.234,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "que",
+"start": 10.257,
+"end": 10.357,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "te",
+"start": 10.357,
+"end": 10.457,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "conozco",
+"start": 10.458,
+"end": 10.915,
+"line": 4,
+"sp": "B"
+},
+{
+"text": "Pero",
+"start": 11.05,
+"end": 11.279,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "cada",
+"start": 11.29,
+"end": 11.446,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "mes",
+"start": 11.456,
+"end": 11.592,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "desaparece",
+"start": 11.602,
+"end": 12.071,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "un",
+"start": 12.081,
+"end": 12.144,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "niño",
+"start": 12.154,
+"end": 12.571,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "Solo",
+"start": 13.281,
+"end": 13.646,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "quedan",
+"start": 13.656,
+"end": 13.906,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "sus",
+"start": 13.917,
+"end": 14.073,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "zapatillas",
+"start": 14.083,
+"end": 14.76,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 15.475,
+"end": 15.621,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "nadie",
+"start": 15.631,
+"end": 15.892,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "mira",
+"start": 15.902,
+"end": 16.11,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "hacia",
+"start": 16.121,
+"end": 16.319,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "arriba",
+"start": 16.329,
+"end": 16.756,
+"line": 5,
+"sp": "N"
+},
+{
+"text": "Arriba",
+"start": 16.828,
+"end": 17.26,
+"line": 6,
+"sp": "A"
+},
+{
+"text": "no",
+"start": 17.271,
+"end": 17.396,
+"line": 6,
+"sp": "A"
+},
+{
+"text": "hay",
+"start": 17.407,
+"end": 17.498,
+"line": 6,
+"sp": "A"
+},
+{
+"text": "nada",
+"start": 17.51,
+"end": 17.919,
+"line": 6,
+"sp": "A"
+},
+{
+"text": "Solo",
+"start": 18.7,
+"end": 19.11,
+"line": 6,
+"sp": "A"
+},
+{
+"text": "cielo",
+"start": 19.121,
+"end": 19.496,
+"line": 6,
+"sp": "A"
+},
+{
+"text": "Un",
+"start": 19.6,
+"end": 19.819,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "martes",
+"start": 19.829,
+"end": 20.246,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 20.402,
+"end": 20.423,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "las",
+"start": 20.433,
+"end": 20.579,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "tres",
+"start": 20.59,
+"end": 20.871,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "mi",
+"start": 21.09,
+"end": 21.194,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "cuerda",
+"start": 21.204,
+"end": 21.454,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "se",
+"start": 21.465,
+"end": 21.569,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "rompió",
+"start": 21.579,
+"end": 22.069,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "Con",
+"start": 22.779,
+"end": 22.987,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "nudo",
+"start": 22.998,
+"end": 23.206,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "doble",
+"start": 23.217,
+"end": 23.456,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 23.467,
+"end": 23.508,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "todo",
+"start": 23.519,
+"end": 23.904,
+"line": 7,
+"sp": "N"
+},
+{
+"text": "Subí",
+"start": 23.886,
+"end": 24.219,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "más",
+"start": 24.23,
+"end": 24.407,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "alto",
+"start": 24.417,
+"end": 24.625,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "que",
+"start": 24.636,
+"end": 24.719,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 24.73,
+"end": 24.886,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "árboles",
+"start": 24.896,
+"end": 25.459,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "Más",
+"start": 26.169,
+"end": 26.44,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "alto",
+"start": 26.45,
+"end": 26.669,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "que",
+"start": 26.68,
+"end": 26.773,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 26.784,
+"end": 26.846,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "alcaldía",
+"start": 26.857,
+"end": 27.461,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "Más",
+"start": 28.184,
+"end": 28.475,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "alto",
+"start": 28.486,
+"end": 28.705,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "que",
+"start": 28.715,
+"end": 28.798,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "las",
+"start": 28.809,
+"end": 28.934,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "nubes",
+"start": 28.944,
+"end": 29.423,
+"line": 8,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 29.386,
+"end": 29.532,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "allí",
+"start": 29.542,
+"end": 29.865,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "colgando",
+"start": 30.115,
+"end": 30.448,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "del",
+"start": 30.459,
+"end": 30.615,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "cielo",
+"start": 30.625,
+"end": 30.927,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "había",
+"start": 31.146,
+"end": 31.417,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "otro",
+"start": 31.428,
+"end": 31.605,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "pueblo",
+"start": 31.615,
+"end": 32.063,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "Al",
+"start": 32.773,
+"end": 32.971,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "revés",
+"start": 32.982,
+"end": 33.492,
+"line": 9,
+"sp": "N"
+},
+{
+"text": "Casas",
+"start": 33.476,
+"end": 33.83,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "boca",
+"start": 33.84,
+"end": 34.07,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "abajo",
+"start": 34.08,
+"end": 34.455,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "columpios",
+"start": 34.653,
+"end": 35.07,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "boca",
+"start": 35.08,
+"end": 35.288,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "abajo",
+"start": 35.299,
+"end": 35.757,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 36.484,
+"end": 36.588,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "lleno",
+"start": 36.599,
+"end": 36.817,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "de",
+"start": 36.828,
+"end": 36.901,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "niños",
+"start": 36.911,
+"end": 37.39,
+"line": 10,
+"sp": "N"
+},
+{
+"text": "Por",
+"start": 37.37,
+"end": 37.587,
+"line": 11,
+"sp": "C"
+},
+{
+"text": "fin",
+"start": 37.598,
+"end": 37.761,
+"line": 11,
+"sp": "C"
+},
+{
+"text": "uno",
+"start": 37.772,
+"end": 37.903,
+"line": 11,
+"sp": "C"
+},
+{
+"text": "nuevo",
+"start": 37.913,
+"end": 38.326,
+"line": 11,
+"sp": "C"
+},
+{
+"text": "Traes",
+"start": 39.07,
+"end": 39.429,
+"line": 11,
+"sp": "C"
+},
+{
+"text": "la",
+"start": 39.44,
+"end": 39.548,
+"line": 11,
+"sp": "C"
+},
+{
+"text": "hora",
+"start": 39.559,
+"end": 39.885,
+"line": 11,
+"sp": "C"
+},
+{
+"text": "Eran",
+"start": 39.87,
+"end": 40.099,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "los",
+"start": 40.11,
+"end": 40.235,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "niños",
+"start": 40.245,
+"end": 40.464,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "perdidos",
+"start": 40.474,
+"end": 41.047,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "Llevaban",
+"start": 41.753,
+"end": 42.17,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "años",
+"start": 42.18,
+"end": 42.389,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "esperando",
+"start": 42.399,
+"end": 42.795,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 42.805,
+"end": 42.899,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "hora",
+"start": 42.91,
+"end": 43.066,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "buena",
+"start": 43.076,
+"end": 43.316,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "para",
+"start": 43.326,
+"end": 43.472,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "volver",
+"start": 43.482,
+"end": 43.899,
+"line": 12,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 43.856,
+"end": 43.981,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 43.991,
+"end": 44.106,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "hora",
+"start": 44.116,
+"end": 44.272,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "buena",
+"start": 44.283,
+"end": 44.533,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "era",
+"start": 44.543,
+"end": 44.668,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "justo",
+"start": 44.679,
+"end": 44.981,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "ahora",
+"start": 44.991,
+"end": 45.408,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "Las",
+"start": 46.118,
+"end": 46.358,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "cuatro",
+"start": 46.368,
+"end": 46.618,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 46.629,
+"end": 46.722,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "punto",
+"start": 46.733,
+"end": 47.191,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "La",
+"start": 47.914,
+"end": 48.122,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "gravedad",
+"start": 48.133,
+"end": 48.466,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "cambió",
+"start": 48.477,
+"end": 48.925,
+"line": 13,
+"sp": "N"
+},
+{
+"text": "Bajamos",
+"start": 48.886,
+"end": 49.365,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "cuarenta",
+"start": 49.375,
+"end": 49.667,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "niños",
+"start": 49.677,
+"end": 49.959,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "a",
+"start": 49.969,
+"end": 50.0,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "la",
+"start": 50.011,
+"end": 50.084,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "vez",
+"start": 50.094,
+"end": 50.334,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "como",
+"start": 50.521,
+"end": 50.719,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "lluvia",
+"start": 50.73,
+"end": 51.177,
+"line": 14,
+"sp": "N"
+},
+{
+"text": "Y",
+"start": 51.136,
+"end": 51.271,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 51.282,
+"end": 51.365,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "primero",
+"start": 51.375,
+"end": 51.667,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 51.677,
+"end": 51.74,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "aterrizar",
+"start": 51.75,
+"end": 52.198,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "fue",
+"start": 52.209,
+"end": 52.365,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "el",
+"start": 52.375,
+"end": 52.438,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "hijo",
+"start": 52.448,
+"end": 52.605,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "del",
+"start": 52.615,
+"end": 52.719,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "alcalde",
+"start": 52.73,
+"end": 53.25,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "Justo",
+"start": 53.965,
+"end": 54.34,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "en",
+"start": 54.35,
+"end": 54.413,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "sus",
+"start": 54.423,
+"end": 54.569,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "brazos",
+"start": 54.58,
+"end": 55.08,
+"line": 15,
+"sp": "N"
+},
+{
+"text": "Te",
+"start": 55.083,
+"end": 55.192,
+"line": 16,
+"sp": "C"
+},
+{
+"text": "lo",
+"start": 55.203,
+"end": 55.29,
+"line": 16,
+"sp": "C"
+},
+{
+"text": "dije",
+"start": 55.301,
+"end": 55.638,
+"line": 16,
+"sp": "C"
+},
+{
+"text": "papá",
+"start": 55.877,
+"end": 56.225,
+"line": 16,
+"sp": "C"
+},
+{
+"text": "Arriba",
+"start": 56.975,
+"end": 57.42,
+"line": 16,
+"sp": "C"
+},
+{
+"text": "había",
+"start": 57.431,
+"end": 57.66,
+"line": 16,
+"sp": "C"
+},
+{
+"text": "algo",
+"start": 57.67,
+"end": 58.04,
+"line": 16,
+"sp": "C"
+},
+{
+"text": "Dale",
+"start": 58.046,
+"end": 58.348,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "like",
+"start": 58.358,
+"end": 58.546,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 58.556,
+"end": 58.587,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "suscríbete",
+"start": 58.598,
+"end": 59.14,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "y",
+"start": 59.327,
+"end": 59.379,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "átate",
+"start": 59.39,
+"end": 59.619,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "bien",
+"start": 59.629,
+"end": 59.91,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "que",
+"start": 60.067,
+"end": 60.16,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "son",
+"start": 60.171,
+"end": 60.337,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "casi",
+"start": 60.348,
+"end": 60.556,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "las",
+"start": 60.567,
+"end": 60.702,
+"line": 17,
+"sp": "N"
+},
+{
+"text": "tres",
+"start": 60.712,
+"end": 61.108,
+"line": 17,
+"sp": "N"
+}
+],
+"lines": [
+{
+"line": 0,
+"sp": "N",
+"start": 0.1,
+"end": 2.08,
+"text": "En este pueblo, la gravedad cambia cada hora."
+},
+{
+"line": 1,
+"sp": "N",
+"start": 2.2,
+"end": 4.57,
+"text": "A las tres en punto, todo el mundo camina por el techo."
+},
+{
+"line": 2,
+"sp": "N",
+"start": 4.69,
+"end": 6.93,
+"text": "Los perros llevan botas de plomo para no irse volando."
+},
+{
+"line": 3,
+"sp": "N",
+"start": 7.05,
+"end": 9.51,
+"text": "Y los niños vamos atados con una cuerda, como globos."
+},
+{
+"line": 4,
+"sp": "B",
+"start": 9.63,
+"end": 11.03,
+"text": "¡Nudo doble, que te conozco!"
+},
+{
+"line": 5,
+"sp": "N",
+"start": 11.15,
+"end": 16.72,
+"text": "Pero cada mes desaparece un niño. Solo quedan sus zapatillas. Y nadie mira hacia arriba."
+},
+{
+"line": 6,
+"sp": "A",
+"start": 16.94,
+"end": 19.49,
+"text": "Arriba no hay nada. Solo cielo."
+},
+{
+"line": 7,
+"sp": "N",
+"start": 19.71,
+"end": 23.87,
+"text": "Un martes, a las tres, mi cuerda se rompió. Con nudo doble y todo."
+},
+{
+"line": 8,
+"sp": "N",
+"start": 23.99,
+"end": 29.36,
+"text": "Subí más alto que los árboles. Más alto que la alcaldía. Más alto que las nubes."
+},
+{
+"line": 9,
+"sp": "N",
+"start": 29.48,
+"end": 33.46,
+"text": "Y allí, colgando del cielo, había otro pueblo. Al revés."
+},
+{
+"line": 10,
+"sp": "N",
+"start": 33.58,
+"end": 37.37,
+"text": "Casas boca abajo, columpios boca abajo. Y lleno de niños."
+},
+{
+"line": 11,
+"sp": "C",
+"start": 37.49,
+"end": 39.86,
+"text": "¡Por fin uno nuevo! ¿Traes la hora?"
+},
+{
+"line": 12,
+"sp": "N",
+"start": 39.98,
+"end": 43.84,
+"text": "Eran los niños perdidos. Llevaban años esperando la hora buena para volver."
+},
+{
+"line": 13,
+"sp": "N",
+"start": 43.96,
+"end": 48.87,
+"text": "Y la hora buena era justo ahora. Las cuatro en punto. La gravedad cambió."
+},
+{
+"line": 14,
+"sp": "N",
+"start": 48.99,
+"end": 51.12,
+"text": "Bajamos cuarenta niños a la vez, como lluvia."
+},
+{
+"line": 15,
+"sp": "N",
+"start": 51.24,
+"end": 55.05,
+"text": "Y el primero en aterrizar fue el hijo del alcalde. Justo en sus brazos."
+},
+{
+"line": 16,
+"sp": "C",
+"start": 55.17,
+"end": 58.02,
+"text": "¡Te lo dije, papá! ¡Arriba había algo!"
+},
+{
+"line": 17,
+"sp": "N",
+"start": 58.14,
+"end": 61.04,
+"text": "Dale like y suscríbete, y átate bien, que son casi las tres."
+}
+],
+"dur": 61.16
+}
