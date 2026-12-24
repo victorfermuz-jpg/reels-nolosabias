@@ -7,47 +7,51 @@
 
 ## Fútbol (@minuto90.datos)
 
-Actualizado 18-dic-2026, 21:05. Cifras de las 18:36: a las 21:05 Windsor solo dio caché (2,5-5 h) con los 3 rangos probados.
+Actualizado 24-dic-2026, 06:05 (Windsor sin caché). Son los 8 reels del 18-dic a los 5-6 días: cifras ya asentadas.
+Desde el 18-dic no se ha publicado ninguno más.
 
 ### Ranking Instagram
 | # | reel | dur. | views | alcance | ver medio | retención | skip 3 s | likes/coment./guard./compart. |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Futbolista sin saber jugar (fut-22, 12:33) | 31,4 s | **1.801** | 1.288 | 17,9 s | **57 %** | 29 % | 45 / 0 / 2 / 2 (6 h) |
-| 2 | Partido de una semana (fut-21, 11:33) | 34,7 s | 1.299 | 1.056 | **19,2 s** | 55 % | 24 % | 46 / 0 / 3 / 0 (7 h) |
-| 3 | Perder 149-0 (fut-25, 16:33) | 32,1 s | 870 | 682 | 17,0 s | 53 % | 29 % | 19 / 0 / 0 / 0 (2 h) |
-| 4 | Gol en propia para clasificar (fut-24, 16:10) | 33,4 s | 632 | 430 | 17,1 s | 51 % | 25 % | 13 / 0 / 0 / 0 (2,5 h) |
-| 5 | Portero en la niebla (fut-23, 16:05) | 35,5 s | 352 | 231 | 15,8 s | 45 % | 27 % | 13 / 0 / 1 / 0 (2,5 h) |
-| 6 | Fichado por gambas (fut-26, 17:33) | 35,1 s | 153 | 107 | 15,1 s | 43 % | 24 % | 3 / 0 / 0 / 0 (1 h) |
-| 7 | Roja a los 2 segundos (fut-27, 18:33) | 32,9 s | 0 | – | – | – | – | recién publicado |
+| 1 | Futbolista sin saber jugar (fut-22) | 31,4 s | 1.873 | 1.324 | 17,7 s | 56 % | 29,7 % | 46 / 0 / 2 / 2 |
+| 2 | Tanda de 56 penaltis (fut-28) | 35,3 s | 1.461 | 1.194 | 19,3 s | 55 % | 24,5 % | 54 / 0 / 2 / 0 |
+| 3 | Roja a los 2 segundos (fut-27) | 32,9 s | 1.326 | 1.049 | 16,6 s | 50 % | 30,3 % | 36 / 0 / 0 / 0 |
+| 4 | Partido de una semana (fut-21) | 34,7 s | 1.324 | 1.074 | 18,9 s | 55 % | 24,9 % | 46 / 0 / 3 / 0 |
+| 5 | Perder 149-0 (fut-25) | 32,1 s | 1.320 | 1.052 | 17,4 s | 54 % | 28,9 % | 38 / 1 / 0 / 1 |
+| 6 | Gol en propia para clasificar (fut-24) | 33,4 s | 1.305 | 1.074 | 17,9 s | 54 % | 29,7 % | 32 / 0 / 1 / 0 |
+| 7 | Portero en la niebla (fut-23) | 35,5 s | 1.305 | 1.074 | 17,1 s | 48 % | 30,0 % | 71 / 0 / 2 / 0 |
+| 8 | Fichado por gambas (fut-26) | 35,1 s | 431 | 360 | 17,8 s | 51 % | 34,7 % | 11 / 0 / 0 / 0 |
 
-- **Los de la tarde no estaban muertos, iban lentos**: de 17:38 a 18:36 el 149-0 pasó de 233 a 870 (+637), gol en
-  propia de 372 a 632 y la niebla de 211 a 352. El empujón llega entre la 1.ª y la 3.ª hora, no en la primera.
-- **Gambas, publicado solo, va igual de lento** (153 a 1 h; 149-0 tenía 233 a 1 h): publicar separado no basta
-  para pasar de 500 en la primera hora. La diferencia la marca el tema/gancho y la duración, no solo el hueco.
-- **La duración manda en la retención**: 31-32 s → 53-57 %; 33-34 s → 51-55 %; 35+ s → 43-45 % (niebla, gambas).
-  Los dos de 35 s son los dos últimos en retención. El tiempo visto se queda en 15-19 s casi siempre: cuanto más
-  corto el vídeo, más porcentaje.
-- Skip rate estable en 24-29 % en todos: el gancho «¿Y si...?» + cifra funciona por igual; el 12 % del 149-0 a la
-  1.ª hora era de pocos espectadores (bucle) y se ha normalizado a 29 %.
-- **0 comentarios en los 7** con cualquier llamada (A/B, «Sí o no 👇», «¿Genio o caradura?»). Guardados/compartidos
-  casi nulos salvo en fut-21/22 (los que más alcance tienen).
-- Personaje imposible / caradura (fut-22) sigue siendo el n.º 1 en views y retención.
+- **Casi todos acaban en el mismo sitio**: 6 de 8 se quedan entre 1.305 y 1.461 views. Solo se salen fut-22 (1.873)
+  y gambas (431).
+- **La hora y el hueco pesaron menos de lo que parecía el 18-dic**: niebla, gol en propia y 149-0 salieron en 28 min
+  y los tres llegaron a ~1.300. La niebla pasó de 352 a 1.305 después de las 2,5 h.
+- **El skip es lo que separa al que falló**: gambas tiene el peor (34,7 %) y el resto está en 24,5-30,3 %. Los dos
+  mejores skips (penaltis 24,5 %, semana 24,9 %) abren con algo que no se acaba nunca.
+- **Los 35 s no hunden la retención por sí solos**: penaltis (35,3 s) hace 55 %, como el de 34,7 s. Con cifras
+  asentadas, 31-33,4 s da 50-56 % y 34,7-35,5 s da 48-55 %. La diferencia es pequeña.
+- La niebla es la que más gusta (71 likes, 5,4 % de las views) aunque retenga la que menos (48 %).
+- 1 comentario en 8 reels (149-0, «Sí o no 👇»): las llamadas A/B y «Sí o no» no generan conversación.
 
-### Reglas (18-dic)
-- **Duración 30-33 s, nunca 35**: por encima de 34 s la retención cae a ~44 % (2 de 2 casos).
-- Gancho = cifra absurda o personaje imposible en <2 s y visible en pantalla. Evitar arrancar con contexto
-  («Navidad de 1937...»: el más flojo de los publicados con >2 h).
-- Un reel por hora, nunca dos en <45 min. Juzgar un reel a las 3 h, no a la 1 h (crece 2-4x entre 1 h y 3 h).
-- Comentarios: dejar de usar «Sí o no 👇». Probar una pregunta con postura y respuesta de una palabra
-  («Para mí, roja clarísima. ¿Y tú?») o «Etiqueta al amigo que...». Medir comentarios en los próximos 3.
-- Temas que más tiran: personajes caraduras/imposibles y marcadores absurdos (149-0, 1.797-1.830). Más de eso.
-- Windsor: cifras frescas con `date_from`/`date_to` = solo hoy (18:36 sin caché). `create_video_post` respondió
-  esta vez en <60 s con media id; si da timeout, mira `get_action_history` antes de repetir.
-- (21:05) Windsor de noche: `date_from=date_to=hoy` → caché 2,5 h; `17-18 dic` → 5 h; `force_refresh` → «no incluido
-  en el plan». Sin cifras nuevas no se puede juzgar fut-26/27/28: el análisis de mañana a las 11:30 los medirá.
-- (21:05) fut-28 dura 35,3 s, por encima de la regla de 30-33 s: comprobar mañana si repite la retención ~44 %.
-- Ejecución de 19:30 no publicó y la de 20:30 se cortó; fut-28 salió a las 21:01. Fut-19 (chutar en la luna) y
-  fut-20 (cuello roto) se quedan «listo» en la cola de hoy sin publicar: pasarlos a primera hora de mañana.
+### Qué se cuenta en el segundo medio visto (16-19 s)
+Windsor no da curva de retención en Instagram: es una pista, no el punto exacto de la caída.
+- Penaltis (19,3 s, el mejor): «Al final chuta el portero... y el otro se lo para»: el desenlace.
+- Semana (18,9 s): «Día cuatro... Día cinco: lesiones»: dato nuevo en cada frase.
+- Roja (16,6 s, el peor): «Tarjeta roja. Dos segundos.»: el gancho ya lo había contado; no queda intriga.
+- Niebla (17,1 s): «el árbitro suspendió el partido. Pero Bartram no se enteró»: el giro llega tarde, adelantarlo a <10 s.
+
+### Reglas (24-dic)
+- Duración objetivo **30-34 s**; hasta 35 s solo si la historia tiene escalada (penaltis 55 %).
+- **Gancho = algo que no se acaba o personaje imposible** (skip 24,5-24,9 % y n.º 1 en views). Evitar el
+  intercambio curioso sin tensión (gambas: skip 34,7 %, 431 views).
+- No destripar el final en el gancho: si el título ya lo cuenta (roja, 50 %), guardar una segunda sorpresa para los 12-16 s.
+- Juzgar un reel a las 24 h o más, no a las 3 h: a las 2,5 h la niebla parecía floja y acabó como los demás.
+- Mantener un reel por hora por orden, aunque los datos no demuestran que juntar dos perjudique.
+- Comentarios: sigue sin probarse una pregunta con postura («Para mí, roja clarísima. ¿Y tú?») o «Etiqueta al
+  amigo que...». Medirla en los 3 próximos.
+- Muestra pequeña: 8 reels del mismo día. Confirmar todo esto con los siguientes.
+- Pendientes: fut-29 (Luna) y fut-30 (cuello roto) del 18-dic y fut-21/22/23 del 19-dic siguen «listo» sin publicar.
+- Windsor: el 24-dic `last_14dT` trajo cifras frescas; si hay caché, probar `date_from`/`date_to`.
 
 ### Fallos de montaje corregidos (no repetir)
 - (18-dic, partido de una semana) Los carteles fijos de arriba (z 20) tapaban el rótulo del 2.º plano: al cortar de plano, quita o funde los carteles del 1.º.
